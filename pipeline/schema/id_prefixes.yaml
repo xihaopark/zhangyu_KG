@@ -1,0 +1,10 @@
+# CURIE-style prefixes for CanonicalNode.id (see KG_PREPARATION.md §1.1)
+prefixes:
+  ncbi_gene: "ncbi_gene"
+  string_protein: "string"
+  wikipathways: "wikipathways"
+  text_disease: "text_disease"
+  text_microbe: "text_microbe"
+  meddra: "meddra"
+  ncbi_taxon: "ncbi_taxon"
+  pubmed: "pubmed"

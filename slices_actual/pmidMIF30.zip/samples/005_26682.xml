@@ -1,0 +1,619 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entrySet xmlns="http://psi.hupo.org/mi/mif300" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://psi.hupo.org/mi/mif300 https://raw.githubusercontent.com/HUPO-PSI/miXML/master/3.0/src/MIF300.xsd" level="3" version="0" minorVersion="0">
+  <entry>
+    <source releaseDate="2026-01-13">
+      <names>
+        <shortLabel>DIP</shortLabel>
+        <fullName>Database of Interacting Proteins</fullName>
+      </names>
+      <xref>
+        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0465" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="14681454" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1579232" refType="identity" refTypeAc="MI:0356"/>
+      </xref>
+      <attributeList>
+        <attribute name="postaladdress">611 Young Drive East; Los Angeles CA 90095; USA</attribute>
+        <attribute name="url" nameAc="MI:0614">http://dip.doe-mbi.ucla.edu/</attribute>
+        <attribute name="contact-email" nameAc="MI:0634">dip@mbi.ucla.edu</attribute>
+      </attributeList>
+    </source>
+    <experimentList>
+      <experimentDescription id="1">
+        <names>
+          <fullName>3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189163" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+            <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">McCandliss RJ.,  Poling MD.,  Herrmann KM.</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-263306X" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="562">
+            <names>
+              <shortLabel>ecolx</shortLabel>
+              <fullName>Escherichia coli</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>solution sedimentati</shortLabel>
+            <fullName>cosedimentation in solution</fullName>
+            <alias type="synonym" typeAc="MI:1041">solution sedimentati</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0028" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1041" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="10410796" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">DIP original experiment: DIP-263306X</attribute>
+          <attribute name="curation depth" nameAc="MI:0955">IMEx</attribute>
+          <attribute name="author-list" nameAc="MI:0636">McCandliss RJ., Poling MD., Herrmann KM.</attribute>
+          <attribute name="title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+          <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="2">
+        <names>
+          <fullName>3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189163" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+            <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">McCandliss RJ.,  Poling MD.,  Herrmann KM.</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-263308X" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="562">
+            <names>
+              <shortLabel>ecolx</shortLabel>
+              <fullName>Escherichia coli</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>comig non denat gel</shortLabel>
+            <fullName>comigration in non denaturing gel electrophoresis</fullName>
+            <alias type="synonym" typeAc="MI:1041">comig non denat gel</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0404" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608489" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">DIP original experiment: DIP-263308X</attribute>
+          <attribute name="curation depth" nameAc="MI:0955">IMEx</attribute>
+          <attribute name="author-list" nameAc="MI:0636">McCandliss RJ., Poling MD., Herrmann KM.</attribute>
+          <attribute name="title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+          <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="3">
+        <names>
+          <fullName>3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189163" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+            <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">McCandliss RJ.,  Poling MD.,  Herrmann KM.</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-263305X" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="562">
+            <names>
+              <shortLabel>ecolx</shortLabel>
+              <fullName>Escherichia coli</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>molecular sieving</shortLabel>
+            <fullName>molecular sieving</fullName>
+            <alias type="go synonym" typeAc="MI:0303">Gel Filtration</alias>
+            <alias type="go synonym" typeAc="MI:0303">Size Exclusion Chromatography</alias>
+            <alias type="synonym" typeAc="MI:1041">Size Exclusion Chromatography</alias>
+            <alias type="synonym" typeAc="MI:1041">Gel Filtration</alias>
+            <alias type="synonym" typeAc="MI:1041">Sizing column</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0071" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1175" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="7708014" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">DIP original experiment: DIP-263305X</attribute>
+          <attribute name="curation depth" nameAc="MI:0955">IMEx</attribute>
+          <attribute name="author-list" nameAc="MI:0636">McCandliss RJ., Poling MD., Herrmann KM.</attribute>
+          <attribute name="title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+          <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="4">
+        <names>
+          <fullName>3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189163" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+            <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">McCandliss RJ.,  Poling MD.,  Herrmann KM.</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="imex" dbAc="MI:0670" id="IM-23736" refType="imex-primary" refTypeAc="MI:0662"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-263307X" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="26682" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="562">
+            <names>
+              <shortLabel>ecolx</shortLabel>
+              <fullName>Escherichia coli</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>bifunctional agent crosslink</shortLabel>
+            <fullName>protein cross-linking with a bifunctional reagent</fullName>
+            <alias type="go synonym" typeAc="MI:0303">Label transfer techniques</alias>
+            <alias type="go synonym" typeAc="MI:0303">Photoaffinity labelling</alias>
+            <alias type="synonym" typeAc="MI:1041">Label transfer techniques</alias>
+            <alias type="synonym" typeAc="MI:1041">Photoaffinity labelling</alias>
+            <alias type="synonym" typeAc="MI:1041">bifunctional agent crosslink</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0031" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1052" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="10679368" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="7708014" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">DIP original experiment: DIP-263307X</attribute>
+          <attribute name="curation depth" nameAc="MI:0955">IMEx</attribute>
+          <attribute name="author-list" nameAc="MI:0636">McCandliss RJ., Poling MD., Herrmann KM.</attribute>
+          <attribute name="title" nameAc="MI:1091">3-Deoxy-D-arabino-heptulosonate 7-phosphate synthase. Purification and molecular characterization of the phenylalanine-sensitive isoenzyme from Escherichia coli.</attribute>
+          <attribute name="journal" nameAc="MI:0885">The Journal of biological chemistry</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+        </attributeList>
+      </experimentDescription>
+    </experimentList>
+    <interactorList>
+      <interactor id="5">
+        <names>
+          <shortLabel>arog_ecoli</shortLabel>
+          <fullName>Phospho-2-dehydro-3-deoxyheptonate aldolase, Phe-sensitive</fullName>
+          <alias type="gene name" typeAc="MI:0301">aroG</alias>
+          <alias type="locus name" typeAc="MI:0305">b0754</alias>
+          <alias type="locus name" typeAc="MI:0305">JW0737</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Phospho-2-keto-3-deoxyheptonate aldolase</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">3-deoxy-D-arabino-heptulosonate 7-phosphate synthase</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">DAHP synthase</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P0AB91" version="SP_20" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="P00886" version="SP_20" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1120055" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_415275.1"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="WP_001109196.1"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-35898N"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR21225" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0003849" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005737" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005829" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008652" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009073" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009423" version="SP_143"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042802" version="SP_143"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR006218" version="SP_143"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR006219" version="SP_143"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR013785" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="1GG1" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="1KFL" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="1N8F" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="1QR7" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="5CKS" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="7RUD" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="7RUE" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0S" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0T" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0U" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0V" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0X" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0Y" version="SP_143"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8E0Z" version="SP_143"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="83333">
+          <names>
+            <shortLabel>ecoli</shortLabel>
+            <fullName>Escherichia coli (strain K12)</fullName>
+          </names>
+        </organism>
+        <sequence>MNYQNDDLRIKEIKELLPPVALLEKFPATENAANTVAHARKAIHKILKGNDDRLLVVIGPCSIHDPVAAKEYATRLLALREELKDELEIVMRVYFEKPRTTVGWKGLINDPHMDNSFQINDGLRIARKLLLDINDSGLPAAGEFLDMITPQYLADLMSWGAIGARTTESQVHRELASGLSCPVGFKNGTDGTIKVAIDAINAAGAPHCFLSVTKWGHSAIVNTSGNGDCHIILRGGKEPNYSAKHVAEVKEGLNKAGLPAQVMIDFSHANSSKQFKKQMDVCADVCQQIAGGEKAIIGVMVESHLVEGNQSLESGEPLAYGKSITDACIGWEDTDALLRQLANAVKARRG</sequence>
+        <attributeList>
+          <attribute name="crc64">7477D361962E8710</attribute>
+        </attributeList>
+      </interactor>
+    </interactorList>
+    <interactionList>
+      <interaction id="6" imexId="IM-23736-1">
+        <names>
+          <shortLabel>arog-2</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="dip" dbAc="MI:0465" id="DIP-197799E" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189180" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="psi-mi" dbAc="MI:0488" id="MI:0465" refType="imex source"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736-1" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>3</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="7">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="562">
+                <names>
+                  <shortLabel>ecolx</shortLabel>
+                  <fullName>Escherichia coli</fullName>
+                </names>
+              </hostOrganism>
+            </hostOrganismList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>direct interaction</shortLabel>
+            <fullName>direct interaction</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0407" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608833" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="8" imexId="IM-23736-2">
+        <names>
+          <shortLabel>arog-3</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="dip" dbAc="MI:0465" id="DIP-197799E" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189195" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="psi-mi" dbAc="MI:0488" id="MI:0465" refType="imex source"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736-2" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="9">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="562">
+                <names>
+                  <shortLabel>ecolx</shortLabel>
+                  <fullName>Escherichia coli</fullName>
+                </names>
+              </hostOrganism>
+            </hostOrganismList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>direct interaction</shortLabel>
+            <fullName>direct interaction</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0407" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608833" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="10" imexId="IM-23736-3">
+        <names>
+          <shortLabel>arog-4</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="dip" dbAc="MI:0465" id="DIP-197799E" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189210" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="psi-mi" dbAc="MI:0488" id="MI:0465" refType="imex source"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736-3" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>4</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="11">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="562">
+                <names>
+                  <shortLabel>ecolx</shortLabel>
+                  <fullName>Escherichia coli</fullName>
+                </names>
+              </hostOrganism>
+            </hostOrganismList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>direct interaction</shortLabel>
+            <fullName>direct interaction</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0407" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608833" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="12" imexId="IM-23736-4">
+        <names>
+          <shortLabel>arog-5</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="dip" dbAc="MI:0465" id="DIP-197799E" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-16189225" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="psi-mi" dbAc="MI:0488" id="MI:0465" refType="imex source"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-23736-4" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="13">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="562">
+                <names>
+                  <shortLabel>ecolx</shortLabel>
+                  <fullName>Escherichia coli</fullName>
+                </names>
+              </hostOrganism>
+            </hostOrganismList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>direct interaction</shortLabel>
+            <fullName>direct interaction</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0407" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608833" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+    </interactionList>
+  </entry>
+</entrySet>

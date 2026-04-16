@@ -1,0 +1,4 @@
+# KG pipeline (Python 3.10+)
+neo4j>=5.14.0
+PyYAML>=6.0.1
+# dev: pytest (optional)

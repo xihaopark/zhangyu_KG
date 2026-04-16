@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<samples source_root="ixnset" record_tag="ixn">
+<ixn id="5286028"><taxon id="9606">Homo sapiens</taxon><reference pmid="22714537" /><axn code="exp" degreecode="-" position="1" parentid="5286028">results in decreased expression of</axn><actor type="chemical" id="MESH:D014638" parentid="5286028" position="1">Vanadates</actor><actor type="gene" id="GENE:55613" parentid="5286028" form="mRNA" position="2" seqid="8173245a">MTMR8</actor></ixn>
+
+<ixn id="8815160"><taxon id="10090">Mus musculus</taxon><reference pmid="35295148" /><axn code="myl" degreecode="-" position="1" parentid="8815160">results in decreased methylation of</axn><actor type="chemical" id="MESH:C009495" parentid="8815160" position="1">titanium dioxide</actor><actor type="gene" id="GENE:84992" parentid="8815160" form="gene" position="2" seqid="A_68_P24479719">PIGY</actor></ixn>
+
+<ixn id="4162454"><taxon id="9606">Homo sapiens</taxon><reference pmid="22847954" /><axn code="myl" degreecode="-" position="1" parentid="4162454">results in decreased methylation of</axn><actor type="chemical" id="MESH:D004397" parentid="4162454" position="1">Fonofos</actor><actor type="gene" id="GENE:51663" parentid="4162454" form="promoter" position="2" seqid="51663">ZFR</actor></ixn>
+
+<ixn id="5133085"><taxon id="9606">Homo sapiens</taxon><reference pmid="25895662" /><axn code="exp" degreecode="-" position="1" parentid="5133085">results in decreased expression of</axn><actor type="chemical" id="MESH:D012822" parentid="5133085" form="analog" position="1">Silicon Dioxide</actor><actor type="gene" id="GENE:7439" parentid="5133085" form="mRNA" position="2" seqid="A_23_P104996">BEST1</actor></ixn>
+
+<ixn id="5212925"><taxon id="10116">Rattus norvegicus</taxon><reference pmid="24136188" /><axn code="exp" degreecode="+" position="1" parentid="5212925">results in increased expression of</axn><actor type="chemical" id="MESH:D018120" parentid="5212925" position="1">Finasteride</actor><actor type="gene" id="GENE:79023" parentid="5212925" form="mRNA" position="2">NUP37</actor></ixn>
+
+<ixn id="3158551"><taxon id="10116">Rattus norvegicus</taxon><reference pmid="20032058" /><axn code="rxn" degreecode="-" position="1" parentid="3158551">inhibits the reaction</axn><actor type="chemical" id="MESH:D013739" parentid="3158551" position="1">Testosterone</actor><actor type="ixn" id="3158552" parentid="3158551" position="2"><axn code="exp" degreecode="+" position="1" parentid="3158552">results in increased expression of</axn><actor type="chemical" id="MESH:D003907" parentid="3158552" position="1">Dexamethasone</actor><actor type="gene" id="GENE:4616" parentid="3158552" form="mRNA" position="2" seqid="1372016_at">GADD45B</actor></actor></ixn>
+
+<ixn id="7515456"><taxon id="10116">Rattus norvegicus</taxon><reference pmid="33387578" /><axn code="exp" degreecode="-" position="1" parentid="7515456">results in decreased expression of</axn><actor type="chemical" id="MESH:D014241" parentid="7515456" position="1">Trichloroethylene</actor><actor type="gene" id="GENE:93893" parentid="7515456" form="mRNA" position="2" seqid="307486">PCDHB22</actor></ixn>
+
+<ixn id="8598912"><taxon id="9606">Homo sapiens</taxon><reference pmid="37042841" /><axn code="exp" degreecode="1" position="1" parentid="8598912">affects the expression of</axn><actor type="chemical" id="MESH:C065087" parentid="8598912" position="1">di-n-butylphosphoric acid</actor><actor type="gene" id="GENE:416658" parentid="8598912" form="mRNA" position="2" seqid="ENSG00000146576">C7ORF26</actor></ixn>
+
+<ixn id="6437494"><taxon id="10090">Mus musculus</taxon><reference pmid="27462272" /><axn code="exp" degreecode="-" position="1" parentid="6437494">results in decreased expression of</axn><actor type="chemical" id="MESH:D002990" parentid="6437494" position="1">Clobetasol</actor><actor type="gene" id="GENE:7412" parentid="6437494" form="mRNA" position="2">VCAM1</actor></ixn>
+
+<ixn id="3020928"><taxon id="9606">Homo sapiens</taxon><reference pmid="241598" /><axn code="exp" degreecode="-" position="1" parentid="3020928">results in decreased expression of</axn><actor type="chemical" id="MESH:C084615" parentid="3020928" position="1">alclofenac</actor><actor type="gene" id="GENE:3240" parentid="3020928" form="protein" position="2">HP</actor></ixn>
+
+</samples>

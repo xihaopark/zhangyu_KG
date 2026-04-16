@@ -1,0 +1,2055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<samples source_root="ClinVarVariationRelease" record_tag="VariationArchive">
+<VariationArchive RecordType="classified" VariationID="323" VariationName="NM_012338.4(TSPAN12):c.361-5_361-1del" VariationType="Deletion" Accession="VCV000000323" Version="1" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2022-04-25" DateCreated="2016-10-23" MostRecentSubmission="2016-10-23">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15362" VariationID="323">
+      <GeneList>
+        <Gene Symbol="TSPAN12" FullName="tetraspanin 12" GeneID="23554" HGNC_ID="HGNC:21641" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>7q31.31</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="7" Accession="NC_000007.14" start="120787320" stop="120858335" display_start="120787320" display_stop="120858335" Strand="-" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="7" Accession="NC_000007.13" start="120427373" stop="120498176" display_start="120427373" display_stop="120498176" Strand="-" />
+          </Location>
+          <OMIM>613138</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_012338.4(TSPAN12):c.361-5_361-1del</Name>
+      <CanonicalSPDI>NC_000007.14:120810570:CTGGT:</CanonicalSPDI>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>7q31.31</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="7" Accession="NC_000007.14" start="120810571" stop="120810575" display_start="120810571" display_stop="120810575" variantLength="5" positionVCF="120810570" referenceAlleleVCF="CCTGGT" alternateAlleleVCF="C" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="7" Accession="NC_000007.13" start="120450625" stop="120450629" display_start="120450625" display_stop="120450629" variantLength="5" positionVCF="120450624" referenceAlleleVCF="CCTGGT" alternateAlleleVCF="C" />
+      </Location>
+      <HGVSlist>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000007.13" sequenceAccession="NC_000007" sequenceVersion="13" change="g.120450625_120450629del" Assembly="GRCh37">
+            <Expression>NC_000007.13:g.120450625_120450629del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000007.14" sequenceAccession="NC_000007" sequenceVersion="14" change="g.120810571_120810575del" Assembly="GRCh38">
+            <Expression>NC_000007.14:g.120810571_120810575del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_023203.1" sequenceAccession="NG_023203" sequenceVersion="1" change="g.52549_52553del">
+            <Expression>NG_023203.1:g.52549_52553del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_012338.4" sequenceAccession="NM_012338" sequenceVersion="4" change="c.361-5_361-1del" MANESelect="true">
+            <Expression>NM_012338.4:c.361-5_361-1del</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001574" Type="splice acceptor variant" DB="SO" />
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="613138.0005" DB="OMIM" />
+        <XRef Type="rs" ID="794726655" DB="dbSNP" />
+        <XRef ID="CA251425" DB="ClinGen" />
+      </XRefList>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_012338.4(TSPAN12):c.361-5_361-1del AND Exudative vitreoretinopathy 5" Accession="RCV000000351" Version="7">
+        <ClassifiedConditionList TraitSetID="93">
+          <ClassifiedCondition DB="MedGen" ID="C2750079">Exudative vitreoretinopathy 5</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="2010-02-12" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2010-02-12" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2016-10-23" MostRecentSubmission="2016-10-23">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">20159112</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="93" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="6894" Type="Disease">
+              <Name>
+                <ElementValue Type="Preferred">Exudative vitreoretinopathy 5</ElementValue>
+                <XRef ID="Exudative+vitreoretinopathy+5/8365" DB="Genetic Alliance" />
+                <XRef ID="MONDO:0013218" DB="MONDO" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Alternate">TSPAN12</ElementValue>
+              </Symbol>
+              <Symbol>
+                <ElementValue Type="Preferred">EVR5</ElementValue>
+                <XRef Type="MIM" ID="613310" DB="OMIM" />
+              </Symbol>
+              <XRef ID="891" DB="Orphanet" />
+              <XRef ID="C2750079" DB="MedGen" />
+              <XRef ID="MONDO:0013218" DB="MONDO" />
+              <XRef Type="MIM" ID="613310" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="20495" SubmissionDate="2016-10-21" DateLastUpdated="2016-10-23" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="613138.0005_EXUDATIVE VITREORETINOPATHY 5" title="TSPAN12, IVS5AS, 5-BP DEL, NT361-5_EXUDATIVE VITREORETINOPATHY 5" />
+        <ClinVarAccession Accession="SCV000020495" DateUpdated="2016-10-23" DateCreated="2013-04-04" Type="SCV" Version="6" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2010-02-12">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">In a Caucasian female British patient with exudative vitreoretinopathy-5 (EVR5; 613310), Poulter et al. (2010) identified heterozygosity for a 5-bp deletion in intron 5 (361-5_361-1delACCAG) of the TSPAN12 gene, removing the splice acceptor site including the consensus AG. The patient, who was diagnosed in the fifth decade of life and had no family history of the disease, had bilateral temporal retinal avascularity and associated areas of exudation visible with fundus fluorescein angiography, and both eyes showed traction of the retinal vasculature at the posterior pole.</Attribute>
+              <Citation>
+                <ID Source="PubMed">20159112</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="613310" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="TSPAN12" />
+          </GeneList>
+          <Name>TSPAN12, IVS5AS, 5-BP DEL, NT361-5</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">IVS5AS, 5-BP DEL, NT361-5</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="613138.0005" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">EXUDATIVE VITREORETINOPATHY 5</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="20495" TraitType="Disease" MappingType="Name" MappingValue="EXUDATIVE VITREORETINOPATHY 5" MappingRef="Preferred">
+        <MedGen CUI="C2750079" Name="Exudative vitreoretinopathy 5" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="409" VariationName="NC_000004.11:g.3076606GCA[40_?]" VariationType="Microsatellite" Accession="VCV000000409" Version="5" RecordType="classified" NumberOfSubmissions="3" NumberOfSubmitters="3" DateLastUpdated="2024-03-23" DateCreated="2013-04-04" MostRecentSubmission="2022-11-13">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15448" VariationID="409">
+      <GeneList>
+        <Gene Symbol="HTT" FullName="huntingtin" GeneID="3064" HGNC_ID="HGNC:4851" Source="submitted" RelationshipType="within multiple genes by overlap">
+          <Location>
+            <CytogeneticLocation>4p16.3</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="4" Accession="NC_000004.12" start="3074681" stop="3243960" display_start="3074681" display_stop="3243960" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="4" Accession="NC_000004.11" start="3076407" stop="3245686" display_start="3076407" display_stop="3245686" Strand="+" />
+          </Location>
+          <OMIM>613004</OMIM>
+        </Gene>
+        <Gene Symbol="LOC109461479" FullName="huntingtin repeat instability region" GeneID="109461479" Source="calculated" RelationshipType="within multiple genes by overlap">
+          <Location>
+            <CytogeneticLocation>4p16.3</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="4" Accession="NC_000004.12" start="3074877" stop="3074940" display_start="3074877" display_stop="3074940" Strand="+" />
+          </Location>
+        </Gene>
+        <Gene Symbol="LOC129929027" FullName="ATAC-STARR-seq lymphoblastoid silent region 15199" GeneID="129929027" Source="calculated" RelationshipType="within multiple genes by overlap">
+          <Location>
+            <CytogeneticLocation>4p16.3</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="4" Accession="NC_000004.12" start="3074507" stop="3074946" display_start="3074507" display_stop="3074946" Strand="+" />
+          </Location>
+        </Gene>
+      </GeneList>
+      <Name>NC_000004.11:g.3076606GCA[40_?]</Name>
+      <VariantType>Microsatellite</VariantType>
+      <Location>
+        <CytogeneticLocation>4p16.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="4" Accession="NC_000004.12" start="3074935" stop="3074936" display_start="3074935" display_stop="3074936" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="4" Accession="NC_000004.11" start="3076604" stop="3076660" display_start="3076604" display_stop="3076660" Strand="+" />
+      </Location>
+      <OtherNameList>
+        <Name>NC_000004.11:g.3076606GCA[(40_?)]</Name>
+      </OtherNameList>
+      <HGVSlist>
+        <HGVS Type="protein">
+          <ProteinExpression sequenceAccessionVersion="LRG_763p1" sequenceAccession="LRG_763p1" change="p.Gln40(41_?)">
+            <Expression>LRG_763p1:p.Gln40(41_?)</Expression>
+          </ProteinExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_009378.1" sequenceAccession="NG_009378" sequenceVersion="1" change="g.5198_5200(41_?)">
+            <Expression>NG_009378.1:g.5198_5200(41_?)</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_002111.6" sequenceAccession="NM_002111" sequenceVersion="6" change="c.53AGC[(41_?)]">
+            <Expression>NM_002111.6:c.53AGC[(41_?)]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_009378.1" sequenceAccession="NG_009378" sequenceVersion="1" change="g.5198AGC[(41_?)]">
+            <Expression>NG_009378.1:g.5198AGC[(41_?)]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_002111.8" sequenceAccession="NM_002111" sequenceVersion="8" change="c.52CAG[40_?]">
+            <Expression>NM_002111.8:c.52CAG[40_?]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_763" sequenceAccession="LRG_763" change="g.5198_5200(41_?)">
+            <Expression>LRG_763:g.5198_5200(41_?)</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="protein">
+          <ProteinExpression sequenceAccessionVersion="NP_002102.4" sequenceAccession="NP_002102" sequenceVersion="4" change="p.Gln40(41_?)">
+            <Expression>NP_002102.4:p.Gln40(41_?)</Expression>
+          </ProteinExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_009378.1" sequenceAccession="NG_009378" sequenceVersion="1" change="g.5198AGC[40_?]">
+            <Expression>NG_009378.1:g.5198AGC[40_?]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="LRG_763t1" sequenceAccession="LRG_763t1">
+            <Expression>LRG_763t1:c.52CAG[40_?]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_002111.8" sequenceAccession="NM_002111" sequenceVersion="8" change="c.52CAR[(40_?)]">
+            <Expression>NM_002111.8:c.52CAR[(40_?)]</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="613004.0001" DB="OMIM" />
+      </XRefList>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NC_000004.11:g.3076606GCA[40_?] AND Huntington disease" Accession="RCV000030659" Version="8">
+        <ClassifiedConditionList TraitSetID="112">
+          <ClassifiedCondition DB="MedGen" ID="C0020179">Huntington disease</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>practice guideline</ReviewStatus>
+            <Description DateLastEvaluated="2014-07-31" SubmissionCount="3">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2014-07-31" NumberOfSubmissions="3" NumberOfSubmitters="3" DateCreated="2013-04-04" MostRecentSubmission="2022-11-13">
+        <ReviewStatus>practice guideline</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">20154343</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8401587</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8755937</ID>
+        </Citation>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301482</ID>
+          <ID Source="BookShelf">NBK1305</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="112" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="5269" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">Huntington's chorea</ElementValue>
+                <XRef ID="Huntington+disease/3497" DB="Genetic Alliance" />
+                <XRef ID="58756001" DB="SNOMED CT" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Huntington's disease</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">HUNTINGTON CHOREA</ElementValue>
+                <XRef Type="MIM" ID="143100" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Huntington disease</ElementValue>
+                <XRef ID="MONDO:0007739" DB="MONDO" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Preferred">HD</ElementValue>
+                <XRef Type="MIM" ID="143100" DB="OMIM" />
+              </Symbol>
+              <AttributeSet>
+                <Attribute Type="public definition">Huntington disease (HD) is a progressive disorder of motor, cognitive, and psychiatric disturbances. The mean age of onset is 35 to 44 years, and the median survival time is 15 to 18 years after onset.</Attribute>
+                <XRef ID="NBK1305" DB="GeneReviews" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="GARD id" integerValue="6677" />
+                <XRef ID="6677" DB="Office of Rare Diseases" />
+              </AttributeSet>
+              <Citation Type="review" Abbrev="GeneReviews">
+                <ID Source="PubMed">20301482</ID>
+                <ID Source="BookShelf">NBK1305</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ASHG/ACMG, 1995">
+                <ID Source="pmc">1801355</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ACMG, 2004">
+                <ID Source="PubMed">14726813</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ACMG/ASHG, 1998">
+                <ID Source="pmc">1377103</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="IHA/WFN, 1994">
+                <ID Source="PubMed">8058167</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="IHA/WFN, 1994">
+                <ID Source="pmc">1049979</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="WFN, 1989">
+                <ID Source="PubMed">2533250</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="EHDN, 2013">
+                <ID Source="PubMed">22642570</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="EMQN/CMGS, 2013">
+                <ID Source="PubMed">22990145</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="AAN, 2015">
+                <ID Source="pmc">3413759</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="EHDN, 2014">
+                <ID Source="PubMed">25169240</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ACMG, 2014">
+                <ID Source="PubMed">25356969</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ASHG/ACMG, 2015">
+                <ID Source="PubMed">26140447</ID>
+                <ID Source="pmc">4570999</ID>
+              </Citation>
+              <XRef ID="248111" DB="Orphanet" />
+              <XRef ID="399" DB="Orphanet" />
+              <XRef ID="C0020179" DB="MedGen" />
+              <XRef ID="MONDO:0007739" DB="MONDO" />
+              <XRef Type="MIM" ID="143100" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="2288728" SubmissionDate="2019-07-30" DateLastUpdated="2020-02-16" DateCreated="2020-02-16" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="NC_000004.11:g.3076606GCA[(40_?)]|OMIM:143100" submittedAssembly="GRCh37" />
+        <ClinVarAccession Accession="SCV001161434" DateUpdated="2020-02-16" DateCreated="2020-02-16" Type="SCV" Version="1" SubmitterName="American College of Medical Genetics and Genomics  (ACMG)" OrgID="500073" OrganizationCategory="other" OrgAbbreviation="ACMG" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2014-07-31">
+          <ReviewStatus>practice guideline</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+          <Citation>
+            <ID Source="Bookshelf">NBK1305</ID>
+          </Citation>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <AttributeSet>
+          <Attribute Type="ModeOfInheritance">Autosomal dominant inheritance</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="AssertionMethod">Technical standards and guidelines for Huntington disease</Attribute>
+          <Citation>
+            <ID Source="PubMed">25356969</ID>
+          </Citation>
+        </AttributeSet>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species TaxonomyId="9606">human</Species>
+              <AffectedStatus>yes</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>curation</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">not provided</Attribute>
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="HTT" />
+          </GeneList>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name>NM_002111.8:c.52CAR[(40_?)]</Name>
+            <Name>NP_002102.4:p.Gln18[(40_?)]</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="dbSNP" ID="71180116" Type="rsNumber" />
+          </XRefList>
+          <AttributeSet>
+            <Attribute Type="HGVS">NC_000004.11:g.3076606GCA[(40_?)]</Attribute>
+          </AttributeSet>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <XRef DB="OMIM" ID="143100" Type="MIM" />
+          </Trait>
+        </TraitSet>
+        <Citation Type="general">
+          <ID Source="PubMed">25356969</ID>
+        </Citation>
+        <SubmissionNameList>
+          <SubmissionName>SUB6092669</SubmissionName>
+        </SubmissionNameList>
+      </ClinicalAssertion>
+      <ClinicalAssertion ID="91062" SubmissionDate="2022-11-07" DateLastUpdated="2022-11-13" DateCreated="2013-04-04" ContributesToAggregateClassification="false">
+        <ClinVarSubmissionID localKey="NM_002111.8:c.52CAG[40_?]|MedGen:C0020179" submittedAssembly="not applicable" />
+        <ClinVarAccession Accession="SCV000054534" DateUpdated="2022-11-13" DateCreated="2013-04-04" Type="SCV" Version="2" SubmitterName="GeneReviews" OrgID="500062" OrganizationCategory="resource" OrgAbbreviation="GeneReviews" />
+        <RecordStatus>current</RecordStatus>
+        <Classification>
+          <ReviewStatus>no classification provided</ReviewStatus>
+          <GermlineClassification>not provided</GermlineClassification>
+          <Citation>
+            <ID Source="Bookshelf">NBK1305</ID>
+          </Citation>
+          <Comment>Repeat Range: Full penetrance</Comment>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species TaxonomyId="9606">human</Species>
+              <AffectedStatus>unknown</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">not provided</Attribute>
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <VariantType>Variation</VariantType>
+          <AttributeSet>
+            <Attribute Type="HGVS">NM_002111.8:c.52CAG[40_?]</Attribute>
+          </AttributeSet>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <XRef DB="MedGen" ID="C0020179" Type="CUI" />
+          </Trait>
+        </TraitSet>
+        <SubmissionNameList>
+          <SubmissionName>SUB12264690</SubmissionName>
+        </SubmissionNameList>
+      </ClinicalAssertion>
+      <ClinicalAssertion ID="20586" SubmissionDate="2019-10-31" DateLastUpdated="2020-01-10" DateCreated="2013-04-04" ContributesToAggregateClassification="false">
+        <ClinVarSubmissionID localKey="613004.0001_HUNTINGTON DISEASE" title="HTT, (CAG)n REPEAT EXPANSION_HUNTINGTON DISEASE" />
+        <ClinVarAccession Accession="SCV000020586" DateUpdated="2020-01-10" DateCreated="2013-04-04" Type="SCV" Version="4" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2010-05-15">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">Huntington disease (HD; 143100) is caused by expansion of a polymorphic trinucleotide repeat (CAG)n, encoding glutamine, located in the N-terminal coding region of the HTT gene. In normal individuals, the range of repeat numbers is 9 to 36. In those with HD, the repeat number is above 37 (Duyao et al., 1993).</Attribute>
+              <Citation>
+                <ID Source="PubMed">8401587</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="143100" Type="MIM" />
+            </ObservedData>
+            <ObservedData>
+              <Attribute Type="Description">The trinucleotide repeat expansion was identified in affected members of 75 families with HD by the Huntington's Disease Collaborative Research Group (1993). The families came from a variety of ethnic backgrounds and demonstrated a variety of 4p16.3 haplotypes.</Attribute>
+              <Citation>
+                <ID Source="PubMed">20154343</ID>
+              </Citation>
+            </ObservedData>
+            <ObservedData>
+              <Attribute Type="Description">Gellera et al. (1996) noted that the unstable (CAG)n repeat lies immediately upstream from a moderately polymorphic polyproline-encoding (CCG)n repeat. They noted further that a number of reports in the literature indicated that in normal subjects the number of (CAG)n repeats ranges from 9 to 36, while in HD patients it ranges from 37 to 100. The downstream (CCG)n repeat may vary in size between 7 and 12 repeats in both affected and normal individuals. They reported the occurrence of a CAA trinucleotide deletion (nucleotides 433-435) in HD chromosomes in 2 families that, because of its position within the conventional antisense primer hd447, hampered HD mutation detection if only the (CAG)n tract were amplified. Therefore, Gellera et al. (1996) stressed the importance of using a series of 3 diagnostic PCR reactions: one that amplified the (CAG)n tract alone, one that amplified the (CCG)n tract alone, and one that amplified the whole region.</Attribute>
+              <Citation>
+                <ID Source="PubMed">8755937</ID>
+              </Citation>
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="HTT" />
+          </GeneList>
+          <Name>HTT, (CAG)n REPEAT EXPANSION</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">(CAG)n REPEAT EXPANSION</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="613004.0001" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">HUNTINGTON DISEASE</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="20586" TraitType="Disease" MappingType="Name" MappingValue="HUNTINGTON DISEASE" MappingRef="Preferred">
+        <MedGen CUI="C0020179" Name="Huntington disease" />
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="2288728" TraitType="Disease" MappingType="XRef" MappingValue="143100" MappingRef="OMIM">
+        <MedGen CUI="C0020179" Name="Huntington disease" />
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="91062" TraitType="Disease" MappingType="XRef" MappingValue="C0020179" MappingRef="MedGen">
+        <MedGen CUI="C0020179" Name="Huntington disease" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive RecordType="classified" VariationID="455" VariationName="NM_000097.7(CPOX):c.489_509del (p.Cys164_Val170del)" VariationType="Deletion" Accession="VCV000000455" Version="2" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2022-04-25" DateCreated="2020-05-31" MostRecentSubmission="2020-05-31">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15494" VariationID="455">
+      <GeneList>
+        <Gene Symbol="CPOX" FullName="coproporphyrinogen oxidase" GeneID="1371" HGNC_ID="HGNC:2321" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>3q11.2</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="98570488" stop="98593611" display_start="98570488" display_stop="98593611" Strand="-" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="98298289" stop="98312454" display_start="98298289" display_stop="98312454" Strand="-" />
+          </Location>
+          <OMIM>612732</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_000097.7(CPOX):c.489_509del (p.Cys164_Val170del)</Name>
+      <CanonicalSPDI>NC_000003.12:98592995:ACCTGTGCCAGAGCCTGGCACACCTG:ACCTG</CanonicalSPDI>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>3q11.2</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="98592996" stop="98593016" display_start="98592996" display_stop="98593016" variantLength="21" positionVCF="98592995" referenceAlleleVCF="TACCTGTGCCAGAGCCTGGCAC" alternateAlleleVCF="T" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="98311840" stop="98311860" display_start="98311840" display_stop="98311860" variantLength="21" positionVCF="98311839" referenceAlleleVCF="TACCTGTGCCAGAGCCTGGCAC" alternateAlleleVCF="T" />
+      </Location>
+      <HGVSlist>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1077t1" sequenceAccession="LRG_1077t1" change="c.489_509del">
+            <Expression>LRG_1077t1:c.489_509del</Expression>
+          </NucleotideExpression>
+          <ProteinExpression sequenceAccessionVersion="LRG_1077p1" sequenceAccession="LRG_1077p1" change="p.Cys164_Val170del">
+            <Expression>LRG_1077p1:p.Cys164_Val170del</Expression>
+          </ProteinExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1077" sequenceAccession="LRG_1077" change="g.5596_5616del">
+            <Expression>LRG_1077:g.5596_5616del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000003.11" sequenceAccession="NC_000003" sequenceVersion="11" change="g.98311845_98311865del" Assembly="GRCh37">
+            <Expression>NC_000003.11:g.98311845_98311865del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000003.12" sequenceAccession="NC_000003" sequenceVersion="12" change="g.98593001_98593021del" Assembly="GRCh38">
+            <Expression>NC_000003.12:g.98593001_98593021del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_015994.2" sequenceAccession="NG_015994" sequenceVersion="2" change="g.5596_5616del">
+            <Expression>NG_015994.2:g.5596_5616del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_000097.7" sequenceAccession="NM_000097" sequenceVersion="7" change="c.489_509del" MANESelect="true">
+            <Expression>NM_000097.7:c.489_509del</Expression>
+          </NucleotideExpression>
+          <ProteinExpression sequenceAccessionVersion="NP_000088.3" sequenceAccession="NP_000088" sequenceVersion="3" change="p.Cys164_Val170del">
+            <Expression>NP_000088.3:p.Cys164_Val170del</Expression>
+          </ProteinExpression>
+          <MolecularConsequence ID="SO:0001822" Type="inframe_deletion" DB="SO" />
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef ID="CA212740" DB="ClinGen" />
+        <XRef Type="Allelic variant" ID="612732.0005" DB="OMIM" />
+        <XRef Type="rs" ID="786205054" DB="dbSNP" />
+      </XRefList>
+      <Comment DataSource="NCBI curation" Type="public">NCBI staff reviewed the sequence information reported in PubMed 8990017 to determine the location of this allele on the current reference sequence.</Comment>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_000097.7(CPOX):c.489_509del (p.Cys164_Val170del) AND Coproporphyria" Accession="RCV000000484" Version="5">
+        <ClassifiedConditionList TraitSetID="128">
+          <ClassifiedCondition DB="MedGen" ID="C0342856">Coproporphyria</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="1997-01-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="1997-01-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2020-05-31" MostRecentSubmission="2020-05-31">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">8990017</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="128" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="9639" Type="Disease">
+              <Name>
+                <ElementValue Type="Preferred">Coproporphyria</ElementValue>
+                <XRef ID="190915002" DB="SNOMED CT" />
+              </Name>
+              <XRef ID="C0342856" DB="MedGen" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="20633" SubmissionDate="2020-05-22" DateLastUpdated="2020-05-31" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="612732.0005_COPROPORPHYRIA" title="CPOX, 21-BP DEL_COPROPORPHYRIA" />
+        <ClinVarAccession Accession="SCV000020633" DateUpdated="2020-05-31" DateCreated="2013-04-04" Type="SCV" Version="4" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="1997-01-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">Lamoril et al. (1997) demonstrated a novel heterozygous mutation in the CPO gene in each of 3 unrelated patients with hereditary coproporphyria (HCP; 121300). The diagnosis was based on the observation of typical clinical manifestations, increased excretions of delta-aminolevulinic acid and porphobilinogen in urine and coproporphyrin III in both feces and urine, and 50% decreased COX activity in lymphocytes. One patient was found to have a 21-bp in-frame deletion after nucleotide 483 in exon 1 (484del21).</Attribute>
+              <Citation>
+                <ID Source="PubMed">8990017</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="121300" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="CPOX" />
+          </GeneList>
+          <Name>CPOX, 21-BP DEL</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">21-BP DEL</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="612732.0005" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">COPROPORPHYRIA</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="20633" TraitType="Disease" MappingType="Name" MappingValue="COPROPORPHYRIA" MappingRef="Preferred">
+        <MedGen CUI="C0342856" Name="Coproporphyria" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive RecordType="classified" VariationID="441" VariationName="NG_007480.1:g.(7267_8082)_(8469_9169)del" VariationType="Deletion" Accession="VCV000000441" Version="1" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2023-01-07" DateCreated="2015-08-22" MostRecentSubmission="2015-08-22">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15480" VariationID="441">
+      <GeneList>
+        <Gene Symbol="BCAM" FullName="basal cell adhesion molecule (Lutheran blood group)" GeneID="4059" HGNC_ID="HGNC:6722" Source="submitted" RelationshipType="asserted, but not computed">
+          <Location>
+            <CytogeneticLocation>19q13.32</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="19" Accession="NC_000019.10" start="44809059" stop="44821421" display_start="44809059" display_stop="44821421" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="19" Accession="NC_000019.9" start="45312315" stop="45324677" display_start="45312315" display_stop="45324677" Strand="+" />
+          </Location>
+          <OMIM>612773</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NG_007480.1:g.(7267_8082)_(8469_9169)del</Name>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>19q13.2</CytogeneticLocation>
+      </Location>
+      <OtherNameList>
+        <Name>EX3-4DEL</Name>
+      </OtherNameList>
+      <HGVSlist>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_798" sequenceAccession="LRG_798">
+            <Expression>LRG_798:g.(7267_8082)_(8469_9169)del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_007480.1" sequenceAccession="NG_007480" sequenceVersion="1" change="g.(7267_8082)_(8469_9169)del">
+            <Expression>NG_007480.1:g.(7267_8082)_(8469_9169)del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="612773.0004" DB="OMIM" />
+      </XRefList>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NG_007480.1:g.(7267_8082)_(8469_9169)del AND BLOOD GROUP--LUTHERAN NULL" Accession="RCV000000470" Version="4">
+        <ClassifiedConditionList TraitSetID="125">
+          <ClassifiedCondition DB="MedGen" ID="C4017284">BLOOD GROUP--LUTHERAN NULL</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="2007-03-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2007-03-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2015-08-22" MostRecentSubmission="2015-08-22">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">17319831</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="125" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="9638" Type="BloodGroup">
+              <Name>
+                <ElementValue Type="Preferred">BLOOD GROUP--LUTHERAN NULL</ElementValue>
+                <XRef Type="Allelic variant" ID="612773.0005" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="612773.0006" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="612773.0003" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="612773.0004" DB="OMIM" />
+              </Name>
+              <XRef ID="C4017284" DB="MedGen" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="20619" SubmissionDate="2015-08-20" DateLastUpdated="2015-08-22" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="612773.0004_BLOOD GROUP--LUTHERAN NULL" title="BCAM, EX3-4DEL_BLOOD GROUP--LUTHERAN NULL" />
+        <ClinVarAccession Accession="SCV000020619" DateUpdated="2015-08-22" DateCreated="2013-04-04" Type="SCV" Version="3" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2007-03-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">For discussion of the deletion of exons 3 and 4 in the BCAM gene that was found in compound heterozygous state in a patient with the Lutheran null blood group phenotype (247420) by Karamatic Crew et al. (2007), see 612773.0003.</Attribute>
+              <Citation>
+                <ID Source="PubMed">17319831</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="247420" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="BCAM" />
+          </GeneList>
+          <Name>BCAM, EX3-4DEL</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">EX3-4DEL</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="612773.0004" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">BLOOD GROUP--LUTHERAN NULL</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="20619" TraitType="Disease" MappingType="Name" MappingValue="BLOOD GROUP--LUTHERAN NULL" MappingRef="Preferred">
+        <MedGen CUI="C4017284" Name="BLOOD GROUP--LUTHERAN NULL" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive RecordType="classified" VariationID="838" VariationName="APC, 1-BP DEL, 3720T" VariationType="Deletion" Accession="VCV000000838" Version="2" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2022-12-17" DateCreated="2013-04-04" MostRecentSubmission="2013-04-04">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15877" VariationID="838">
+      <GeneList>
+        <Gene Symbol="APC" FullName="APC regulator of WNT signaling pathway" GeneID="324" HGNC_ID="HGNC:583" Source="submitted" RelationshipType="asserted, but not computed">
+          <Location>
+            <CytogeneticLocation>5q22.2</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="5" Accession="NC_000005.10" start="112707498" stop="112846239" display_start="112707498" display_stop="112846239" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="5" Accession="NC_000005.9" start="112043201" stop="112181935" display_start="112043201" display_stop="112181935" Strand="+" />
+          </Location>
+          <OMIM>611731</OMIM>
+          <Haploinsufficiency last_evaluated="2021-07-18" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=APC">Sufficient evidence for dosage pathogenicity</Haploinsufficiency>
+          <Triplosensitivity last_evaluated="2021-07-18" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=APC">No evidence available</Triplosensitivity>
+          <Property>gene_acmg_incidental_2013</Property>
+          <Property>gene_acmg_incidental_2016</Property>
+          <Property>gene_acmg_incidental_2021</Property>
+          <Property>gene_acmg_incidental_2022</Property>
+        </Gene>
+      </GeneList>
+      <Name>APC, 1-BP DEL, 3720T</Name>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>5q21-q22</CytogeneticLocation>
+      </Location>
+      <OtherNameList>
+        <Name>1-BP DEL, 3720T</Name>
+      </OtherNameList>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="611731.0046" DB="OMIM" />
+      </XRefList>
+      <Comment DataSource="NCBI curation" Type="public">NCBI staff could not confirm the published nucleotide change on current reference sequence after review of PubMed 10782927.</Comment>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="APC, 1-BP DEL, 3720T AND Desmoid tumor caused by somatic mutation" Accession="RCV000000881" Version="4">
+        <ClassifiedConditionList TraitSetID="217">
+          <ClassifiedCondition DB="MedGen" ID="C2675440">Desmoid tumor caused by somatic mutation</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="2000-03-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2000-03-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2013-04-04" MostRecentSubmission="2013-04-04">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">10782927</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="217" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="8516" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">Desmoid tumor, somatic</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Desmoid tumor caused by somatic mutation</ElementValue>
+                <XRef ID="MONDO:0100168" DB="MONDO" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Alternate">Desmoplastic small round cell tumor (DSRCT)</ElementValue>
+              </Symbol>
+              <XRef ID="C2675440" DB="MedGen" />
+              <XRef ID="MONDO:0100168" DB="MONDO" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="21031" SubmissionDate="2020-03-20" DateLastUpdated="2013-04-04" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="611731.0046_DESMOID TUMOR, SOMATIC" title="APC, 1-BP DEL, 3720T_DESMOID TUMOR, SOMATIC" />
+        <ClinVarAccession Accession="SCV000021031" DateUpdated="2013-04-04" DateCreated="2013-04-04" Type="SCV" Version="1" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2000-03-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>somatic</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">Couture et al. (2000) identified a somatic 1-bp deletion (3720delT) in codon 1240 of the APC gene in desmoid tumor tissue from a patient with hereditary desmoid disease (DESMD; 135290) and a germline mutation in the APC gene (611731.0045). Immunohistochemistry on the tumor tissue demonstrated elevated levels of beta-catenin (116806).</Attribute>
+              <Citation>
+                <ID Source="PubMed">10782927</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="135290" Type="MIM" />
+              <XRef DB="OMIM" ID="116806" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="APC" />
+          </GeneList>
+          <Name>APC, 1-BP DEL, 3720T</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">1-BP DEL, 3720T</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="611731.0046" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">DESMOID TUMOR, SOMATIC</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="21031" TraitType="Disease" MappingType="Name" MappingValue="DESMOID TUMOR, SOMATIC" MappingRef="Preferred">
+        <MedGen CUI="C2675440" Name="Desmoid tumor caused by somatic mutation" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="556" VariationName="NM_000140.5(FECH):c.314+6A&gt;C" VariationType="single nucleotide variant" Accession="VCV000000556" Version="1" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2025-01-13" DateCreated="2018-06-22" MostRecentSubmission="2018-06-22">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="15595" VariationID="556">
+      <GeneList>
+        <Gene Symbol="FECH" FullName="ferrochelatase" GeneID="2235" HGNC_ID="HGNC:3647" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>18q21.31</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="18" Accession="NC_000018.10" start="57544377" stop="57586702" display_start="57544377" display_stop="57586702" Strand="-" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="18" Accession="NC_000018.9" start="55212072" stop="55253968" display_start="55212072" display_stop="55253968" Strand="-" />
+          </Location>
+          <OMIM>612386</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_000140.5(FECH):c.314+6A&gt;C</Name>
+      <CanonicalSPDI>NC_000018.10:57573239:T:G</CanonicalSPDI>
+      <VariantType>single nucleotide variant</VariantType>
+      <Location>
+        <CytogeneticLocation>18q21.31</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="18" Accession="NC_000018.10" start="57573240" stop="57573240" display_start="57573240" display_stop="57573240" variantLength="1" positionVCF="57573240" referenceAlleleVCF="T" alternateAlleleVCF="G" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="18" Accession="NC_000018.9" start="55240472" stop="55240472" display_start="55240472" display_stop="55240472" variantLength="1" positionVCF="55240472" referenceAlleleVCF="T" alternateAlleleVCF="G" />
+      </Location>
+      <OtherNameList>
+        <Name>IVS3DS, A-C, +6</Name>
+      </OtherNameList>
+      <HGVSlist>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000018.10" sequenceAccession="NC_000018" sequenceVersion="10" change="g.57573240T&gt;G" Assembly="GRCh38">
+            <Expression>NC_000018.10:g.57573240T&gt;G</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000018.9" sequenceAccession="NC_000018" sequenceVersion="9" change="g.55240472T&gt;G" Assembly="GRCh37">
+            <Expression>NC_000018.9:g.55240472T&gt;G</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_008175.1" sequenceAccession="NG_008175" sequenceVersion="1" change="g.18498A&gt;C">
+            <Expression>NG_008175.1:g.18498A&gt;C</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001371094.1" sequenceAccession="NM_001371094" sequenceVersion="1" change="c.314+6A&gt;C">
+            <Expression>NM_001371094.1:c.314+6A&gt;C</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001627" Type="intron variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001374778.1" sequenceAccession="NM_001374778" sequenceVersion="1" change="c.314+6A&gt;C">
+            <Expression>NM_001374778.1:c.314+6A&gt;C</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001627" Type="intron variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_000140.5" sequenceAccession="NM_000140" sequenceVersion="5" change="c.314+6A&gt;C" MANESelect="true">
+            <Expression>NM_000140.5:c.314+6A&gt;C</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001627" Type="intron variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001012515.4" sequenceAccession="NM_001012515" sequenceVersion="4" change="c.332+6A&gt;C">
+            <Expression>NM_001012515.4:c.332+6A&gt;C</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001627" Type="intron variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001371095.1" sequenceAccession="NM_001371095" sequenceVersion="1" change="c.98+6A&gt;C">
+            <Expression>NM_001371095.1:c.98+6A&gt;C</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001627" Type="intron variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1080" sequenceAccession="LRG_1080">
+            <Expression>LRG_1080:g.18498A&gt;C</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1080t1" sequenceAccession="LRG_1080t1">
+            <Expression>LRG_1080t1:c.314+6A&gt;C</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1080t2" sequenceAccession="LRG_1080t2">
+            <Expression>LRG_1080t2:c.332+6A&gt;C</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef ID="CA251516" DB="ClinGen" />
+        <XRef Type="Allelic variant" ID="612386.0009" DB="OMIM" />
+        <XRef Type="rs" ID="786205246" DB="dbSNP" />
+      </XRefList>
+      <Comment DataSource="NCBI curation" Type="LocationOnGenomeAndProductNotAligned">Variant near exon 3 donor site causes loss of exon 3 in the product.</Comment>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_000140.5(FECH):c.314+6A&gt;C AND Protoporphyria, erythropoietic, 1" Accession="RCV000000586" Version="5">
+        <ClassifiedConditionList TraitSetID="152">
+          <ClassifiedCondition DB="MedGen" ID="C4692546">Protoporphyria, erythropoietic, 1</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="1998-07-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="1998-07-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2018-06-22" MostRecentSubmission="2018-06-22">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">9649563</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="152" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="5814" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">Erythropoietic Protoporphyria, Autosomal Recessive</ElementValue>
+                <XRef ID="NBK100826" DB="GeneReviews" />
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Protoporphyria, erythropoietic, 1</ElementValue>
+                <XRef ID="MONDO:0008319" DB="MONDO" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">FERROCHELATASE DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="177000" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">HEME SYNTHETASE DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="177000" DB="OMIM" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Preferred">EPP1</ElementValue>
+                <XRef Type="MIM" ID="177000" DB="OMIM" />
+              </Symbol>
+              <AttributeSet>
+                <Attribute Type="public definition">Erythropoietic protoporphyria (EPP) is characterized by cutaneous photosensitivity (usually beginning in infancy or childhood) that results in tingling, burning, pain, and itching within 30 minutes after exposure to sun or ultraviolet light and may be accompanied by swelling and redness. Symptoms (which may seem out of proportion to the visible skin lesions) may persist for hours or days after the initial phototoxic reaction. Photosensitivity remains for life. Multiple episodes of acute photosensitivity may lead to chronic changes of sun-exposed skin (lichenification, leathery pseudovesicles, grooving around the lips) and loss of lunulae of the nails. Approximately 20%-30% of individuals with EPP have some degree of liver dysfunction, which is typically mild with slight elevations of the liver enzymes. Up to 5% may develop more advanced liver disease which may be accompanied by motor neuropathy similar to that seen in the acute porphyrias.</Attribute>
+                <XRef ID="NBK100826" DB="GeneReviews" />
+              </AttributeSet>
+              <Citation Type="review" Abbrev="GeneReviews">
+                <ID Source="PubMed">23016163</ID>
+                <ID Source="BookShelf">NBK100826</ID>
+              </Citation>
+              <XRef ID="79278" DB="Orphanet" />
+              <XRef ID="C4692546" DB="MedGen" />
+              <XRef ID="MONDO:0008319" DB="MONDO" />
+              <XRef Type="MIM" ID="177000" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="20735" SubmissionDate="2018-06-19" DateLastUpdated="2018-06-22" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="612386.0009_PROTOPORPHYRIA, ERYTHROPOIETIC, 1" title="FECH, IVS3DS, A-C, +6_PROTOPORPHYRIA, ERYTHROPOIETIC, 1" />
+        <ClinVarAccession Accession="SCV000020735" DateUpdated="2018-06-22" DateCreated="2013-04-04" Type="SCV" Version="4" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="1998-07-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">In a patient with erythropoietic protoporphyria (EPP1; 177000) who had undergone liver transplantation, Bloomer et al. (1998) found a splice site mutation in heterozygous state (IVS3+6A-C) in the FECH gene, resulting in deletion of exon 3 (amino acids 66-105).</Attribute>
+              <Citation>
+                <ID Source="PubMed">9649563</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="177000" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="FECH" />
+          </GeneList>
+          <Name>FECH, IVS3DS, A-C, +6</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">IVS3DS, A-C, +6</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="612386.0009" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">PROTOPORPHYRIA, ERYTHROPOIETIC, 1</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="20735" TraitType="Disease" MappingType="Name" MappingValue="PROTOPORPHYRIA, ERYTHROPOIETIC, 1" MappingRef="Preferred">
+        <MedGen CUI="C4692546" Name="Protoporphyria, erythropoietic, 1" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="1212" VariationName="GNAS, 4.7-KB DEL" VariationType="Deletion" Accession="VCV000001212" Version="1" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2024-11-30" DateCreated="2013-04-04" MostRecentSubmission="2013-04-04">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="16251" VariationID="1212">
+      <GeneList>
+        <Gene Symbol="GNAS" FullName="GNAS complex locus" GeneID="2778" HGNC_ID="HGNC:4392" Source="submitted" RelationshipType="asserted, but not computed">
+          <Location>
+            <CytogeneticLocation>20q13.32</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="20" Accession="NC_000020.11" start="58839748" stop="58911192" display_start="58839748" display_stop="58911192" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="20" Accession="NC_000020.10" start="57414794" stop="57486249" display_start="57414794" display_stop="57486249" Strand="+" />
+          </Location>
+          <OMIM>139320</OMIM>
+          <Haploinsufficiency last_evaluated="2021-01-12" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=GNAS">Sufficient evidence for dosage pathogenicity</Haploinsufficiency>
+          <Triplosensitivity last_evaluated="2021-01-12" ClinGen="https://www.ncbi.nlm.nih.gov/projects/dbvar/ISCA/isca_gene.cgi?sym=GNAS">No evidence available</Triplosensitivity>
+        </Gene>
+        <Gene Symbol="GNAS-AS1" FullName="GNAS antisense RNA 1" GeneID="149775" HGNC_ID="HGNC:24872" Source="submitted" RelationshipType="asserted, but not computed">
+          <Location>
+            <CytogeneticLocation>20q13.32</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="20" Accession="NC_000020.11" start="58818918" stop="58850902" display_start="58818918" display_stop="58850902" Strand="-" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="20" Accession="NC_000020.10" start="57393972" stop="57425957" display_start="57393972" display_stop="57425957" Strand="-" />
+          </Location>
+          <OMIM>610540</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>GNAS, 4.7-KB DEL</Name>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>20q13.2</CytogeneticLocation>
+      </Location>
+      <OtherNameList>
+        <Name>4.7-KB DEL</Name>
+      </OtherNameList>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="139320.0031" DB="OMIM" />
+        <XRef Type="Allelic variant" ID="610540.0001" DB="OMIM" />
+      </XRefList>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="GNAS, 4.7-KB DEL AND Pseudohypoparathyroidism type 1B" Accession="RCV000001271" Version="9">
+        <ClassifiedConditionList TraitSetID="321">
+          <ClassifiedCondition DB="MedGen" ID="C1864100">Pseudohypoparathyroidism type 1B</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="2005-01-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2005-01-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2013-04-04" MostRecentSubmission="2013-04-04">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">15592469</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="321" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="4057" Type="Disease">
+              <Name>
+                <ElementValue Type="Preferred">Pseudohypoparathyroidism type 1B</ElementValue>
+                <XRef ID="Pseudohypoparathyroidism+type+1B/6036" DB="Genetic Alliance" />
+                <XRef ID="MONDO:0011301" DB="MONDO" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Pseudohypoparathyroidism Type IB</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">PHP IB</ElementValue>
+                <XRef Type="MIM" ID="603233" DB="OMIM" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Preferred">PHP1B</ElementValue>
+                <XRef Type="MIM" ID="603233" DB="OMIM" />
+              </Symbol>
+              <AttributeSet>
+                <Attribute Type="public definition">Disorders of GNAS inactivation include the phenotypes pseudohypoparathyroidism Ia, Ib, and Ic (PHP-Ia, -Ib, -Ic), pseudopseudohypoparathyroidism (PPHP), progressive osseous heteroplasia (POH), and osteoma cutis (OC). PHP-Ia and PHP-Ic are characterized by: End-organ resistance to endocrine hormones including parathyroid hormone (PTH), thyroid-stimulating hormone (TSH), gonadotropins (LH and FSH), growth hormone-releasing hormone (GHRH), and CNS neurotransmitters (leading to obesity and variable degrees of intellectual disability and developmental delay); and The Albright hereditary osteodystrophy (AHO) phenotype (short stature, round facies, and subcutaneous ossifications) and brachydactyly type E (shortening mainly of the 4th and/or 5th metacarpals and metatarsals and distal phalanx of the thumb). Although PHP-Ib is characterized principally by PTH resistance, some individuals also have partial TSH resistance and mild features of AHO (e.g., brachydactyly). PPHP, a more limited form of PHP-Ia, is characterized by various manifestations of the AHO phenotype without the hormone resistance or obesity. POH and OC are even more restricted variants of PPHP: POH consists of dermal ossification beginning in infancy, followed by increasing and extensive bone formation in deep muscle and fascia. OC consists of extra-skeletal ossification that is limited to the dermis and subcutaneous tissues.</Attribute>
+                <XRef ID="NBK459117" DB="GeneReviews" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="GARD id" integerValue="10680" />
+                <XRef ID="10680" DB="Office of Rare Diseases" />
+              </AttributeSet>
+              <Citation Type="review" Abbrev="GeneReviews">
+                <ID Source="PubMed">29072892</ID>
+                <ID Source="BookShelf">NBK459117</ID>
+              </Citation>
+              <XRef ID="94089" DB="Orphanet" />
+              <XRef ID="C1864100" DB="MedGen" />
+              <XRef ID="MONDO:0011301" DB="MONDO" />
+              <XRef Type="MIM" ID="603233" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="21421" SubmissionDate="2012-04-27" DateLastUpdated="2013-04-04" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="610540.0001_PSEUDOHYPOPARATHYROIDISM, TYPE IB" title="GNASAS, 4.7-KB DEL _PSEUDOHYPOPARATHYROIDISM, TYPE IB" />
+        <ClinVarAccession Accession="SCV000021421" DateUpdated="2013-04-04" DateCreated="2013-04-04" Type="SCV" Version="1" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2005-01-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">In 2 unrelated kindreds with pseudohypoparathyroidism type Ib (603233), Bastepe et al. (2005) identified a 4.7-kb deletion that removed the differentially methylated region of the GNAS gene (139320.0031) encompassing the NESP55 region and exons 3 and 4 of the GNAS antisense transcript. When inherited from a female, the deletion abolished all maternal GNAS imprints and derepressed maternally silenced transcripts, suggesting that the deleted region contains a cis-acting element that controls imprinting of the maternal GNAS allele.</Attribute>
+              <Citation>
+                <ID Source="PubMed">15592469</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="603233" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="GNASAS" />
+          </GeneList>
+          <Name>GNASAS, 4.7-KB DEL</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">4.7-KB DEL</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="610540.0001" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">PSEUDOHYPOPARATHYROIDISM, TYPE IB</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="21421" TraitType="Disease" MappingType="Name" MappingValue="PSEUDOHYPOPARATHYROIDISM, TYPE IB" MappingRef="Preferred">
+        <MedGen CUI="C1864100" Name="Pseudohypoparathyroidism type 1B" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="1521" VariationName="NM_000237.3(LPL):c.898_1019-1234dup" VariationType="Duplication" Accession="VCV000001521" Version="1" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2025-01-13" DateCreated="2017-12-15" MostRecentSubmission="2017-12-15">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="16560" VariationID="1521">
+      <GeneList>
+        <Gene Symbol="LPL" FullName="lipoprotein lipase" GeneID="4023" HGNC_ID="HGNC:6677" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>8p21.3</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="8" Accession="NC_000008.11" start="19939253" stop="19967259" display_start="19939253" display_stop="19967259" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="8" Accession="NC_000008.10" start="19796581" stop="19824769" display_start="19796581" display_stop="19824769" Strand="+" />
+          </Location>
+          <OMIM>609708</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_000237.3(LPL):c.898_1019-1234dup</Name>
+      <VariantType>Duplication</VariantType>
+      <Location>
+        <CytogeneticLocation>8p21.3</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="8" Accession="NC_000008.11" start="19955962" stop="19955963" display_start="19955962" display_stop="19955963" variantLength="2064" positionVCF="19955962" referenceAlleleVCF="A" alternateAlleleVCF="AGGGCTCTGCTTGAGTTGTAGAAAGAACCGCTGCAACAATCTGGGCTATGAGATCAATAAAGTCAGAGCCAAAAGAAGCAGCAAAATGTACCTGAAGACTCGTTCTCAGATGCCCTACAAAGGTAGGCTGGAGACTGTTGTAAATAAGGAAACCAAGGAGTCCTATTTCATCATGCTCACTGCATCACATGTACTGATTCTGTCCATTGGAACAGAGATGATGACTGGTGTTACTAAACCCTGAGCCCTGGTGTTTCTGTTGATAGGGGGTTGCATTGATCCATTTGTCTGAGGCTTCTAATTCCCATTGTCAGCAAGGTCCCAGTGCTCAGTGTGGGATTTGCAGCCTTGCTCGCTGCCCTCCCCTGTAAATGTGGCCATTAGCATGGGCTAGGCTATCAGCACAGAGCTCAGAGCTCATTTGGAACCATCCACCTCGGGTCAACAAACTATAACCCTTGTGCCAAATCCAGCCTACTTCCTGCTTTTGTAAATAGTTTTTTTAAAACTTTTAAGTTCAGGGGTACGTATGTAGGTTTGCTAAAAAGGTAAACTTGTGACATGGGAGTTTGTTGTCCAGAATATTCCATCACCCAGGTATTAAGCTTAGTACCCATTAGTTACTTTTCCTGAAGCTCTCCCTCCTCCCACCCTCTGGGAGGCCCCAGTGTCTGTTGTTCCCCTCTATGTGCTCATGCAAAGTTTTATTAGGACACAGCCACACACATTCATTACCATATTGTCAAAGGCTGGTTTCATGCCACCATAACAGAGTTGATAGCCCACAGAGCCTAAAATATTTACTCCCTGGCCCTTTACAGAATGTTCACAACTTACATAAAGGCAAGGACCATCTGTCTTATTTATTTATTTATTTAATTTGAGATGAAGTCTAGCTTTCTCCTAGGCTGGAGGAGAGGGGCATGATCTTGGCTCACCACAACCTCTGCCTCCCGGGTTCAAATGATTCCCCTGCCTCAGCCTCCGGAGTAGCTGGGATAACAGGCATGCACCATCATGCCCAGCTAATTTTTGTATTTTTAGTAGAGAGGGGGTTTCACCGTGTTGACCAGGCTGGTCTCGAACTGCTGACCTCAGGTGATCTGCCCTCCTTGGCCTCATCTGTCTTTTTAAATGCAACTATTCCTGGAAGGCAAGAATATCTCACACCTTCTAAGATACTGCCATTTTGCCAGGAGTTTGTTTCACACTTGAATTTCAAGCTTGGCCTCTTGTTTAGAGGCAGACCTAAAGGAATGGTCGGAAAATGAGAGAGGAGGTCTTCGGATAAATCCGGTGAGAGGGACCAACTTCAGGAAGGGTGGCTTTTGTGGAATCCAGATGGAAACCTGAGGGAAGGGATGATATTAAAGAACAGTGGCCCCAGGTAAAACATATGGCACCCATGTGTAAGGTGATTCTTAGAATCTGTAGAGGTGTCTTTCGTGGTATAGAGGTTGAGGCACCTGTGCTTCAAGGAAACCTTAACTCTTCAAAATCAGGCAATGCGTATGAGGTAAAGAGAGGACTGTGGGACCATAATCTTGAAGACACAGACAGGCTTCACTCATCCCTGCCTCCTGCACCAGTGGGTTCAAGGCTCTGTCAGTGTCCCCTAGGGGCACCTCACCACTCCCAGCTTCTTCAGCTCTGGCCTGTCCTGCTGCCTGCAAGGGTTTTGCTTAATTCTCAATTCAATGTCTCTTCATCTTTTAGCAGCTGTGGGGTTTTGTTGTTGTTCTTCTGTTTTTGCTTAGTATCTGACTACTTTTTAATTATAAAAAGAGATGTATCTAAACAAAATAGAGATTGTTATCAGAAGTTCACAACATTTATTAAAAATTTTTTCACCTGGACAAGAGTCTAAAGCAGCATAAAAATATGGTCTGCTATATTCTAAACCATCAGTCTTAAGAGATCTGTGTCTCAGCTTAAGAGAAAATACATTTAATAGACAGTAACACAAATAAGAAAAAAATCTGACCAAGGATAGTGGGATATAGAAGAAAAAACATTCCAAGAATTATTTTATTTATTTATTTATTTATTTATTTATTTATTTATT" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="8" Accession="NC_000008.10" start="19813473" stop="19813474" display_start="19813473" display_stop="19813474" variantLength="2064" positionVCF="19813473" referenceAlleleVCF="A" alternateAlleleVCF="AGGGCTCTGCTTGAGTTGTAGAAAGAACCGCTGCAACAATCTGGGCTATGAGATCAATAAAGTCAGAGCCAAAAGAAGCAGCAAAATGTACCTGAAGACTCGTTCTCAGATGCCCTACAAAGGTAGGCTGGAGACTGTTGTAAATAAGGAAACCAAGGAGTCCTATTTCATCATGCTCACTGCATCACATGTACTGATTCTGTCCATTGGAACAGAGATGATGACTGGTGTTACTAAACCCTGAGCCCTGGTGTTTCTGTTGATAGGGGGTTGCATTGATCCATTTGTCTGAGGCTTCTAATTCCCATTGTCAGCAAGGTCCCAGTGCTCAGTGTGGGATTTGCAGCCTTGCTCGCTGCCCTCCCCTGTAAATGTGGCCATTAGCATGGGCTAGGCTATCAGCACAGAGCTCAGAGCTCATTTGGAACCATCCACCTCGGGTCAACAAACTATAACCCTTGTGCCAAATCCAGCCTACTTCCTGCTTTTGTAAATAGTTTTTTTAAAACTTTTAAGTTCAGGGGTACGTATGTAGGTTTGCTAAAAAGGTAAACTTGTGACATGGGAGTTTGTTGTCCAGAATATTCCATCACCCAGGTATTAAGCTTAGTACCCATTAGTTACTTTTCCTGAAGCTCTCCCTCCTCCCACCCTCTGGGAGGCCCCAGTGTCTGTTGTTCCCCTCTATGTGCTCATGCAAAGTTTTATTAGGACACAGCCACACACATTCATTACCATATTGTCAAAGGCTGGTTTCATGCCACCATAACAGAGTTGATAGCCCACAGAGCCTAAAATATTTACTCCCTGGCCCTTTACAGAATGTTCACAACTTACATAAAGGCAAGGACCATCTGTCTTATTTATTTATTTATTTAATTTGAGATGAAGTCTAGCTTTCTCCTAGGCTGGAGGAGAGGGGCATGATCTTGGCTCACCACAACCTCTGCCTCCCGGGTTCAAATGATTCCCCTGCCTCAGCCTCCGGAGTAGCTGGGATAACAGGCATGCACCATCATGCCCAGCTAATTTTTGTATTTTTAGTAGAGAGGGGGTTTCACCGTGTTGACCAGGCTGGTCTCGAACTGCTGACCTCAGGTGATCTGCCCTCCTTGGCCTCATCTGTCTTTTTAAATGCAACTATTCCTGGAAGGCAAGAATATCTCACACCTTCTAAGATACTGCCATTTTGCCAGGAGTTTGTTTCACACTTGAATTTCAAGCTTGGCCTCTTGTTTAGAGGCAGACCTAAAGGAATGGTCGGAAAATGAGAGAGGAGGTCTTCGGATAAATCCGGTGAGAGGGACCAACTTCAGGAAGGGTGGCTTTTGTGGAATCCAGATGGAAACCTGAGGGAAGGGATGATATTAAAGAACAGTGGCCCCAGGTAAAACATATGGCACCCATGTGTAAGGTGATTCTTAGAATCTGTAGAGGTGTCTTTCGTGGTATAGAGGTTGAGGCACCTGTGCTTCAAGGAAACCTTAACTCTTCAAAATCAGGCAATGCGTATGAGGTAAAGAGAGGACTGTGGGACCATAATCTTGAAGACACAGACAGGCTTCACTCATCCCTGCCTCCTGCACCAGTGGGTTCAAGGCTCTGTCAGTGTCCCCTAGGGGCACCTCACCACTCCCAGCTTCTTCAGCTCTGGCCTGTCCTGCTGCCTGCAAGGGTTTTGCTTAATTCTCAATTCAATGTCTCTTCATCTTTTAGCAGCTGTGGGGTTTTGTTGTTGTTCTTCTGTTTTTGCTTAGTATCTGACTACTTTTTAATTATAAAAAGAGATGTATCTAAACAAAATAGAGATTGTTATCAGAAGTTCACAACATTTATTAAAAATTTTTTCACCTGGACAAGAGTCTAAAGCAGCATAAAAATATGGTCTGCTATATTCTAAACCATCAGTCTTAAGAGATCTGTGTCTCAGCTTAAGAGAAAATACATTTAATAGACAGTAACACAAATAAGAAAAAAATCTGACCAAGGATAGTGGGATATAGAAGAAAAAACATTCCAAGAATTATTTTATTTATTTATTTATTTATTTATTTATTTATTTATT" />
+      </Location>
+      <OtherNameList>
+        <Name>2-KB DUP</Name>
+      </OtherNameList>
+      <HGVSlist>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000008.10" sequenceAccession="NC_000008" sequenceVersion="10" change="g.19813474_19815537dup" Assembly="GRCh37">
+            <Expression>NC_000008.10:g.19813474_19815537dup</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000008.11" sequenceAccession="NC_000008" sequenceVersion="11" change="g.19955963_19958026dup" Assembly="GRCh38">
+            <Expression>NC_000008.11:g.19955963_19958026dup</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_008855.2" sequenceAccession="NG_008855" sequenceVersion="2" change="g.59247_61310dup">
+            <Expression>NG_008855.2:g.59247_61310dup</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_000237.3" sequenceAccession="NM_000237" sequenceVersion="3" change="c.898_1019-1234dup" MANESelect="true">
+            <Expression>NM_000237.3:c.898_1019-1234dup</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001575" Type="splice donor variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1298" sequenceAccession="LRG_1298">
+            <Expression>LRG_1298:g.59247_61310dup</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1298t1" sequenceAccession="LRG_1298t1">
+            <Expression>LRG_1298t1:c.898_1019-1234dup</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef ID="nssv1415026" DB="dbVar" />
+        <XRef ID="nsv513798" DB="dbVar" />
+        <XRef Type="Allelic variant" ID="609708.0004" DB="OMIM" />
+        <XRef ID="CA2695199656" DB="ClinGen" />
+      </XRefList>
+      <Comment DataSource="NCBI curation" Type="public">NCBI staff provided HGVS expressions for OMIM allelic variant 609708.0004 from the sequence across the breakpoint in Figure 3 of the paper by Devlin et al., 1990 (PubMed 2294743).</Comment>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_000237.3(LPL):c.898_1019-1234dup AND Hyperlipoproteinemia, type I" Accession="RCV000001585" Version="3">
+        <ClassifiedConditionList TraitSetID="396">
+          <ClassifiedCondition DB="MedGen" ID="C0023817">Hyperlipoproteinemia, type I</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="1990-01-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="1990-01-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2017-12-15" MostRecentSubmission="2017-12-15">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <CitationText>Devlin, R., Henderson, H., Monsalve, V., Brunzell, J., Deeb, S., Hayden, M. R. The molecular biology of hypertriglyceridemia: characterization of mutations in patients with lipoprotein lipase deficiency. (Abstract) Am. J. Hum. Genet. 45 (suppl.): A4, 1989.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2294743</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="396" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="2362" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">Familial hyperlipo-proteinemia type 1</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipemia essential familial</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">HYPERLIPOPROTEINEMIA, TYPE IA</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">LIPOPROTEIN LIPASE DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0029" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0018" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0005" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0027" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0034" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0012" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0026" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0025" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0024" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0039" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0007" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0021" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0003" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0010" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0030" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0009" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0020" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0019" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0004" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0002" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0011" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0031" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0001" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0037" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0041" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0017" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0036" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0023" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0006" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0016" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0028" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0013" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0040" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0008" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0015" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">LPL DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Lipase D deficiency</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Familial Lipoprotein Lipase Deficiency</ElementValue>
+                <XRef ID="238086005" DB="SNOMED CT" />
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Hyperlipoproteinemia, type I</ElementValue>
+                <XRef ID="Hyperlipoproteinemia+type+1/3574" DB="Genetic Alliance" />
+                <XRef ID="275598004" DB="SNOMED CT" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipoproteinemia type 1</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperchylomicro-nemia familial</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Familial chylomicronemia</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipemia idiopathic Burger-Grutz type</ElementValue>
+              </Name>
+              <AttributeSet>
+                <Attribute Type="GARD id" integerValue="12241" />
+                <XRef ID="12241" DB="Office of Rare Diseases" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="public definition">Familial lipoprotein lipase (LPL) deficiency usually presents in childhood and is characterized by very severe hypertriglyceridemia with episodes of abdominal pain, recurrent acute pancreatitis, eruptive cutaneous xanthomata, and hepatosplenomegaly. Clearance of chylomicrons from the plasma is impaired, causing triglycerides to accumulate in plasma and the plasma to have a milky (lactescent or lipemic) appearance. Symptoms usually resolve with restriction of total dietary fat to ≤20 g/day.</Attribute>
+                <XRef ID="NBK1308" DB="GeneReviews" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+                <XRef ID="GTR000030379" DB="Genetic Testing Registry (GTR)" />
+                <XRef ID="GTR000511673" DB="Genetic Testing Registry (GTR)" />
+                <XRef ID="GTR000511672" DB="Genetic Testing Registry (GTR)" />
+              </AttributeSet>
+              <Citation Type="review" Abbrev="GeneReviews">
+                <ID Source="PubMed">20301485</ID>
+                <ID Source="BookShelf">NBK1308</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ES, 2012">
+                <ID Source="PubMed">22962670</ID>
+                <ID Source="pmc">3431581</ID>
+              </Citation>
+              <XRef ID="309015" DB="Orphanet" />
+              <XRef ID="444490" DB="Orphanet" />
+              <XRef ID="C0023817" DB="MedGen" />
+              <XRef ID="MONDO:0009387" DB="MONDO" />
+              <XRef Type="MIM" ID="238600" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="21741" SubmissionDate="2017-12-11" DateLastUpdated="2017-12-15" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="609708.0004_LIPOPROTEIN LIPASE DEFICIENCY" title="LPL, 2-KB DUP_LIPOPROTEIN LIPASE DEFICIENCY" />
+        <ClinVarAccession Accession="SCV000021741" DateUpdated="2017-12-15" DateCreated="2013-04-04" Type="SCV" Version="2" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="1990-01-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">Devlin et al. (1989, 1990) found that approximately 25% of patients of European extraction with lipoprotein lipase deficiency (238600) have a 2-kb direct tandem duplication in the LPL gene between exon 6 and an Alu element within intron 6. Since this appears in persons of different European ancestries, the mutation probably predates the spread of the individual populations.</Attribute>
+              <Citation>
+                <ID Source="PubMed">2294743</ID>
+              </Citation>
+              <Citation>
+                <CitationText>Devlin, R., Henderson, H., Monsalve, V., Brunzell, J., Deeb, S., Hayden, M. R. The molecular biology of hypertriglyceridemia: characterization of mutations in patients with lipoprotein lipase deficiency. (Abstract) Am. J. Hum. Genet. 45 (suppl.): A4, 1989.</CitationText>
+              </Citation>
+              <XRef DB="OMIM" ID="238600" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="LPL" />
+          </GeneList>
+          <Name>LPL, 2-KB DUP</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">2-KB DUP</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="609708.0004" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">LIPOPROTEIN LIPASE DEFICIENCY</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="21741" TraitType="Disease" MappingType="Name" MappingValue="LIPOPROTEIN LIPASE DEFICIENCY" MappingRef="Preferred">
+        <MedGen CUI="C0023817" Name="Hyperlipoproteinemia, type I" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="1523" VariationName="NG_008855.2:g.(51625_55052)_(57638_59124)del" VariationType="Deletion" Accession="VCV000001523" Version="1" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2025-01-13" DateCreated="2017-12-15" MostRecentSubmission="2017-12-15">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="16562" VariationID="1523">
+      <GeneList>
+        <Gene Symbol="LPL" FullName="lipoprotein lipase" GeneID="4023" HGNC_ID="HGNC:6677" Source="submitted" RelationshipType="asserted, but not computed">
+          <Location>
+            <CytogeneticLocation>8p21.3</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="8" Accession="NC_000008.11" start="19939253" stop="19967259" display_start="19939253" display_stop="19967259" Strand="+" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="8" Accession="NC_000008.10" start="19796581" stop="19824769" display_start="19796581" display_stop="19824769" Strand="+" />
+          </Location>
+          <OMIM>609708</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NG_008855.2:g.(51625_55052)_(57638_59124)del</Name>
+      <VariantType>Deletion</VariantType>
+      <Location>
+        <CytogeneticLocation>8p22</CytogeneticLocation>
+      </Location>
+      <OtherNameList>
+        <Name>6-KB DEL</Name>
+      </OtherNameList>
+      <HGVSlist>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_008855.2" sequenceAccession="NG_008855" sequenceVersion="2" change="g.(51625_55052)_(57638_59124)del">
+            <Expression>NG_008855.2:g.(51625_55052)_(57638_59124)del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_1298" sequenceAccession="LRG_1298">
+            <Expression>LRG_1298:g.(51625_55052)_(57638_59124)del</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="609708.0005" DB="OMIM" />
+      </XRefList>
+      <Comment DataSource="NCBI curation" Type="public">NCBI staff provided an HGVS expression for allelic variant 609708.0005 from the description 'a 6-kb deletion in the LPL gene, with breakpoints in introns 2 and 5'</Comment>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NG_008855.2:g.(51625_55052)_(57638_59124)del AND Hyperlipoproteinemia, type I" Accession="RCV000001587" Version="4">
+        <ClassifiedConditionList TraitSetID="396">
+          <ClassifiedCondition DB="MedGen" ID="C0023817">Hyperlipoproteinemia, type I</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="1990-01-01" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="1990-01-01" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2017-12-15" MostRecentSubmission="2017-12-15">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <CitationText>Devlin, R., Henderson, H., Monsalve, V., Brunzell, J., Deeb, S., Hayden, M. R. The molecular biology of hypertriglyceridemia: characterization of mutations in patients with lipoprotein lipase deficiency. (Abstract) Am. J. Hum. Genet. 45 (suppl.): A4, 1989.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2294743</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="396" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="2362" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">Familial hyperlipo-proteinemia type 1</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipemia essential familial</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">HYPERLIPOPROTEINEMIA, TYPE IA</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">LIPOPROTEIN LIPASE DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0029" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0018" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0005" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0027" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0034" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0012" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0026" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0025" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0024" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0039" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0007" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0021" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0003" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0010" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0030" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0009" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0020" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0019" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0004" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0002" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0011" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0031" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0001" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0037" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0041" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0017" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0036" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0023" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0006" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0016" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0028" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0013" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0040" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0008" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="609708.0015" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">LPL DEFICIENCY</ElementValue>
+                <XRef Type="MIM" ID="238600" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Lipase D deficiency</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Familial Lipoprotein Lipase Deficiency</ElementValue>
+                <XRef ID="238086005" DB="SNOMED CT" />
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Hyperlipoproteinemia, type I</ElementValue>
+                <XRef ID="Hyperlipoproteinemia+type+1/3574" DB="Genetic Alliance" />
+                <XRef ID="275598004" DB="SNOMED CT" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipoproteinemia type 1</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperchylomicro-nemia familial</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Familial chylomicronemia</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Hyperlipemia idiopathic Burger-Grutz type</ElementValue>
+              </Name>
+              <AttributeSet>
+                <Attribute Type="GARD id" integerValue="12241" />
+                <XRef ID="12241" DB="Office of Rare Diseases" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="public definition">Familial lipoprotein lipase (LPL) deficiency usually presents in childhood and is characterized by very severe hypertriglyceridemia with episodes of abdominal pain, recurrent acute pancreatitis, eruptive cutaneous xanthomata, and hepatosplenomegaly. Clearance of chylomicrons from the plasma is impaired, causing triglycerides to accumulate in plasma and the plasma to have a milky (lactescent or lipemic) appearance. Symptoms usually resolve with restriction of total dietary fat to ≤20 g/day.</Attribute>
+                <XRef ID="NBK1308" DB="GeneReviews" />
+              </AttributeSet>
+              <AttributeSet>
+                <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+                <XRef ID="GTR000030379" DB="Genetic Testing Registry (GTR)" />
+                <XRef ID="GTR000511673" DB="Genetic Testing Registry (GTR)" />
+                <XRef ID="GTR000511672" DB="Genetic Testing Registry (GTR)" />
+              </AttributeSet>
+              <Citation Type="review" Abbrev="GeneReviews">
+                <ID Source="PubMed">20301485</ID>
+                <ID Source="BookShelf">NBK1308</ID>
+              </Citation>
+              <Citation Type="general" Abbrev="ES, 2012">
+                <ID Source="PubMed">22962670</ID>
+                <ID Source="pmc">3431581</ID>
+              </Citation>
+              <XRef ID="309015" DB="Orphanet" />
+              <XRef ID="444490" DB="Orphanet" />
+              <XRef ID="C0023817" DB="MedGen" />
+              <XRef ID="MONDO:0009387" DB="MONDO" />
+              <XRef Type="MIM" ID="238600" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="21743" SubmissionDate="2017-12-11" DateLastUpdated="2017-12-15" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="609708.0005_LIPOPROTEIN LIPASE DEFICIENCY" title="LPL, 6-KB DEL_LIPOPROTEIN LIPASE DEFICIENCY" />
+        <ClinVarAccession Accession="SCV000021743" DateUpdated="2017-12-15" DateCreated="2013-04-04" Type="SCV" Version="2" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="1990-01-01">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">In 1 family with lipoprotein lipase deficiency (238600), Devlin et al. (1989, 1990) found a 6-kb deletion in the LPL gene, with breakpoints in introns 2 and 5.</Attribute>
+              <Citation>
+                <ID Source="PubMed">2294743</ID>
+              </Citation>
+              <Citation>
+                <CitationText>Devlin, R., Henderson, H., Monsalve, V., Brunzell, J., Deeb, S., Hayden, M. R. The molecular biology of hypertriglyceridemia: characterization of mutations in patients with lipoprotein lipase deficiency. (Abstract) Am. J. Hum. Genet. 45 (suppl.): A4, 1989.</CitationText>
+              </Citation>
+              <XRef DB="OMIM" ID="238600" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="LPL" />
+          </GeneList>
+          <Name>LPL, 6-KB DEL</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">6-KB DEL</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="609708.0005" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">LIPOPROTEIN LIPASE DEFICIENCY</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="21743" TraitType="Disease" MappingType="Name" MappingValue="LIPOPROTEIN LIPASE DEFICIENCY" MappingRef="Preferred">
+        <MedGen CUI="C0023817" Name="Hyperlipoproteinemia, type I" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+<VariationArchive VariationID="984" VariationName="NM_024782.3(NHEJ1):c.177+1_177+3delinsTT" VariationType="Indel" Accession="VCV000000984" Version="2" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2024-09-01" DateCreated="2013-09-21" MostRecentSubmission="2024-09-01">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="16023" VariationID="984">
+      <GeneList>
+        <Gene Symbol="NHEJ1" FullName="non-homologous end joining factor 1" GeneID="79840" HGNC_ID="HGNC:25737" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>2q35</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="219069357" stop="219160815" display_start="219069357" display_stop="219160815" Strand="-" />
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="219940045" stop="220025586" display_start="219940045" display_stop="220025586" Strand="-" />
+          </Location>
+          <OMIM>611290</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_024782.3(NHEJ1):c.177+1_177+3delinsTT</Name>
+      <CanonicalSPDI>NC_000002.12:219158182:TAC:AA</CanonicalSPDI>
+      <VariantType>Indel</VariantType>
+      <Location>
+        <CytogeneticLocation>2q35</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="2" Accession="NC_000002.12" start="219158183" stop="219158185" display_start="219158183" display_stop="219158185" variantLength="3" positionVCF="219158183" referenceAlleleVCF="TAC" alternateAlleleVCF="AA" />
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="2" Accession="NC_000002.11" start="220022905" stop="220022907" display_start="220022905" display_stop="220022907" variantLength="3" positionVCF="220022905" referenceAlleleVCF="TAC" alternateAlleleVCF="AA" />
+      </Location>
+      <HGVSlist>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000002.11" sequenceAccession="NC_000002" sequenceVersion="11" change="g.220022905_220022907delinsAA" Assembly="GRCh37">
+            <Expression>NC_000002.11:g.220022905_220022907delinsAA</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000002.12" sequenceAccession="NC_000002" sequenceVersion="12" change="g.219158183_219158185delinsAA" Assembly="GRCh38">
+            <Expression>NC_000002.12:g.219158183_219158185delinsAA</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_007880.1" sequenceAccession="NG_007880" sequenceVersion="1" change="g.7681_7683delinsTT">
+            <Expression>NG_007880.1:g.7681_7683delinsTT</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_024782.3" sequenceAccession="NM_024782" sequenceVersion="3" change="c.177+1_177+3delinsTT" MANESelect="true">
+            <Expression>NM_024782.3:c.177+1_177+3delinsTT</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001575" Type="splice donor variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001377499.1" sequenceAccession="NM_001377499" sequenceVersion="1" change="c.177+1_177+3delinsTT">
+            <Expression>NM_001377499.1:c.177+1_177+3delinsTT</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001575" Type="splice donor variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_001377498.1" sequenceAccession="NM_001377498" sequenceVersion="1" change="c.177+1_177+3delinsTT">
+            <Expression>NM_001377498.1:c.177+1_177+3delinsTT</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001575" Type="splice donor variant" DB="SO" />
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="LRG_90" sequenceAccession="LRG_90">
+            <Expression>LRG_90:g.7681_7683delinsTT</Expression>
+          </NucleotideExpression>
+        </HGVS>
+      </HGVSlist>
+      <XRefList>
+        <XRef Type="Allelic variant" ID="611290.0004" DB="OMIM" />
+        <XRef Type="rs" ID="886037606" DB="dbSNP" />
+        <XRef ID="CA10575466" DB="ClinGen" />
+      </XRefList>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_024782.3(NHEJ1):c.177+1_177+3delinsTT AND Cernunnos-XLF deficiency" Accession="RCV000001035" Version="5">
+        <ClassifiedConditionList TraitSetID="258">
+          <ClassifiedCondition DB="MedGen" ID="C1969799">Cernunnos-XLF deficiency</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>no assertion criteria provided</ReviewStatus>
+            <Description DateLastEvaluated="2006-01-27" SubmissionCount="1">Pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2006-01-27" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2013-09-21" MostRecentSubmission="2024-09-01">
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description>Pathogenic</Description>
+        <Citation Type="general">
+          <ID Source="PubMed">16439204</ID>
+        </Citation>
+        <ConditionList>
+          <TraitSet ID="258" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="3718" Type="Disease">
+              <Name>
+                <ElementValue Type="Alternate">SCID, AUTOSOMAL RECESSIVE, T CELL-NEGATIVE, B CELL-NEGATIVE, NK CELL-POSITIVE, WITH MICROCEPHALY, GROWTH RETARDATION, AND SENSITIVITY TO IONIZING RADIATION</ElementValue>
+                <XRef Type="MIM" ID="611291" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">NHEJ1 SYNDROME</ElementValue>
+                <XRef Type="MIM" ID="611291" DB="OMIM" />
+              </Name>
+              <Name>
+                <ElementValue Type="Preferred">Cernunnos-XLF deficiency</ElementValue>
+                <XRef ID="MONDO:0012650" DB="MONDO" />
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">Severe combined immunodeficiency with sensitivity to ionizing radiation due to NHEJ1 deficiency</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">SCID, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive, and sensitivity to ionizing radiation due to NHEJ1 deficiency</ElementValue>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">IMMUNODEFICIENCY 124, SEVERE COMBINED</ElementValue>
+                <XRef Type="MIM" ID="611291" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0002" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0008" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0003" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0001" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0007" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0005" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0004" DB="OMIM" />
+                <XRef Type="Allelic variant" ID="611290.0006" DB="OMIM" />
+              </Name>
+              <Symbol>
+                <ElementValue Type="Preferred">IMD124</ElementValue>
+                <XRef Type="MIM" ID="611291" DB="OMIM" />
+              </Symbol>
+              <AttributeSet>
+                <Attribute Type="GARD id" integerValue="17045" />
+                <XRef ID="17045" DB="Office of Rare Diseases" />
+              </AttributeSet>
+              <XRef ID="169079" DB="Orphanet" />
+              <XRef ID="C1969799" DB="MedGen" />
+              <XRef ID="MONDO:0012650" DB="MONDO" />
+              <XRef Type="MIM" ID="611291" DB="OMIM" />
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="21185" SubmissionDate="2013-09-19" DateLastUpdated="2024-09-01" DateCreated="2013-04-04" ContributesToAggregateClassification="true">
+        <ClinVarSubmissionID localKey="611290.0004_IMMUNODEFICIENCY 124, SEVERE COMBINED" title="NHEJ1, 1-BP DEL, 267G AND IVS2DS, A-T, +3_IMMUNODEFICIENCY 124, SEVERE COMBINED" />
+        <ClinVarAccession Accession="SCV000021185" DateUpdated="2024-09-01" DateCreated="2013-04-04" Type="SCV" Version="4" SubmitterName="OMIM" OrgID="3" OrganizationCategory="resource" />
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2006-01-27">
+          <ReviewStatus>no assertion criteria provided</ReviewStatus>
+          <GermlineClassification>Pathogenic</GermlineClassification>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>germline</Origin>
+              <Species>human</Species>
+              <AffectedStatus>not provided</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>literature only</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">In 2 Turkish sibs with severe combined immunodeficiency-124 (IMD124; 611291), Buck et al. (2006) identified a homozygous deletion of G267, the last nucleotide of exon 2 in the NHEJ1 gene, as well as a homozygous A-to-T change 3 nucleotides downstream in intron 2. These associated mutations resulted in a mixed RNA population in which normally spliced RNAs carried the G267 deletion, which led to a frameshift and premature termination, and numerous aberrant splicing events led to severely truncated proteins. The parents of the patients were consanguineous.</Attribute>
+              <Citation>
+                <ID Source="PubMed">16439204</ID>
+              </Citation>
+              <XRef DB="OMIM" ID="611291" Type="MIM" />
+            </ObservedData>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="NHEJ1" />
+          </GeneList>
+          <Name>NHEJ1, 1-BP DEL, 267G AND IVS2DS, A-T, +3</Name>
+          <VariantType>Variation</VariantType>
+          <OtherNameList>
+            <Name Type="NonHGVS">1-BP DEL, 267G AND IVS2DS, A-T, +3</Name>
+          </OtherNameList>
+          <XRefList>
+            <XRef DB="OMIM" ID="611290.0004" Type="Allelic variant" />
+          </XRefList>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <Name>
+              <ElementValue Type="Preferred">IMMUNODEFICIENCY 124, SEVERE COMBINED</ElementValue>
+            </Name>
+          </Trait>
+        </TraitSet>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="21185" TraitType="Disease" MappingType="Name" MappingValue="IMMUNODEFICIENCY 124, SEVERE COMBINED" MappingRef="Preferred">
+        <MedGen CUI="C1969799" Name="Cernunnos-XLF deficiency" />
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+
+
+</samples>

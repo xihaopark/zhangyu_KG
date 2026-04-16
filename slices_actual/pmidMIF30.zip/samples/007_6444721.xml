@@ -1,0 +1,1241 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entrySet xmlns="http://psi.hupo.org/mi/mif300" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://psi.hupo.org/mi/mif300 https://raw.githubusercontent.com/HUPO-PSI/miXML/master/3.0/src/MIF300.xsd" level="3" version="0" minorVersion="0">
+  <entry>
+    <source releaseDate="2026-01-13">
+      <names>
+        <shortLabel>IntAct</shortLabel>
+        <fullName>European Bioinformatics Institute</fullName>
+        <alias type="synonym" typeAc="MI:1041">IntAct</alias>
+        <alias type="synonym" typeAc="MI:1041">intact</alias>
+      </names>
+      <bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="14681455" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="31449321" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+      </bibref>
+      <xref>
+        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0469" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-10" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="14681455" refType="primary-reference" refTypeAc="MI:0358"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="22121220" refType="method reference" refTypeAc="MI:0357"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="19850723" refType="method reference" refTypeAc="MI:0357"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="31449321" refType="primary-reference" refTypeAc="MI:0358"/>
+      </xref>
+      <attributeList>
+        <attribute name="search-url" nameAc="MI:0615">http://www.ebi.ac.uk/intact/query/${ac}</attribute>
+        <attribute name="id-validation-regexp" nameAc="MI:0628">EBI-[0-9]+|IA:[0-9]+</attribute>
+        <attribute name="definition">INTerAction database (IntAct) provides an open source database and toolkit for the storage, presentation and analysis of molecular interactions.</attribute>
+        <attribute name="url" nameAc="MI:0614">http://www.ebi.ac.uk/intact</attribute>
+        <attribute name="postaladdress">European Bioinformatics Institute; Wellcome Trust Genome Campus; Hinxton, Cambridge; CB10 1SD; United Kingdom</attribute>
+        <attribute name="url" nameAc="MI:0614">https://www.ebi.ac.uk</attribute>
+        <attribute name="postaladdress">European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, United Kingdom.</attribute>
+      </attributeList>
+    </source>
+    <experimentList>
+      <experimentDescription id="1">
+        <names>
+          <fullName>Isozymes of human phosphofructokinase: identification and subunit structural characterization of a new system.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="6444721" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1990791" refType="identity" refTypeAc="MI:0356"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">Isozymes of human phosphofructokinase: identification and subunit structural characterization of a new system.</attribute>
+            <attribute name="journal" nameAc="MI:0885">Proc. Natl. Acad. Sci. U.S.A. (0027-8424)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1980</attribute>
+            <attribute name="author-list" nameAc="MI:0636">Vora S., Seaman C., Durham S., Piomelli S.</attribute>
+            <attribute name="exp-modification" nameAc="MI:0627">Complex identity made by antibody precipitation. Tetramers separated by affinity chromatography then subunit identity made by comparison to fractionation pattern of homotetramers.</attribute>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="6444721" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="-1">
+            <names>
+              <shortLabel>in vitro</shortLabel>
+              <fullName>In vitro</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>affinity chrom</shortLabel>
+            <fullName>affinity chromatography technology</fullName>
+            <alias type="go synonym" typeAc="MI:0303">Affinity purification</alias>
+            <alias type="synonym" typeAc="MI:1041">Affinity purification</alias>
+            <alias type="synonym" typeAc="MI:1041">affinity chrom</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0004" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-86" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="7708014" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>polyclonal western</shortLabel>
+            <fullName>polyclonal antibody western blot</fullName>
+            <alias type="synonym" typeAc="MI:1041">polyclonal western</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0086" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-964" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="exp-modification" nameAc="MI:0627">Complex identity made by antibody precipitation. Tetramers separated by affinity chromatography then subunit identity made by comparison to fractionation pattern of homotetramers.</attribute>
+          <attribute name="author-list" nameAc="MI:0636">Vora S., Seaman C., Durham S., Piomelli S.</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1980</attribute>
+          <attribute name="journal" nameAc="MI:0885">Proc. Natl. Acad. Sci. U.S.A. (0027-8424)</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="2">
+        <names>
+          <fullName>Isozymes of human phosphofructokinase: identification and subunit structural characterization of a new system.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="6444721" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1990791" refType="identity" refTypeAc="MI:0356"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">Isozymes of human phosphofructokinase: identification and subunit structural characterization of a new system.</attribute>
+            <attribute name="journal" nameAc="MI:0885">Proc. Natl. Acad. Sci. U.S.A. (0027-8424)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1980</attribute>
+            <attribute name="author-list" nameAc="MI:0636">Vora S., Seaman C., Durham S., Piomelli S.</attribute>
+            <attribute name="exp-modification" nameAc="MI:0627">Complex identity made by antibody precipitation. Tetramers separated by affinity chromatography then subunit identity made by comparison to fractionation pattern of homotetramers.</attribute>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="6444721" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="9606">
+            <names>
+              <shortLabel>human-erythrocyte</shortLabel>
+              <fullName>Homo sapiens erythrocyte</fullName>
+            </names>
+            <tissue>
+              <names>
+                <shortLabel>erythrocyte</shortLabel>
+                <fullName>Erythrocyte, Red blood cell; Corpuscle; RBC</fullName>
+              </names>
+              <xref>
+                <primaryRef db="efo" dbAc="MI:1337" id="BTO:0000424" refType="secondary-ac" refTypeAc="MI:0360"/>
+                <secondaryRef db="efo" dbAc="MI:1337" id="CL:0000232" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-514781" refType="identity" refTypeAc="MI:0356"/>
+              </xref>
+            </tissue>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>affinity chrom</shortLabel>
+            <fullName>affinity chromatography technology</fullName>
+            <alias type="go synonym" typeAc="MI:0303">Affinity purification</alias>
+            <alias type="synonym" typeAc="MI:1041">Affinity purification</alias>
+            <alias type="synonym" typeAc="MI:1041">affinity chrom</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0004" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-86" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="7708014" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>polyclonal western</shortLabel>
+            <fullName>polyclonal antibody western blot</fullName>
+            <alias type="synonym" typeAc="MI:1041">polyclonal western</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0086" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-964" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="exp-modification" nameAc="MI:0627">Complex identity made by antibody precipitation. Tetramers separated by affinity chromatography then subunit identity made by comparison to fractionation pattern of homotetramers.</attribute>
+          <attribute name="author-list" nameAc="MI:0636">Vora S., Seaman C., Durham S., Piomelli S.</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1980</attribute>
+          <attribute name="journal" nameAc="MI:0885">Proc. Natl. Acad. Sci. U.S.A. (0027-8424)</attribute>
+        </attributeList>
+      </experimentDescription>
+    </experimentList>
+    <interactorList>
+      <interactor id="3">
+        <names>
+          <shortLabel>pfkal_human</shortLabel>
+          <fullName>ATP-dependent 6-phosphofructokinase, liver type</fullName>
+          <alias type="gene name" typeAc="MI:0301">PFKL</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Phosphohexokinase</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Phosphofructo-1-kinase isozyme B</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">6-phosphofructokinase type B</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P17858" version="SP_96" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q96A64" version="SP_96" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q96IH4" version="SP_96" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q9BR91" version="SP_96" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000269848.6" version="SP_257" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-487243" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR13697" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSG00000141959.17" version="SP_257" refType="gene"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000349048.9" version="SP_257" refType="transcript"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0003872" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005524" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005576" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005829" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005945" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006002" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006096" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009749" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016020" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019900" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030388" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0034774" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042802" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046676" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046872" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0061621" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070061" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070062" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070095" version="SP_257"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1904813" version="SP_257"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1003262" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1005322" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1015458" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1017462" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1031440" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1042049" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1105067" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1106491" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1128036" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1131080" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1135825" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1175218" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1175219" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1189717" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1345175" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1375871" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1569502" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1582299" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1606355" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1716455" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1856151" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1856455" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1888189" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1888190" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1902321" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1911608" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1915489" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1945036" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2000873" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2015879" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2026018" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2036900" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="431090" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="447244" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="451620" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="454030" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="457709" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="472062" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="474982" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="479483" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="485209" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="487956" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="541880" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="550843" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="551199" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="577195" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="585215" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="596763" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="603189" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="620795" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="622080" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="624584" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="634800" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="639188" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="687445" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="690920" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="699441" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="707529" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="707715" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="721640" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8W2I" version="SP_257"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="725159" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="731917" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="733703" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="773846" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="778097" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="840538" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="869749" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="877892" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="930926" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="954761" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="958159" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="993007" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="997753" version="SP_257" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR000023" version="SP_257"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR009161" version="SP_257"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR015912" version="SP_257"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR022953" version="SP_257"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR035966" version="SP_257"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR041914" version="SP_257"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P17858" version="SP_257"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="7LW1" version="SP_257"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8W2G" version="SP_257"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8W2H" version="SP_257"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8W2J" version="SP_257"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-HSA-6798695" version="SP_257"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-HSA-70171" version="SP_257"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001002021.2" version="SP_257"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_002617.3" version="SP_257"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="9606">
+          <names>
+            <shortLabel>human</shortLabel>
+            <fullName>Homo sapiens</fullName>
+            <alias type="synonym" typeAc="MI:1041">Human</alias>
+          </names>
+        </organism>
+        <sequence>MAAVDLEKLRASGAGKAIGVLTSGGDAQGMNAAVRAVTRMGIYVGAKVFLIYEGYEGLVEGGENIKQANWLSVSNIIQLGGTIIGSARCKAFTTREGRRAAAYNLVQHGITNLCVIGGDGSLTGANIFRSEWGSLLEELVAEGKISETTARTYSHLNIAGLVGSIDNDFCGTDMTIGTDSALHRIMEVIDAITTTAQSHQRTFVLEVMGRHCGYLALVSALASGADWLFIPEAPPEDGWENFMCERLGETRSRGSRLNIIIIAEGAIDRNGKPISSSYVKDLVVQRLGFDTRVTVLGHVQRGGTPSAFDRILSSKMGMEAVMALLEATPDTPACVVTLSGNQSVRLPLMECVQMTKEVQKAMDDKRFDEATQLRGGSFENNWNIYKLLAHQKPPKEKSNFSLAILNVGAPAAGMNAAVRSAVRTGISHGHTVYVVHDGFEGLAKGQVQEVGWHDVAGWLGRGGSMLGTKRTLPKGQLESIVENIRIYGIHALLVVGGFEAYEGVLQLVEARGRYEELCIVMCVIPATISNNVPGTDFSLGSDTAVNAAMESCDRIKQSASGTKRRVFIVETMGGYCGYLATVTGIAVGADAAYVFEDPFNIHDLKVNVEHMTEKMKTDIQRGLVLRNEKCHDYYTTEFLYNLYSSEGKGVFDCRTNVLGHLQQGGAPTPFDRNYGTKLGVKAMLWLSEKLREVYRKGRVFANAPDSACVIGLKKKAVAFSPVTELKKDTDFEHRMPREQWWLSLRLMLKMLAQYRISMAAYVSGELEHVTRRTLSMDKGF</sequence>
+        <attributeList>
+          <attribute name="crc64">0D686CE074E9626D</attribute>
+        </attributeList>
+      </interactor>
+      <interactor id="4">
+        <names>
+          <shortLabel>pfkam_human</shortLabel>
+          <fullName>ATP-dependent 6-phosphofructokinase, muscle type</fullName>
+          <alias type="gene name synonym" typeAc="MI:0302">Phosphohexokinase</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Phosphofructo-1-kinase isozyme A</alias>
+          <alias type="gene name" typeAc="MI:0301">PFKM</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">6-phosphofructokinase type A</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">PFKX</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P08237" version="SP_95" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q16814" version="SP_95" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q16815" version="SP_95" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="J3KNX3" version="SP_152" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q6ZTT1" version="SP_152" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000309438.7" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000352842.5" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000446945.2" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000448253.2" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000449426.1" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSP00000450369.2" version="SP_251" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-514788" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="efo" dbAc="MI:1337" id="Orphanet:371" version="SP_242"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR13697" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSG00000152556.17" version="SP_251" refType="gene"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000312352.11" version="SP_251" refType="transcript"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000359794.11" version="SP_251" refType="transcript"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000547587.5" version="SP_251" refType="transcript"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000550345.6" version="SP_251" refType="transcript"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000550924.6" version="SP_251" refType="transcript"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENST00000551339.6" version="SP_251" refType="transcript"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0003872" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005524" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005634" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005829" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005945" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005980" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006002" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006096" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016020" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016324" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019900" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030388" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032024" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042593" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042802" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045944" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046716" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046872" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0061615" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0061621" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070061" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070095" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0093001" version="SP_251"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0097228" version="SP_251"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1001007" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1007381" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1012550" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1013393" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1015865" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1017176" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1017227" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1019096" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1020528" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1042046" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1043413" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1046557" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1048046" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1055826" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1057041" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1057308" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1118670" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1131411" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1148152" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1148153" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1325934" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1375731" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1562710" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1576094" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1621719" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1622744" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1622745" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="162572" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1713719" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1742705" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1818573" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1832714" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1914609" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="1971221" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2064766" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2066546" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2070735" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2167810" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="217301" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2245294" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="2248334" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="434957" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="437745" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="447244" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="447969" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="450163" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="450164" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="469482" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="472050" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="476858" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="479483" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="482777" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="495919" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="504658" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="541771" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="568751" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="574956" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="651363" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="651460" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="651943" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="691391" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="711204" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="717768" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="727581" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="731146" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="733596" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="861500" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="906891" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="909257" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="929362" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="931180" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="932628" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="94946" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="iedb" dbAc="MI:2438" id="986289" version="SP_251" refType="see-also" refTypeAc="MI:0361"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR000023" version="SP_251"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR009161" version="SP_251"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR015912" version="SP_251"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR022953" version="SP_251"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR035966" version="SP_251"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR041914" version="SP_251"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P08237" version="SP_251"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="4OMT" version="SP_251"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-HSA-70171" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_000280.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001160158.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001160159.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001160160.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341666.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341667.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341668.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341671.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341672.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001341673.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001350548.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_005269034.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_005269035.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_005269036.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_011536790.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_016874957.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_024304790.1" version="SP_251"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="XP_054228257.1" version="SP_251"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="9606">
+          <names>
+            <shortLabel>human</shortLabel>
+            <fullName>Homo sapiens</fullName>
+            <alias type="synonym" typeAc="MI:1041">Human</alias>
+          </names>
+        </organism>
+        <sequence>MTHEEHHAAKTLGIGKAIAVLTSGGDAQGMNAAVRAVVRVGIFTGARVFFVHEGYQGLVDGGDHIKEATWESVSMMLQLGGTVIGSARCKDFREREGRLRAAYNLVKRGITNLCVIGGDGSLTGADTFRSEWSDLLSDLQKAGKITDEEATKSSYLNIVGLVGSIDNDFCGTDMTIGTDSALHRIMEIVDAITTTAQSHQRTFVLEVMGRHCGYLALVTSLSCGADWVFIPECPPDDDWEEHLCRRLSETRTRGSRLNIIIVAEGAIDKNGKPITSEDIKNLVVKRLGYDTRVTVLGHVQRGGTPSAFDRILGSRMGVEAVMALLEGTPDTPACVVSLSGNQAVRLPLMECVQVTKDVTKAMDEKKFDEALKLRGRSFMNNWEVYKLLAHVRPPVSKSGSHTVAVMNVGAPAAGMNAAVRSTVRIGLIQGNRVLVVHDGFEGLAKGQIEEAGWSYVGGWTGQGGSKLGTKRTLPKKSFEQISANITKFNIQGLVIIGGFEAYTGGLELMEGRKQFDELCIPFVVIPATVSNNVPGSDFSVGADTALNTICTTCDRIKQSAAGTKRRVFIIETMGGYCGYLATMAGLAAGADAAYIFEEPFTIRDLQANVEHLVQKMKTTVKRGLVLRNEKCNENYTTDFIFNLYSEEGKGIFDSRKNVLGHMQQGGSPTPFDRNFATKMGAKAMNWMSGKIKESYRNGRIFANTPDSGCVLGMRKRALVFQPVAELKDQTDFEHRIPKEQWWLKLRPILKILAKYEIDLDTSDHAHLEHITRKRSGEAAV</sequence>
+        <attributeList>
+          <attribute name="crc64">769A2C01F97D1122</attribute>
+        </attributeList>
+      </interactor>
+    </interactorList>
+    <interactionList>
+      <interaction id="5">
+        <names>
+          <shortLabel>pfkl-pfkl-3</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514784" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="6">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="4"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="7">
+        <names>
+          <shortLabel>pfkl-pfkm-1</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514807" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="8">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="1"/>
+          </participant>
+          <participant id="9">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="3"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="10">
+        <names>
+          <shortLabel>pfkl-pfkm-2</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514812" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="11">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="2"/>
+          </participant>
+          <participant id="12">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="2"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="13">
+        <names>
+          <shortLabel>pfkl-pfkm-3</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514817" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="14">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="1"/>
+          </participant>
+          <participant id="15">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="3"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="16">
+        <names>
+          <shortLabel>pfkm-pfkm-3</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514822" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="17">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="4"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="18">
+        <names>
+          <shortLabel>pfkl-pfkl-2</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514830" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="19">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-liver</shortLabel>
+                  <fullName>Homo sapiens liver</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>liver</shortLabel>
+                    <fullName>liver</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0000759" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0002107" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-300796" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="4"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="20">
+        <names>
+          <shortLabel>pfkl-pfkm-4</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514834" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="21">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-skeletal-muscle</shortLabel>
+                  <fullName>Homo sapiens skeletal muscle</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>skeletal_muscle</shortLabel>
+                    <fullName>Skeletal muscle</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0001103" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0001134" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-307795" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="1"/>
+          </participant>
+          <participant id="22">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-liver</shortLabel>
+                  <fullName>Homo sapiens liver</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>liver</shortLabel>
+                    <fullName>liver</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0000759" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0002107" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-300796" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="3"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="23">
+        <names>
+          <shortLabel>pfkl-pfkm-5</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514839" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="24">
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-liver</shortLabel>
+                  <fullName>Homo sapiens liver</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>liver</shortLabel>
+                    <fullName>liver</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0000759" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0002107" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-300796" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="2"/>
+          </participant>
+          <participant id="25">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-skeletal-muscle</shortLabel>
+                  <fullName>Homo sapiens skeletal muscle</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>skeletal_muscle</shortLabel>
+                    <fullName>Skeletal muscle</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0001103" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0001134" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-307795" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="2"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+      <interaction id="26">
+        <names>
+          <shortLabel>pfkm-pfkm-2</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-514844" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008443" refType="function" refTypeAc="MI:0355"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="27">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <hostOrganismList>
+              <hostOrganism ncbiTaxId="9606">
+                <names>
+                  <shortLabel>human-skeletal-muscle</shortLabel>
+                  <fullName>Homo sapiens skeletal muscle</fullName>
+                </names>
+                <tissue>
+                  <names>
+                    <shortLabel>skeletal_muscle</shortLabel>
+                    <fullName>Skeletal muscle</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="efo" dbAc="MI:1337" id="BTO:0001103" refType="secondary-ac" refTypeAc="MI:0360"/>
+                    <secondaryRef db="efo" dbAc="MI:1337" id="UBERON:0001134" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-307795" refType="identity" refTypeAc="MI:0356"/>
+                  </xref>
+                </tissue>
+              </hostOrganism>
+            </hostOrganismList>
+            <stoichiometry value="4"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+      </interaction>
+    </interactionList>
+  </entry>
+</entrySet>

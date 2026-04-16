@@ -1,0 +1,709 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entrySet xmlns="http://psi.hupo.org/mi/mif300" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://psi.hupo.org/mi/mif300 https://raw.githubusercontent.com/HUPO-PSI/miXML/master/3.0/src/MIF300.xsd" level="3" version="0" minorVersion="0">
+  <entry>
+    <source releaseDate="2026-01-13">
+      <names>
+        <shortLabel>IntAct</shortLabel>
+        <fullName>European Bioinformatics Institute</fullName>
+        <alias type="synonym" typeAc="MI:1041">IntAct</alias>
+        <alias type="synonym" typeAc="MI:1041">intact</alias>
+      </names>
+      <bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="14681455" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="31449321" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+      </bibref>
+      <xref>
+        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0469" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-10" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="14681455" refType="primary-reference" refTypeAc="MI:0358"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="22121220" refType="method reference" refTypeAc="MI:0357"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="19850723" refType="method reference" refTypeAc="MI:0357"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="31449321" refType="primary-reference" refTypeAc="MI:0358"/>
+      </xref>
+      <attributeList>
+        <attribute name="search-url" nameAc="MI:0615">http://www.ebi.ac.uk/intact/query/${ac}</attribute>
+        <attribute name="id-validation-regexp" nameAc="MI:0628">EBI-[0-9]+|IA:[0-9]+</attribute>
+        <attribute name="definition">INTerAction database (IntAct) provides an open source database and toolkit for the storage, presentation and analysis of molecular interactions.</attribute>
+        <attribute name="url" nameAc="MI:0614">http://www.ebi.ac.uk/intact</attribute>
+        <attribute name="postaladdress">European Bioinformatics Institute; Wellcome Trust Genome Campus; Hinxton, Cambridge; CB10 1SD; United Kingdom</attribute>
+        <attribute name="url" nameAc="MI:0614">https://www.ebi.ac.uk</attribute>
+        <attribute name="postaladdress">European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton, Cambridge, CB10 1SD, United Kingdom.</attribute>
+      </attributeList>
+    </source>
+    <experimentList>
+      <experimentDescription id="1">
+        <names>
+          <fullName>Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1991820" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</attribute>
+            <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+            <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+            <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="4932">
+            <names>
+              <shortLabel>yeasx</shortLabel>
+              <fullName>Saccharomyces cerevisiae (Baker's yeast)</fullName>
+              <alias type="synonym" typeAc="MI:1041">Baker's yeast</alias>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>electron microscopy</shortLabel>
+            <fullName>electron microscopy</fullName>
+            <alias type="go synonym" typeAc="MI:0303">Electron crystallography</alias>
+            <alias type="go synonym" typeAc="MI:0303">Electron cryomicroscopy</alias>
+            <alias type="synonym" typeAc="MI:1041">Electron crystallography</alias>
+            <alias type="synonym" typeAc="MI:1041">Electron cryomicroscopy</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0040" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1076" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="11785754" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+          <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+          <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+          <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+          <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+          <attribute name="imex curation" nameAc="MI:0959"/>
+          <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="2">
+        <names>
+          <fullName>Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1991820" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</attribute>
+            <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+            <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+            <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="4932">
+            <names>
+              <shortLabel>yeasx</shortLabel>
+              <fullName>Saccharomyces cerevisiae (Baker's yeast)</fullName>
+              <alias type="synonym" typeAc="MI:1041">Baker's yeast</alias>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>chromatography</shortLabel>
+            <fullName>chromatography technology</fullName>
+            <alias type="go synonym" typeAc="MI:0303">column chromatography</alias>
+            <alias type="synonym" typeAc="MI:1041">chromatography</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0091" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608487" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>weight identificat</shortLabel>
+            <fullName>confirmation by molecular weight</fullName>
+            <alias type="synonym" typeAc="MI:1041">weight identificat</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0815" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1218632" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+          <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+          <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+          <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+          <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+          <attribute name="imex curation" nameAc="MI:0959"/>
+          <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+        </attributeList>
+      </experimentDescription>
+      <experimentDescription id="3">
+        <names>
+          <fullName>Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1991820" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">Studies on the yeast fatty acid synthetase. Subunit composition and structural organization of a large multifunctional enzyme complex.</attribute>
+            <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+            <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+            <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+            <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+            <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+            <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+            <attribute name="imex curation" nameAc="MI:0959"/>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="350874" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="4932">
+            <names>
+              <shortLabel>yeasx</shortLabel>
+              <fullName>Saccharomyces cerevisiae (Baker's yeast)</fullName>
+              <alias type="synonym" typeAc="MI:1041">Baker's yeast</alias>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>solution sedimentati</shortLabel>
+            <fullName>cosedimentation in solution</fullName>
+            <alias type="synonym" typeAc="MI:1041">solution sedimentati</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0028" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1041" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="10410796" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>weight by staining</shortLabel>
+            <fullName>molecular weight estimation by staining</fullName>
+            <alias type="synonym" typeAc="MI:1041">weight by staining</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0816" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1218615" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="author-list" nameAc="MI:0636">Stoops JK., Awad ES., Arslanian MJ., Gunsberg S., Wakil SJ., Oliver RM.</attribute>
+          <attribute name="journal" nameAc="MI:0885">J. Biol. Chem. (0021-9258)</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1978</attribute>
+          <attribute name="caution" nameAc="MI:0618">Protein identification was by amino acid content, not sequence, based on the composition of the proteins given in PMID: 5260941</attribute>
+          <attribute name="exp-modification" nameAc="MI:0627">Yeast supernatants subject to ammonium sulphate precipitation, calcium phosphate chromatography, ultracentrifugation and ion exchange chromatography. Identity of proteins confirmed by amino acid analysis.</attribute>
+          <attribute name="full coverage" nameAc="MI:0957">Only protein-protein interactions</attribute>
+          <attribute name="imex curation" nameAc="MI:0959"/>
+          <attribute name="curation depth" nameAc="MI:0955">imex curation</attribute>
+        </attributeList>
+      </experimentDescription>
+    </experimentList>
+    <interactorList>
+      <interactor id="4">
+        <names>
+          <shortLabel>fas2_yeast</shortLabel>
+          <fullName>Fatty acid synthase subunit alpha</fullName>
+          <alias type="orf name" typeAc="MI:0306">P1409</alias>
+          <alias type="locus name" typeAc="MI:0305">YPL231W</alias>
+          <alias type="gene name" typeAc="MI:0301">FAS2</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P19097" version="SP_82" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q12533" version="SP_82" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="D6W3D9" version="SP_123" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-6806" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_015093.1"/>
+          <secondaryRef db="sgd" dbAc="MI:0484" id="S000006152"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0000287" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004312" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004315" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004316" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004321" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005739" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005829" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005835" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008897" version="SP_239"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042759" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR002582" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR004568" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR008278" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR009081" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR014030" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR014031" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR016035" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR016039" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018201" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR020841" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR026025" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR036291" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR037143" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR040899" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR041550" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR047224" version="SP_239"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR050830" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2ML8" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2PFF" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2UV8" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2VKZ" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2WAS" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2WAT" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="3HMJ" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6JSH" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6JSI" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL5" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL6" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL7" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL9" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6TA1" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6WC7" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PRV" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PRW" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS1" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS2" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS8" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS9" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSA" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSF" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSG" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSJ" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSK" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSL" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSM" version="SP_239"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSP" version="SP_239"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P19097"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-960N"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR10982" refType="orthology-group" refTypeAc="MI:2426"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="559292">
+          <names>
+            <shortLabel>yeast</shortLabel>
+            <fullName>Saccharomyces cerevisiae</fullName>
+            <alias type="synonym" typeAc="MI:1041">Baker's yeast</alias>
+          </names>
+        </organism>
+        <sequence>MKPEVEQELAHILLTELLAYQFASPVRWIETQDVFLKDFNTERVVEIGPSPTLAGMAQRTLKNKYESYDAALSLHREILCYSKDAKEIYYTPDPSELAAKEEPAKEEAPAPTPAASAPAPAAAAPAPVAAAAPAAAAAEIADEPVKASLLLHVLVAHKLKKSLDSIPMSKTIKDLVGGKSTVQNEILGDLGKEFGTTPEKPEETPLEELAETFQDTFSGALGKQSSSLLSRLISSKMPGGFTITVARKYLQTRWGLPSGRQDGVLLVALSNEPAARLGSEADAKAFLDSMAQKYASIVGVDLSSAASASGAAGAGAAAGAAMIDAGALEEITKDHKVLARQQLQVLARYLKMDLDNGERKFLKEKDTVAELQAQLDYLNAELGEFFVNGVATSFSRKKARTFDSSWNWAKQSLLSLYFEIIHGVLKNVDREVVSEAINIMNRSNDALIKFMEYHISNTDETKGENYQLVKTLGEQLIENCKQVLDVDPVYKDVAKPTGPKTAIDKNGNITYSEEPREKVRKLSQYVQEMALGGPITKESQPTIEEDLTRVYKAISAQADKQDISSSTRVEFEKLYSDLMKFLESSKEIDPSQTTQLAGMDVEDALDKDSTKEVASLPNKSTISKTVSSTIPRETIPFLHLRKKTPAGDWKYDRQLSSLFLDGLEKAAFNGVTFKDKYVLITGAGKGSIGAEVLQGLLQGGAKVVVTTSRFSKQVTDYYQSIYAKYGAKGSTLIVVPFNQGSKQDVEALIEFIYDTEKNGGLGWDLDAIIPFAAIPEQGIELEHIDSKSEFAHRIMLTNILRMMGCVKKQKSARGIETRPAQVILPMSPNHGTFGGDGMYSESKLSLETLFNRWHSESWANQLTVCGAIIGWTRGTGLMSANNIIAEGIEKMGVRTFSQKEMAFNLLGLLTPEVVELCQKSPVMADLNGGLQFVPELKEFTAKLRKELVETSEVRKAVSIETALEHKVVNGNSADAAYAQVEIQPRANIQLDFPELKPYKQVKQIAPAELEGLLDLERVIVVTGFAEVGPWGSARTRWEMEAFGEFSLEGCVEMAWIMGFISYHNGNLKGRPYTGWVDSKTKEPVDDKDVKAKYETSILEHSGIRLIEPELFNGYNPEKKEMIQEVIVEEDLEPFEASKETAEQFKHQHGDKVDIFEIPETGEYSVKLLKGATLYIPKALRFDRLVAGQIPTGWNAKTYGISDDIISQVDPITLFVLVSVVEAFIASGITDPYEMYKYVHVSEVGNCSGSGMGGVSALRGMFKDRFKDEPVQNDILQESFINTMSAWVNMLLISSSGPIKTPVGACATSVESVDIGVETILSGKARICIVGGYDDFQEEGSFEFGNMKATSNTLEEFEHGRTPAEMSRPATTTRNGFMEAQGAGIQIIMQADLALKMGVPIYGIVAMAATATDKIGRSVPAPGKGILTTAREHHSSVKYASPNLNMKYRKRQLVTREAQIKDWVENELEALKLEAEEIPSEDQNEFLLERTREIHNEAESQLRAAQQQWGNDFYKRDPRIAPLRGALATYGLTIDDLGVASFHGTSTKANDKNESATINEMMKHLGRSEGNPVIGVFQKFLTGHPKGAAGAWMMNGALQILNSGIIPGNRNADNVDKILEQFEYVLYPSKTLKTDGVRAVSITSFGFGQKGGQAIVVHPDYLYGAITEDRYNEYVAKVSAREKSAYKFFHNGMIYNKLFVSKEHAPYTDELEEDVYLDPLARVSKDKKSGSLTFNSKNIQSKDSYINANTIETAKMIENMTKEKVSNGGVGVDVELITSINVENDTFIERNFTPQEIEYCSAQPSVQSSFAGTWSAKEAVFKSLGVKSLGGGAALKDIEIVRVNKNAPAVELHGNAKKAAEEAGVTDVKVSISHDDLQAVAVAVSTKK</sequence>
+        <attributeList>
+          <attribute name="crc64">08B872734CF3AEEA</attribute>
+          <attribute name="crc64">08B872734CF3AEEA</attribute>
+        </attributeList>
+      </interactor>
+      <interactor id="5">
+        <names>
+          <shortLabel>fas1_yeast</shortLabel>
+          <fullName>Fatty acid synthase subunit beta</fullName>
+          <alias type="locus name" typeAc="MI:0305">YKL182W</alias>
+          <alias type="gene name" typeAc="MI:0301">FAS1</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P07149" version="SP_82" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="D6VX19" version="SP_119" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q05747" version="SP_119" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-6795" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_012739.1"/>
+          <secondaryRef db="sgd" dbAc="MI:0484" id="S000001665"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004312" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004313" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004314" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004318" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0004321" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005737" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005739" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005811" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005829" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005835" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016297" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016409" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019171" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042759" version="SP_228"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0141148" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR001227" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR002539" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR003965" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR013565" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR013785" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR014043" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR016035" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR016452" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR029069" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR032088" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR039569" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR040883" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR041099" version="SP_228"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR050830" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2PFF" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2UV8" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="2VKZ" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="3HMJ" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6JSH" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6JSI" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL5" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL6" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL7" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6QL9" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6TA1" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6U5T" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6U5U" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="6WC7" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PRV" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PRW" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS1" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS2" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS8" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PS9" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSA" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSF" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSG" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSJ" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSK" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSL" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSM" version="SP_228"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8PSP" version="SP_228"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P07149"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-742N"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR10982" refType="orthology-group" refTypeAc="MI:2426"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="559292">
+          <names>
+            <shortLabel>yeast</shortLabel>
+            <fullName>Saccharomyces cerevisiae</fullName>
+            <alias type="synonym" typeAc="MI:1041">Baker's yeast</alias>
+          </names>
+        </organism>
+        <sequence>MDAYSTRPLTLSHGSLEHVLLVPTASFFIASQLQEQFNKILPEPTEGFAADDEPTTPAELVGKFLGYVSSLVEPSKVGQFDQVLNLCLTEFENCYLEGNDIHALAAKLLQENDTTLVKTKELIKNYITARIMAKRPFDKKSNSALFRAVGEGNAQLVAIFGGQGNTDDYFEELRDLYQTYHVLVGDLIKFSAETLSELIRTTLDAEKVFTQGLNILEWLENPSNTPDKDYLLSIPISCPLIGVIQLAHYVVTAKLLGFTPGELRSYLKGATGHSQGLVTAVAIAETDSWESFFVSVRKAITVLFFIGVRCYEAYPNTSLPPSILEDSLENNEGVPSPMLSISNLTQEQVQDYVNKTNSHLPAGKQVEISLVNGAKNLVVSGPPQSLYGLNLTLRKAKAPSGLDQSRIPFSERKLKFSNRFLPVASPFHSHLLVPASDLINKDLVKNNVSFNAKDIQIPVYDTFDGSDLRVLSGSISERIVDCIIRLPVKWETTTQFKATHILDFGPGGASGLGVLTHRNKDGTGVRVIVAGTLDINPDDDYGFKQEIFDVTSNGLKKNPNWLEEYHPKLIKNKSGKIFVETKFSKLIGRPPLLVPGMTPCTVSPDFVAATTNAGYTIELAGGGYFSAAGMTAAIDSVVSQIEKGSTFGINLIYVNPFMLQWGIPLIKELRSKGYPIQFLTIGAGVPSLEVASEYIETLGLKYLGLKPGSIDAISQVINIAKAHPNFPIALQWTGGRGGGHHSFEDAHTPMLQMYSKIRRHPNIMLIFGSGFGSADDTYPYLTGEWSTKFDYPPMPFDGFLFGSRVMIAKEVKTSPDAKKCIAACTGVPDDKWEQTYKKPTGGIVTVRSEMGEPIHKIATRGVMLWKEFDETIFNLPKNKLVPTLEAKRDYIISRLNADFQKPWFATVNGQARDLATMTYEEVAKRLVELMFIRSTNSWFDVTWRTFTGDFLRRVEERFTKSKTLSLIQSYSLLDKPDEAIEKVFNAYPAAREQFLNAQDIDHFLSMCQNPMQKPVPFVPVLDRRFEIFFKKDSLWQSEHLEAVVDQDVQRTCILHGPVAAQFTKVIDEPIKSIMDGIHDGHIKKLLHQYYGDDESKIPAVEYFGGESPVDVQSQVDSSSVSEDSAVFKATSSTDEESWFKALAGSEINWRHASFLCSFITQDKMFVSNPIRKVFKPSQGMVVEISNGNTSSKTVVTLSEPVQGELKPTVILKLLKENIIQMEMIENRTMDGKPVSLPLLYNFNPDNGFAPISEVMEDRNQRIKEMYWKLWIDEPFNLDFDPRDVIKGKDFEITAKEVYDFTHAVGNNCEDFVSRPDRTMLAPMDFAIVVGWRAIIKAIFPNTVDGDLLKLVHLSNGYKMIPGAKPLQVGDVVSTTAVIESVVNQPTGKIVDVVGTLSRNGKPVMEVTSSFFYRGNYTDFENTFQKTVEPVYQMHIKTSKDIAVLRSKEWFQLDDEDFDLLNKTLTFETETEVTFKNANIFSSVKCFGPIKVELPTKETVEIGIVDYEAGASHGNPVVDFLKRNGSTLEQKVNLENPIPIAVLDSYTPSTNEPYARVSGDLNPIHVSRHFASYANLPGTITHGMFSSASVRALIENWAADSVSSRVRGYTCQFVDMVLPNTALKTSIQHVGMINGRKLIKFETRNEDDVVVLTGEAEIEQPVTTFVFTGQGSQEQGMGMDLYKTSKAAQDVWNRADNHFKDTYGFSILDIVINNPVNLTIHFGGEKGKRIRENYSAMIFETIVDGKLKTEKIFKEINEHSTSYTFRSEKGLLSATQFTQPALTLMEKAAFEDLKSKGLIPADATFAGHSLGEYAALASLADVMSIESLVEVVFYRGMTMQVAVPRDELGRSNYGMIAINPGRVAASFSQEALQYVVERVGKRTGWLVEIVNYNVENQQYVAAGDLRALDTVTNVLNFIKLQKIDIIELQKSLSLEEVEGHLFEIIDEASKKSAVKPRPLKLERGFACIPLVGISVPFHSTYLMNGVKPFKSFLKKNIIKENVKVARLAGKYIPNLTAKPFQVTKEYFQDVYDLTGSEPIKEIIDNWEKYEQS</sequence>
+        <attributeList>
+          <attribute name="crc64">43AA85A6071D8EAA</attribute>
+          <attribute name="crc64">43AA85A6071D8EAA</attribute>
+        </attributeList>
+      </interactor>
+    </interactorList>
+    <interactionList>
+      <interaction id="6" imexId="IM-19759-1">
+        <names>
+          <shortLabel>fas1-fas2-1</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-1537297" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759-1" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>2</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="7">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+          </participant>
+          <participant id="8">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+        <attributeList>
+          <attribute name="figure legend" nameAc="MI:0599">Table 1 and Fig. 1</attribute>
+          <attribute name="comment" nameAc="MI:0612">Band density suggests a 1:1 ratio for the two proteins.</attribute>
+        </attributeList>
+      </interaction>
+      <interaction id="9" imexId="IM-19759-2">
+        <names>
+          <shortLabel>fas1-fas2-2</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-1537343" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759-2" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>3</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="10">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="6"/>
+          </participant>
+          <participant id="11">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <stoichiometry value="6"/>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+        <attributeList>
+          <attribute name="figure legend" nameAc="MI:0599">Tables 5 and 6</attribute>
+          <attribute name="comment" nameAc="MI:0612">M.W. = 2.4x10exp6 kDa. Stokes radius = 108 A.</attribute>
+        </attributeList>
+      </interaction>
+      <interaction id="12" imexId="IM-19759-3">
+        <names>
+          <shortLabel>fas1-fas2-3</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="intact" dbAc="MI:0469" id="EBI-1537378" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="imex" dbAc="MI:0670" id="IM-19759-3" refType="imex-primary" refTypeAc="MI:0662"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="13">
+            <interactorRef>5</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+          </participant>
+          <participant id="14">
+            <interactorRef>4</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+        <attributeList>
+          <attribute name="figure legend" nameAc="MI:0599">Figs. 11-14</attribute>
+        </attributeList>
+      </interaction>
+    </interactionList>
+  </entry>
+</entrySet>

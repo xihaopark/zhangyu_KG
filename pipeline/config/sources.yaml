@@ -1,0 +1,45 @@
+# Paths are relative to repository root (parent of pipeline/).
+profile: slices
+
+sources:
+  biogrid:
+    role: [content]
+    enabled: true
+    format: json_array
+    path: slices_actual/BIOGRID-ALL-5.0.255.tab3.zip/BIOGRID-ALL-5.0.255.tab3.txt.first_10_records.json
+
+  wikipathways:
+    role: [content]
+    enabled: true
+    format: json_array
+    path: slices_actual/wikipathways/wikipathways.first_10_pathway_records.json
+    # Optional: map species label (from GMT set_name) -> NCBI tax_id
+    species_to_tax_id:
+      "Anopheles gambiae": "7165"
+
+  string:
+    role: [content]
+    enabled: true
+    format: json_array
+    path: slices_actual/STRING_protein.links.detailed.v12.0.txt.gz/STRING_protein.links.detailed.v12.0.txt.first_10_records.json
+
+  hmdad:
+    role: [content]
+    enabled: true
+    format: json_array
+    path: slices_actual/HMDAD_data_download.txt/HMDAD_data_download.txt.first_10_records.json
+
+  disbiome:
+    role: [content]
+    enabled: true
+    format: json_array
+    path: slices_actual/disbiome_experiment.txt/disbiome_experiment.txt.first_10_objects.json
+
+sqlite:
+  default_path: output/kg_staging.db
+
+neo4j:
+  # Override with env NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD
+  uri: "neo4j://127.0.0.1:7687"
+  user: "neo4j"
+  password: "password"

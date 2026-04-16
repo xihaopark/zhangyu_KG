@@ -1,0 +1,583 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entrySet xmlns="http://psi.hupo.org/mi/mif300" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://psi.hupo.org/mi/mif300 https://raw.githubusercontent.com/HUPO-PSI/miXML/master/3.0/src/MIF300.xsd" level="3" version="0" minorVersion="0">
+  <entry>
+    <source releaseDate="2026-01-13">
+      <names>
+        <shortLabel>MINT</shortLabel>
+        <fullName>MINT, Dpt of Biology, University of Rome Tor Vergata</fullName>
+        <alias type="synonym" typeAc="MI:1041">MINT</alias>
+      </names>
+      <bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="17135203" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+      </bibref>
+      <xref>
+        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0471" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="mint" dbAc="MI:0471" id="MINT-80017" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1579228" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="17135203" refType="primary-reference" refTypeAc="MI:0358"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+      </xref>
+      <attributeList>
+        <attribute name="url" nameAc="MI:0614">http://mint.bio.uniroma2.it</attribute>
+        <attribute name="id-validation-regexp" nameAc="MI:0628">MINT-[0-9]+</attribute>
+        <attribute name="search-url" nameAc="MI:0615">https://mint.bio.uniroma2.it/index.php/results-interactions/?id=${ac}</attribute>
+        <attribute name="definition">The Molecular INTeraction database (MINT) is a relational database designed to store interactions between biological molecules.</attribute>
+      </attributeList>
+    </source>
+    <experimentList>
+      <experimentDescription id="1">
+        <names>
+          <fullName>The greatest happiness.</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="1177266" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="mint" dbAc="MI:0471" id="MINT-5214985" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="mint" dbAc="MI:0471" id="MINT-609531" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-8072374" refType="identity" refTypeAc="MI:0356"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">The greatest happiness.</attribute>
+            <attribute name="journal" nameAc="MI:0885">J Med Ethics (0306-6800)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1975</attribute>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="mint" dbAc="MI:0471" id="MINT-609531" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="1177266" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="-4">
+            <names>
+              <shortLabel>in vivo</shortLabel>
+              <fullName>in vivo</fullName>
+            </names>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>crosslink</shortLabel>
+            <fullName>cross-linking study</fullName>
+            <alias type="synonym" typeAc="MI:1041">crosslink</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0030" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1049" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="journal" nameAc="MI:0885">J Med Ethics (0306-6800)</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1975</attribute>
+        </attributeList>
+      </experimentDescription>
+    </experimentList>
+    <interactorList>
+      <interactor id="2">
+        <names>
+          <shortLabel>strn_rat</shortLabel>
+          <fullName>Striatin</fullName>
+          <alias type="gene name" typeAc="MI:0301">Strn</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P70483" version="SP_57" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="MINT-225992" refType="intact-secondary"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-8072388" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR051488" version="SP_161"/>
+          <secondaryRef db="rgd" dbAc="MI:0483" id="3782"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR015943"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR020472"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_062021.1"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR019775"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P70483" version="SP_159"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR001680" version="SP_150"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR013258" version="SP_150"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR036322"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR15653" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005516" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005737" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005923" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007626" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008285" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009966" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0014069" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016055" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016358" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019904" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030331" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030425" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032991" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0043025" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0043197" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044877" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045211" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048306" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051721" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070016" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0090443" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098794" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098978" version="SP_164"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0099159" version="SP_164"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-1257604" version="SP_164"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-6811558" version="SP_164"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9009391" version="SP_164"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="10116">
+          <names>
+            <shortLabel>rat</shortLabel>
+            <fullName>Rattus norvegicus (Rat)</fullName>
+            <alias type="synonym" typeAc="MI:1041">Rat</alias>
+          </names>
+        </organism>
+        <sequence>MDEQAGPGVFFSNNHPGAGGAKGLGPLAEAAAAGDGAAAAGAARAQYSLPGILHFLQHEWARFEVERAQWEVERAELQAQIAFLQGERKGQENLKKDLVRRIKMLEYALKQERAKYHKLKYGTELNQGDMKPPSYDSDEGNETEVQPQQNSQFMWKQGRQLLRQYLQEVGYTDTILDVKSKRVRALLGFSSDVTDREDDKNQDSVINGTEAEVKETAMIGKSELTDSASVLDNFKFLENAAADFSDEDEDEDIDGREKSVIDTSTIVRKKPLPDTSEDRDTKEALKEFDFLVASEEGDNESRSAGDGTDWEKEDQCLTPERWNVDQGVITRLKEQYKKERKGKKGVKRPNRSKLQDMLANLRDVDELPSLQPSVGSPSRPSSSRLPEQDISRADEVEALTFPPSSGKSFIMGADEALESELGLGELAGLTVANEADSLAYDIANNKDALRKTWNPKFTLRSHFDGIRALAFHPIEPVLITASEDHTLKMWNLQKTAPAKKSTSLDVEPIYTFRAHKGPVLCVVMSSNGEQCYSGGTDGLIQSWSTTNPNVDPYDSYDPSVLRGPLLGHTDAVWGLAYSAAHQRLLSCSADGTLRLWTTTEVAPALTVFNDNQELGIPASVDLVSSDPSHMVASFSKGYTSIFNMETQQRILTLESNVDSTASSSCQINRVISHPTLPISITAHEDRHIKFYDNNTGKLIHSMVAHLEAVTSLAVDPNGLYLMSGSHDCSIRLWNLESKTCIQEFTAHRKKFEESIHDVAFHPSKCYIASAGADALAKVFV</sequence>
+        <attributeList>
+          <attribute name="function" nameAc="MI:0613">Binds calmodulin in a calcium dependent manner. May function as scaffolding or signaling protein</attribute>
+          <attribute name="comment" nameAc="MI:0612">mint</attribute>
+          <attribute name="crc64">67F7C22099D560F8</attribute>
+        </attributeList>
+      </interactor>
+      <interactor id="3">
+        <names>
+          <shortLabel>cav1_rat</shortLabel>
+          <fullName>Caveolin-1</fullName>
+          <alias type="gene name" typeAc="MI:0301">Cav1</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cav</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="P41350" version="SP_65" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q8VIK8" version="SP_65" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q8VIK9" version="SP_65" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1161014" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="rgd" dbAc="MI:0483" id="2280"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR001612"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018361"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR10844" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="P41350" version="SP_192"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0000122" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0000139" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0000149" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0000165" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001525" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001570" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001666" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001935" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001937" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001938" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001960" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0002026" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0002067" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0002080" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0002095" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0002931" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0003057" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005102" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005768" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005778" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005783" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005794" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005811" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005886" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005901" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005925" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005929" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005938" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006641" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006809" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006816" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006874" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006940" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007519" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007584" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007595" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008104" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008142" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008283" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0008285" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009410" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009612" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009617" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009925" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009967" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009968" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0009986" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010332" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010524" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010608" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010628" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010656" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010875" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0014912" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0015031" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016020" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016050" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0016504" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071711" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019065" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019217" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019221" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019899" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019900" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019901" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019905" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0019915" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030154" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030193" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030292" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030335" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030674" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030857" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030879" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031100" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031116" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031267" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031295" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031397" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031398" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031410" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0031623" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032507" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032570" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032991" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0033344" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0033484" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0033612" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0034141" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0036487" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0038016" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0038166" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042310" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042632" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042802" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0043123" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0043409" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0043627" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044325" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0072584" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044860" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044877" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045019" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045121" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045665" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045807" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0045907" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046426" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046716" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046785" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0046982" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048144" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048147" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048471" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048550" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0048662" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0050998" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051117" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051384" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051480" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051592" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051649" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0051899" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0055074" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060056" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060070" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060090" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060355" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060546" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070320" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070373" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070382" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0070836" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071218" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071260" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071360" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071375" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071455" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071456" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0071560" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0086091" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0090090" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0090398" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0097190" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098903" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098911" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0120162" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1900027" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1901380" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1901844" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1903361" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1903598" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1904294" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1904706" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1905949" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:2000535" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:2000811" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:2001238" version="SP_199"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:2001244" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-203615" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-203641" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-210991" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-4641262" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-5218920" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-8980692" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9009391" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013026" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013148" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013149" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013404" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013405" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013406" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013407" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9013408" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9035034" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9696264" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9696270" version="SP_199"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-RNO-9696273" version="SP_199"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="10116">
+          <names>
+            <shortLabel>rat</shortLabel>
+            <fullName>Rattus norvegicus (Rat)</fullName>
+            <alias type="synonym" typeAc="MI:1041">Rat</alias>
+          </names>
+        </organism>
+        <sequence>MSGGKYVDSEGHLYTVPIREQGNIYKPNNKAMADEVNEKQVYDAHTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSTIFGIPMALIWGIYFAILSFLHIWAVVPCIKSFLIEIQCISRVYSIYVHTFCDPLFEAIGKIFSNIRISTQEEI</sequence>
+        <attributeList>
+          <attribute name="crc64">55E8F6ABC7514FD2</attribute>
+        </attributeList>
+      </interactor>
+    </interactorList>
+    <interactionList>
+      <interaction id="4">
+        <names>
+          <shortLabel>cav1-strn</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="mint" dbAc="MI:0471" id="MINT-19261" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-8072384" refType="identity" refTypeAc="MI:0356"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="5">
+            <xref>
+              <primaryRef db="mint" dbAc="MI:0471" id="MINT-609539" refType="identity" refTypeAc="MI:0356"/>
+            </xref>
+            <interactorRef>3</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <experimentalPreparationList>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>physiological level</shortLabel>
+                  <fullName>physiological level</fullName>
+                  <alias type="go synonym" typeAc="MI:0303">endogenous level</alias>
+                  <alias type="go synonym" typeAc="MI:0303">endogenous</alias>
+                  <alias type="synonym" typeAc="MI:1041">endogenous</alias>
+                  <alias type="synonym" typeAc="MI:1041">endogenous level</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0222" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537793" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+            </experimentalPreparationList>
+            <attributeList>
+              <attribute name="comment" nameAc="MI:0612">Stoichiometry: 1.0</attribute>
+            </attributeList>
+          </participant>
+          <participant id="6">
+            <xref>
+              <primaryRef db="mint" dbAc="MI:0471" id="MINT-609533" refType="identity" refTypeAc="MI:0356"/>
+            </xref>
+            <interactorRef>2</interactorRef>
+            <biologicalRole>
+              <names>
+                <shortLabel>unspecified role</shortLabel>
+                <fullName>unspecified role</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-77781" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>unspecified role</shortLabel>
+                  <fullName>unspecified role</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0499" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1383079" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <experimentalPreparationList>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>physiological level</shortLabel>
+                  <fullName>physiological level</fullName>
+                  <alias type="go synonym" typeAc="MI:0303">endogenous level</alias>
+                  <alias type="go synonym" typeAc="MI:0303">endogenous</alias>
+                  <alias type="synonym" typeAc="MI:1041">endogenous</alias>
+                  <alias type="synonym" typeAc="MI:1041">endogenous level</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0222" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537793" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+            </experimentalPreparationList>
+            <featureList>
+              <feature id="7">
+                <names>
+                  <shortLabel>binding site</shortLabel>
+                </names>
+                <xref>
+                  <primaryRef db="mint" dbAc="MI:0471" id="MINT-609534" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-8072419" refType="identity" refTypeAc="MI:0356"/>
+                </xref>
+                <featureType>
+                  <names>
+                    <shortLabel>binding region</shortLabel>
+                    <fullName>binding-associated region</fullName>
+                    <alias type="synonym" typeAc="MI:1041">binding region</alias>
+                  </names>
+                  <xref>
+                    <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0117" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-456493" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                  </xref>
+                </featureType>
+                <featureDetectionMethod>
+                  <names>
+                    <shortLabel>deletion analysis</shortLabel>
+                    <fullName>deletion analysis</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0033" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-456769" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                  </xref>
+                </featureDetectionMethod>
+                <featureRangeList>
+                  <featureRange>
+                    <startStatus>
+                      <names>
+                        <shortLabel>certain</shortLabel>
+                        <fullName>certain sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">certain</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0335" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-540564" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </startStatus>
+                    <begin position="1"/>
+                    <endStatus>
+                      <names>
+                        <shortLabel>certain</shortLabel>
+                        <fullName>certain sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">certain</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0335" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-540564" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </endStatus>
+                    <end position="427"/>
+                  </featureRange>
+                </featureRangeList>
+              </feature>
+            </featureList>
+            <attributeList>
+              <attribute name="comment" nameAc="MI:0612">Stoichiometry: 1.0</attribute>
+            </attributeList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>physical association</shortLabel>
+            <fullName>physical association</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0915" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1813147" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionType>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">homomint</attribute>
+          <attribute name="comment" nameAc="MI:0612">mint</attribute>
+        </attributeList>
+      </interaction>
+    </interactionList>
+  </entry>
+</entrySet>

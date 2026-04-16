@@ -1,0 +1,12 @@
+.DS_Store
+output/
+
+# Too large for GitHub; obtain from NCBI / Reactome upstream
+slices_actual/NCBI_Genomes/
+slices_actual/reactome.graphdb.dump/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.db-journal

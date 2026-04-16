@@ -1,0 +1,1 @@
+"""Metabolic KG build pipeline."""

@@ -1,0 +1,122 @@
+[
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_01210",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "153",
+    "coexpression": "0",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "153"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_13800",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "167",
+    "coexpression": "0",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "167"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_13205",
+    "neighborhood": "91",
+    "fusion": "0",
+    "cooccurence": "0",
+    "coexpression": "45",
+    "experimental": "0",
+    "database": "126",
+    "textmining": "61",
+    "combined_score": "192"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_12585",
+    "neighborhood": "56",
+    "fusion": "0",
+    "cooccurence": "0",
+    "coexpression": "267",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "66",
+    "combined_score": "297"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_17525",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "181",
+    "coexpression": "167",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "288"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_12855",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "0",
+    "coexpression": "57",
+    "experimental": "53",
+    "database": "181",
+    "textmining": "57",
+    "combined_score": "218"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_18145",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "179",
+    "coexpression": "0",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "179"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_04580",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "180",
+    "coexpression": "0",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "180"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_10565",
+    "neighborhood": "55",
+    "fusion": "0",
+    "cooccurence": "0",
+    "coexpression": "109",
+    "experimental": "0",
+    "database": "184",
+    "textmining": "56",
+    "combined_score": "264"
+  },
+  {
+    "protein1": "23.BEL05_00025",
+    "protein2": "23.BEL05_11030",
+    "neighborhood": "0",
+    "fusion": "0",
+    "cooccurence": "165",
+    "coexpression": "0",
+    "experimental": "0",
+    "database": "0",
+    "textmining": "0",
+    "combined_score": "165"
+  }
+]

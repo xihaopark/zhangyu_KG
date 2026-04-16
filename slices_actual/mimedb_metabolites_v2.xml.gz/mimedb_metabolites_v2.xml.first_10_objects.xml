@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<samples source_root="resultset" record_tag="row">
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">2</field>
+		<field name="name">Indolylacryloylglycine</field>
+		<field name="mime_id">MMDBc0057090</field>
+		<field name="export">1</field>
+		<field name="description">Indolylacryloylglycine, also known as IAG or indoleacrylic glycine, belongs to the class of organic compounds known as n-acyl-alpha amino acids. N-acyl-alpha amino acids are compounds containing an alpha amino acid which bears an acyl group at its terminal nitrogen atom. Indolylacryloylglycine (IAG) is a compound that is derived, in the same way as many other indole compounds, from tryptophan or indole compounds in the diet. Indolylacryloylglycine is a moderately basic compound (based on its pKa). Outside of the human body, Indolylacryloylglycine has been detected, but not quantified in, milk (cow). This could make indolylacryloylglycine a potential biomarker for the consumption of these foods. Indolylacryloylglycine is elevated in the urine of autistic children with gastrointestinal disturbances. It is likely a product of gut metabolism although the exact source is still unclear.</field>
+		<field name="cas">3475-68-1</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment">This metabolite is not currently associated with any human microbe in MiMeDB. Unexported byAn Chi on Aug 13, 2022.</field>
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">[H]\C(=C(\[H])C1=CNC2=CC=CC=C12)C(O)=NCC(O)=O</field>
+		<field name="moldb_formula">C13H12N2O3</field>
+		<field name="moldb_inchi">InChI=1S/C13H12N2O3/c16-12(15-8-13(17)18)6-5-9-7-14-11-4-2-1-3-10(9)11/h1-7,14H,8H2,(H,15,16)(H,17,18)/b6-5+</field>
+		<field name="moldb_inchikey">DUIFVCFSAWHIOD-AATRIKPKSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">244.2460</field>
+		<field name="moldb_mono_mass">244.084792260</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-09-21 16:37:45.286194</field>
+		<field name="updated_at">2025-09-17 19:36:28.466591</field>
+		<field name="hmdb_id" xsi:nil="true" />
+		<field name="detected" xsi:nil="true" />
+		<field name="quantified" xsi:nil="true" />
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id" xsi:nil="true" />
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification" xsi:nil="true" />
+		<field name="epa_substance_id" xsi:nil="true" />
+		<field name="epa_compound_id" xsi:nil="true" />
+		<field name="microbe_relations">0</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">3</field>
+		<field name="name">(S)-3-Hydroxyisobutyric acid</field>
+		<field name="mime_id">MMDBc0057091</field>
+		<field name="export">1</field>
+		<field name="description">Indolylacryloylglycine, also known as IAG or indoleacrylic glycine, belongs to the class of organic compounds known as n-acyl-alpha amino acids. N-acyl-alpha amino acids are compounds containing an alpha amino acid which bears an acyl group at its terminal nitrogen atom. Indolylacryloylglycine (IAG) is a compound that is derived, in the same way as many other indole compounds, from tryptophan or indole compounds in the diet. Indolylacryloylglycine is a moderately basic compound (based on its pKa). Outside of the human body, Indolylacryloylglycine has been detected, but not quantified in, milk (cow). This could make indolylacryloylglycine a potential biomarker for the consumption of these foods. Indolylacryloylglycine is elevated in the urine of autistic children with gastrointestinal disturbances. It is likely a product of gut metabolism although the exact source is still unclear.</field>
+		<field name="cas">26543-05-5</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles" xsi:nil="true" />
+		<field name="moldb_formula">C4H8O3</field>
+		<field name="moldb_inchi" />
+		<field name="moldb_inchikey">DBXBTMSZEOQQDU-YEQUQEJONA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">104.1050</field>
+		<field name="moldb_mono_mass">104.047344118</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-09-24 20:43:31.702384</field>
+		<field name="updated_at">2024-04-30 19:30:50.954334</field>
+		<field name="hmdb_id">HMDB0000023</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">3hmp</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Hydroxy acids and derivatives</field>
+		<field name="epa_substance_id" xsi:nil="true" />
+		<field name="epa_compound_id" xsi:nil="true" />
+		<field name="microbe_relations">416</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">4</field>
+		<field name="name">Ethylene glycol</field>
+		<field name="mime_id">MMDBc0057092</field>
+		<field name="export">1</field>
+		<field name="description" xsi:nil="true" />
+		<field name="cas">107-21-1</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment">This is a polymer. Unexported by An Chi on July 25, 2022.</field>
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">[H]OCCO[H]</field>
+		<field name="moldb_formula">C2H6O2</field>
+		<field name="moldb_inchi">InChI=1S/C2H6O2/c3-1-2-4/h3-4H,1-2H2</field>
+		<field name="moldb_inchikey">LYCAIKOWRPUZTN-UHFFFAOYSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">62.0678</field>
+		<field name="moldb_mono_mass">62.036779436</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-26 22:39:34.339979</field>
+		<field name="updated_at">2024-09-27 17:41:08.446874</field>
+		<field name="hmdb_id" xsi:nil="true" />
+		<field name="detected" xsi:nil="true" />
+		<field name="quantified" xsi:nil="true" />
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id" xsi:nil="true" />
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Organooxygen compounds</field>
+		<field name="epa_substance_id">DTXSID8020597</field>
+		<field name="epa_compound_id">DTXCID40597</field>
+		<field name="microbe_relations">9</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">5</field>
+		<field name="name">2-Ketobutyric acid</field>
+		<field name="mime_id">MMDBc0000005</field>
+		<field name="export">1</field>
+		<field name="description">2-Ketobutyric acid, also known as alpha-ketobutyrate or 2-oxobutyrate, belongs to the class of organic compounds known as short-chain keto acids and derivatives. These are keto acids with an alkyl chain the contains less than 6 carbon atoms. 2-Ketobutyric acid is a substance that is involved in the metabolism of many amino acids (glycine, methionine, valine, leucine, serine, threonine, isoleucine) as well as propanoate metabolism and C-5 branched dibasic acid metabolism. It is also one of the degradation products of threonine. It can be converted into propionyl-CoA (and subsequently methylmalonyl CoA, which can be converted into succinyl CoA, a citric acid cycle intermediate), and thus enter the citric acid cycle. More specifically, 2-ketobutyric acid is a product of the lysis of cystathionine.</field>
+		<field name="cas">600-18-0</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">CCC(=O)C(O)=O</field>
+		<field name="moldb_formula">C4H6O3</field>
+		<field name="moldb_inchi">InChI=1S/C4H6O3/c1-2-3(5)4(6)7/h2H2,1H3,(H,6,7)</field>
+		<field name="moldb_inchikey">TYEYBOSBBBHJIV-UHFFFAOYSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">102.0886</field>
+		<field name="moldb_mono_mass">102.031694058</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:13:26.717351</field>
+		<field name="updated_at">2024-10-09 16:41:13.077331</field>
+		<field name="hmdb_id">HMDB0000005</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">2obut</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Keto acids and derivatives</field>
+		<field name="epa_substance_id">DTXSID9060524</field>
+		<field name="epa_compound_id">DTXCID5042740</field>
+		<field name="microbe_relations">1151</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">6</field>
+		<field name="name">Biotin</field>
+		<field name="mime_id">MMDBc0000006</field>
+		<field name="export">1</field>
+		<field name="description">Biotin is an enzyme co-factor present in minute amounts in every living cell. Biotin is also known as coenzyme R and vitamin H or B7. It occurs mainly bound to proteins or polypeptides and is abundant in liver, kidney, pancreas, yeast, and milk. Biotin has been recognized as an essential nutrient. Humans fulfill their biotin requirement through their diet through endogenous reutilization of biotin and perhaps through the capture of biotin generated in the intestinal flora. The utilization of biotin for covalent attachment to carboxylases and its reutilization through the release of carboxylase biotin after proteolytic degradation constitutes the 'biotin cycle'. Biotin deficiency is associated with neurological manifestations, skin rash, hair loss, and metabolic disturbances that are thought to relate to the various carboxylase deficiencies (metabolic ketoacidosis with lactic acidosis). It has also been suggested that biotin deficiency is associated with protein malnutrition, and that marginal biotin deficiency in pregnant women may be teratogenic. Biotin acts as a carboxyl carrier in carboxylation reactions. There are four biotin-dependent carboxylases in mammals: those of propionyl-CoA (PCC), 3-methylcrotonyl-CoA (MCC), pyruvate (PC), and acetyl-CoA carboxylases (isoforms ACC-1 and ACC-2). All but ACC-2 are mitochondrial enzymes. The biotin moiety is covalently bound to the epsilon amino group of a lysine residue in each of these carboxylases in a domain 60-80 amino acids long. The domain is structurally similar among carboxylases from bacteria to mammals. Evidence is emerging that biotin participates in processes other than classical carboxylation reactions. Specifically, novel roles for biotin in cell signalling, gene expression, and chromatin structure have been identified in recent years. Human cells accumulate biotin by using both the sodium-dependent multivitamin transporter and monocarboxylate transporter 1. These transporters and other biotin-binding proteins partition biotin to compartments involved in biotin signalling: cytoplasm, mitochondria, and nuclei. The activity of cell signals such as biotinyl-AMP, Sp1 and Sp3, nuclear factor (NF)-kappaB, and receptor tyrosine kinases depends on biotin supply. Consistent with a role for biotin and its catabolites in modulating these cell signals, greater than 2000 biotin-dependent genes have been identified in various human tissues. Many biotin-dependent gene products play roles in signal transduction and localize to the cell nucleus, consistent with a role for biotin in cell signalling. Posttranscriptional events related to ribosomal activity and protein folding may further contribute to the effects of biotin on gene expression. Finally, research has shown that biotinidase and holocarboxylase synthetase mediate covalent binding of biotin to histones (DNA-binding proteins), affecting chromatin structure; at least seven biotinylation sites have been identified in human histones. Biotinylation of histones appears to play a role in cell proliferation, gene silencing, and the cellular response to DNA repair. Roles for biotin in cell signalling and chromatin structure are consistent with the notion that biotin has a unique significance in cell biology (PMID: 15992684, 16011464).</field>
+		<field name="cas">58-85-5</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">[H][C@]12CS[C@@H](CCCCC(O)=O)[C@@]1([H])NC(=O)N2</field>
+		<field name="moldb_formula">C10H16N2O3S</field>
+		<field name="moldb_inchi">InChI=1S/C10H16N2O3S/c13-8(14)4-2-1-3-7-9-6(5-16-7)11-10(15)12-9/h6-7,9H,1-5H2,(H,13,14)(H2,11,12,15)/t6-,7-,9-/m0/s1</field>
+		<field name="moldb_inchikey">YBJHBAHKTGYVGT-ZKWXMUAHSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">244.3110</field>
+		<field name="moldb_mono_mass">244.088163078</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:13:29.019617</field>
+		<field name="updated_at">2024-04-30 19:30:51.041227</field>
+		<field name="hmdb_id">HMDB0000030</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">btn</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Biotin and derivatives</field>
+		<field name="epa_substance_id" xsi:nil="true" />
+		<field name="epa_compound_id" xsi:nil="true" />
+		<field name="microbe_relations">1425</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">7</field>
+		<field name="name">Carnosine</field>
+		<field name="mime_id">MMDBc0000007</field>
+		<field name="export">1</field>
+		<field name="description">Carnosine (beta-alanyl-L-histidine) is found exclusively in animal tissues. It is a dipeptide of the amino acids beta-alanine and histidine. Carnosine has the potential to suppress many of the biochemical changes that accompany ageing (e.g. protein oxidation, glycation, AGE formation, and cross-linking) and associated pathologies (PMID: 16804013). It is highly concentrated in muscle and brain tissues. Some autistic patients take it as a dietary supplement and attribute an improvement in their condition to it. Supplemental carnosine may increase corticosterone levels. This may explain the "hyperactivity" seen in autistic subjects at higher doses. Carnosine also exhibits some antioxidant effects. The antioxidant mechanism of carnosine is attributed to its chelating effect against metal ions, superoxide dismutase (SOD)-like activity, and ROS and free radicals scavenging ability (PMID: 16406688). Carnosine is a biomarker for the consumption of meat. Carnosine is found to be associated with carnosinuria, which is an inborn error of metabolism.</field>
+		<field name="cas">305-84-0</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">NCCC(=O)N[C@@H](CC1=CN=CN1)C(O)=O</field>
+		<field name="moldb_formula">C9H14N4O3</field>
+		<field name="moldb_inchi">InChI=1S/C9H14N4O3/c10-2-1-8(14)13-7(9(15)16)3-6-4-11-5-12-6/h4-5,7H,1-3,10H2,(H,11,12)(H,13,14)(H,15,16)/t7-/m0/s1</field>
+		<field name="moldb_inchikey">CQOVPNPJLQNMDC-ZETCQYMHSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">226.2325</field>
+		<field name="moldb_mono_mass">226.106590334</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:24:33.207024</field>
+		<field name="updated_at">2024-10-10 00:49:54.477598</field>
+		<field name="hmdb_id">HMDB0000033</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">carn; alahis</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Peptidomimetics</field>
+		<field name="epa_substance_id">DTXSID80879594</field>
+		<field name="epa_compound_id">DTXCID301017603</field>
+		<field name="microbe_relations">820</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">8</field>
+		<field name="name">Adenine</field>
+		<field name="mime_id">MMDBc0000008</field>
+		<field name="export">1</field>
+		<field name="description">Adenine is a purine base. Adenine is found in both DNA and RNA. Adenine is a fundamental component of adenine nucleotides. Adenine forms adenosine, a nucleoside, when attached to ribose, and deoxyadenosine when attached to deoxyribose; it forms adenosine triphosphate (ATP), a nucleotide, when three phosphate groups are added to adenosine. Adenosine triphosphate is used in cellular metabolism as one of the basic methods of transferring chemical energy between chemical reactions. Purine inborn errors of metabolism (IEM) are serious hereditary disorders, which should be suspected in any case of neonatal fitting, failure to thrive, recurrent infections, neurological deficit, renal disease, self-mutilation and other manifestations. Investigation usually starts with uric acid (UA) determination in urine and plasma. (OMIM 300322, 229600, 603027, 232400, 232600, 232800, 201450, 220150, 232200, 162000, 164050, 278300). (PMID: 17052198, 17520339).</field>
+		<field name="cas">73-24-5</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">NC1=C2NC=NC2=NC=N1</field>
+		<field name="moldb_formula">C5H5N5</field>
+		<field name="moldb_inchi">InChI=1S/C5H5N5/c6-4-3-5(9-1-7-3)10-2-8-4/h1-2H,(H3,6,7,8,9,10)</field>
+		<field name="moldb_inchikey">GFFGJBXGBJISGV-UHFFFAOYSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">135.1267</field>
+		<field name="moldb_mono_mass">135.054495185</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:24:35.507474</field>
+		<field name="updated_at">2024-10-09 23:20:03.926433</field>
+		<field name="hmdb_id">HMDB0000034</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">ade</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Imidazopyrimidines</field>
+		<field name="epa_substance_id">DTXSID6022557</field>
+		<field name="epa_compound_id">DTXCID502557</field>
+		<field name="microbe_relations">1788</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">9</field>
+		<field name="name">Taurocholic acid</field>
+		<field name="mime_id">MMDBc0000009</field>
+		<field name="export">1</field>
+		<field name="description">Taurocholic acid is a bile acid and is the product of the conjugation of cholic acid with taurine. Its sodium salt is the chief ingredient of the bile of carnivorous animals. Bile acids are steroid acids found predominantly in the bile of mammals. The distinction between different bile acids is minute, depending only on the presence or absence of hydroxyl groups on positions 3, 7, and 12. Bile acids are physiological detergents that facilitate excretion, absorption, and transport of fats and sterols in the intestine and liver. Bile acids are also steroidal amphipathic molecules derived from the catabolism of cholesterol. They modulate bile flow and lipid secretion, are essential for the absorption of dietary fats and vitamins, and have been implicated in the regulation of all the key enzymes involved in cholesterol homeostasis. Bile acids recirculate through the liver, bile ducts, small intestine, and portal vein to form an enterohepatic circuit. They exist as anions at physiological pH, and consequently require a carrier for transport across the membranes of the enterohepatic tissues. The unique detergent properties of bile acids are essential for the digestion and intestinal absorption of hydrophobic nutrients. Bile acids have potent toxic properties (e.g. membrane disruption) and there are a plethora of mechanisms to limit their accumulation in blood and tissues (PMID: 11316487, 16037564, 12576301, 11907135). Taurocholic acid, as with all bile acids, acts as a detergent to solubilize fats for absorption and is itself absorbed. It is used as a cholagogue and choleretic (a bile purging agent). Hydrolysis of taurocholic acid yields taurine, a nonessential amino acid. Taurocholic acid is one of the main components of urinary nonsulfated bile acids in biliary atresia. Raised levels of taurocholate in fetal serum in obstetric cholestasis may result in the development of a fetal dysrhythmia and sudden intra-uterine death (PMID: 3944741, 11256973).</field>
+		<field name="cas">81-24-3</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">[H][C@@]1(CC[C@@]2([H])[C@]3([H])[C@H](O)C[C@]4([H])C[C@H](O)CC[C@]4(C)[C@@]3([H])C[C@H](O)[C@]12C)[C@H](C)CCC(=O)NCCS(O)(=O)=O</field>
+		<field name="moldb_formula">C26H45NO7S</field>
+		<field name="moldb_inchi">InChI=1S/C26H45NO7S/c1-15(4-7-23(31)27-10-11-35(32,33)34)18-5-6-19-24-20(14-22(30)26(18,19)3)25(2)9-8-17(28)12-16(25)13-21(24)29/h15-22,24,28-30H,4-14H2,1-3H3,(H,27,31)(H,32,33,34)/t15-,16+,17-,18-,19+,20+,21-,22+,24+,25+,26-/m1/s1</field>
+		<field name="moldb_inchikey">WBWWGRHZICKQGZ-HZAMXZRMSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">515.7030</field>
+		<field name="moldb_mono_mass">515.291673489</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:24:37.662174</field>
+		<field name="updated_at">2024-10-09 17:12:29.479193</field>
+		<field name="hmdb_id">HMDB0000036</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">tchola</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Steroids and steroid derivatives</field>
+		<field name="epa_substance_id">DTXSID00883259</field>
+		<field name="epa_compound_id">DTXCID601022803</field>
+		<field name="microbe_relations">210</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">10</field>
+		<field name="name">Butyric acid</field>
+		<field name="mime_id">MMDBc0000010</field>
+		<field name="export">1</field>
+		<field name="description">Butyric acid, a four-carbon fatty acid, is formed in the human colon by bacterial fermentation of carbohydrates (including dietary fiber), and putatively suppresses colorectal cancer (CRC). Butyrate has diverse and apparently paradoxical effects on cellular proliferation, apoptosis and differentiation that may be either pro-neoplastic or anti-neoplastic, depending upon factors such as the level of exposure, availability of other metabolic substrate and the intracellular milieu. In humans, the relationship between luminal butyrate exposure and CRC has been examined only indirectly in case-control studies, by measuring fecal butyrate concentrations, although this may not accurately reflect effective butyrate exposure during carcinogenesis. Perhaps not surprisingly, results of these investigations have been mutually contradictory. The direct effect of butyrate on tumorigenesis has been assessed in a no. of in vivo animal models, which have also yielded conflicting results. In part, this may be explained by methodology: differences in the amount and route of butyrate administration, which are likely to significantly influence delivery of butyrate to the distal colon. (PMID: 16460475) Butyric acid is a carboxylic acid found in rancid butter, parmesan cheese, and vomit, and has an unpleasant odor and acrid taste, with a sweetish aftertaste (similar to ether). Butyric acid is a fatty acid occurring in the form of esters in animal fats and plant oils. Interestingly, low-molecular-weight esters of butyric acid, such as methyl butyrate, have mostly pleasant aromas or tastes. As a consequence, they find use as food and perfume additives. Butyrate is produced as end-product of a fermentation process solely performed by obligate anaerobic bacteria. It is a metabololite of Anaerostipes, Coprococcus, Eubacterium, Faecalibacterium and Roseburia (PMID: 12324374; PMID: 27446020).</field>
+		<field name="cas">107-92-6</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">CCCC(O)=O</field>
+		<field name="moldb_formula">C4H8O2</field>
+		<field name="moldb_inchi">InChI=1S/C4H8O2/c1-2-3-4(5)6/h2-3H2,1H3,(H,5,6)</field>
+		<field name="moldb_inchikey">FERIUCNNQQJTOY-UHFFFAOYSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">88.1051</field>
+		<field name="moldb_mono_mass">88.052429500</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:24:39.688924</field>
+		<field name="updated_at">2024-09-27 22:18:50.109680</field>
+		<field name="hmdb_id">HMDB0000039</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">but</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Fatty Acyls</field>
+		<field name="epa_substance_id">DTXSID8021515</field>
+		<field name="epa_compound_id">DTXCID401515</field>
+		<field name="microbe_relations">778</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+<row xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<field name="id">11</field>
+		<field name="name">Acetic acid</field>
+		<field name="mime_id">MMDBc0000011</field>
+		<field name="export">1</field>
+		<field name="description">Acetic acid is one of the simplest carboxylic acids. It is an important chemical reagent and industrial chemical that is used in the production of plastic soft drink bottles, photographic film; and polyvinyl acetate for wood glue, as well as many synthetic fibres and fabrics. In households diluted acetic acid is often used as a cleaning agent. In the food industry acetic acid is used as an acidity regulator. The acetyl group, derived from acetic acid, is fundamental to the biochemistry of virtually all forms of life. When bound to coenzyme A it is central to the metabolism of carbohydrates and fats. However, the concentration of free acetic acid in cells is kept at a low level to avoid disrupting the control of the pH of the cell contents. Acetic acid is produced and excreted by certain bacteria, notably the Acetobacter genus and Clostridium acetobutylicum. These bacteria are found universally in foodstuffs, water, and soil, and acetic acid is produced naturally as fruits and some other foods spoil. Acetic acid is also a component of the vaginal lubrication of humans and other primates, where it appears to serve as a mild antibacterial agent. Acetic acid is found to be associated with phenylketonuria, which is an inborn error of metabolism. Urinary acetic acid is produced by Escherichia coli, Pseudomonas aeruginosa, Klebsiella pneumonia, Enterobacter, Acinetobacter, Proteus mirabilis, Citrobacter frundii, Enterococcus faecalis, Streptococcus group B, Staphylococcus saprophyticus (PMID: 22292465). Concentrations greater than 30 uM/mM creatinine indicate a urinary tract infection, which typically indicates the presence of E. coli or Klebshiella pneumonia. (PMID: 24909875) Acetic acid is also found in Akkermansia, Bacteroidetes, Bifidobacterium, Prevotella and Ruminococcus (PMID: 20444704; PMID: 22292465).</field>
+		<field name="cas">64-19-7</field>
+		<field name="state">Expected Solid</field>
+		<field name="comment" xsi:nil="true" />
+		<field name="moldb_id" xsi:nil="true" />
+		<field name="moldb_smiles">CC(O)=O</field>
+		<field name="moldb_formula">C2H4O2</field>
+		<field name="moldb_inchi">InChI=1S/C2H4O2/c1-2(3)4/h1H3,(H,3,4)</field>
+		<field name="moldb_inchikey">QTBSBXVTEAMEQO-UHFFFAOYSA-N</field>
+		<field name="moldb_iupac" xsi:nil="true" />
+		<field name="moldb_logp" xsi:nil="true" />
+		<field name="moldb_pka" xsi:nil="true" />
+		<field name="moldb_average_mass">60.0520</field>
+		<field name="moldb_mono_mass">60.021129372</field>
+		<field name="moldb_alogps_solubility" xsi:nil="true" />
+		<field name="moldb_alogps_logp" xsi:nil="true" />
+		<field name="moldb_alogps_logs" xsi:nil="true" />
+		<field name="moldb_acceptor_count" xsi:nil="true" />
+		<field name="moldb_donor_count" xsi:nil="true" />
+		<field name="moldb_rotatable_bond_count" xsi:nil="true" />
+		<field name="moldb_polar_surface_area" xsi:nil="true" />
+		<field name="moldb_refractivity" xsi:nil="true" />
+		<field name="moldb_polarizability" xsi:nil="true" />
+		<field name="moldb_traditional_iupac" xsi:nil="true" />
+		<field name="moldb_formal_charge" xsi:nil="true" />
+		<field name="moldb_physiological_charge" xsi:nil="true" />
+		<field name="moldb_pka_strongest_acidic" xsi:nil="true" />
+		<field name="moldb_pka_strongest_basic" xsi:nil="true" />
+		<field name="created_at">2020-10-27 23:24:41.834561</field>
+		<field name="updated_at">2024-09-27 22:04:41.649131</field>
+		<field name="hmdb_id">HMDB0000042</field>
+		<field name="detected">1</field>
+		<field name="quantified">1</field>
+		<field name="predicted" xsi:nil="true" />
+		<field name="expected" xsi:nil="true" />
+		<field name="vmh_id">ac</field>
+		<field name="metabolite_type" xsi:nil="true" />
+		<field name="classification">Carboxylic acids and derivatives</field>
+		<field name="epa_substance_id">DTXSID5024394</field>
+		<field name="epa_compound_id">DTXCID304394</field>
+		<field name="microbe_relations">2537</field>
+		<field name="cmmc_inchikey" xsi:nil="true" />
+	</row>
+
+	
+</samples>

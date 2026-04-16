@@ -1,0 +1,741 @@
+Diarrhea Irritable bowel syndrome(IBS)	Constipation Irritable bowel syndrome(IBS)	0
+Diarrhea Irritable bowel syndrome(IBS)	Skin and mucosal infections	0
+Diarrhea Irritable bowel syndrome(IBS)	Atopy	0
+Diarrhea Irritable bowel syndrome(IBS)	Recurrent wheeze	0
+Diarrhea Irritable bowel syndrome(IBS)	Kidney stones	0
+Diarrhea Irritable bowel syndrome(IBS)	Systemic inflammatory response syndrome	0
+Diarrhea Irritable bowel syndrome(IBS)	Cystic fibrosis	0
+Diarrhea Irritable bowel syndrome(IBS)	Type 2 diabetes	0
+Diarrhea Irritable bowel syndrome(IBS)	Allergy	0
+Diarrhea Irritable bowel syndrome(IBS)	Allergic asthma	0
+Diarrhea Irritable bowel syndrome(IBS)	Crohn¡¯s disease(CD)	0
+Diarrhea Irritable bowel syndrome(IBS)	Allergic sensitization	0
+Diarrhea Irritable bowel syndrome(IBS)	Necrotizing Enterocolitis	0
+Diarrhea Irritable bowel syndrome(IBS)	Eczema	0
+Diarrhea Irritable bowel syndrome(IBS)	Ileal Crohn¡¯s disease(CD)	0
+Diarrhea Irritable bowel syndrome(IBS)	Asthma	0
+Diarrhea Irritable bowel syndrome(IBS)	Type 1 diabetes	-0.0320973755605636
+Diarrhea Irritable bowel syndrome(IBS)	New-onset untreated rheumatoid arthritis	0
+Diarrhea Irritable bowel syndrome(IBS)	Rheumatoid arthritis	0.408813514790773
+Diarrhea Irritable bowel syndrome(IBS)	Infectious colitis	0
+Diarrhea Irritable bowel syndrome(IBS)	Colorectal carcinoma	0
+Diarrhea Irritable bowel syndrome(IBS)	COPD	0
+Diarrhea Irritable bowel syndrome(IBS)	Bacterial Vaginosis	0
+Diarrhea Irritable bowel syndrome(IBS)	Periodontitis	0
+Diarrhea Irritable bowel syndrome(IBS)	Ulcerative colitis	0
+Diarrhea Irritable bowel syndrome(IBS)	Gastric and duodenal ulcer	0
+Diarrhea Irritable bowel syndrome(IBS)	Gastro-oesophageal reflux	0
+Diarrhea Irritable bowel syndrome(IBS)	Whipple¡¯s disease	0
+Diarrhea Irritable bowel syndrome(IBS)	Guttate psoriasis	0
+Diarrhea Irritable bowel syndrome(IBS)	Colon cancer	0
+Diarrhea Irritable bowel syndrome(IBS)	Atopic dermatitis	0
+Diarrhea Irritable bowel syndrome(IBS)	Atopic sensitisation	0
+Diarrhea Irritable bowel syndrome(IBS)	Irritable bowel syndrome(IBS)	0
+Diarrhea Irritable bowel syndrome(IBS)	Inflammatory bowel disease(IBD)	0
+Diarrhea Irritable bowel syndrome(IBS)	Psoriasis	0
+Diarrhea Irritable bowel syndrome(IBS)	Clostridium difficile infection(CDI)	0
+Diarrhea Irritable bowel syndrome(IBS)	Liver cirrhosis	0
+Diarrhea Irritable bowel syndrome(IBS)	Obesity	0
+Constipation Irritable bowel syndrome(IBS)	Skin and mucosal infections	0
+Constipation Irritable bowel syndrome(IBS)	Atopy	0
+Constipation Irritable bowel syndrome(IBS)	Recurrent wheeze	0
+Constipation Irritable bowel syndrome(IBS)	Kidney stones	0
+Constipation Irritable bowel syndrome(IBS)	Systemic inflammatory response syndrome	0
+Constipation Irritable bowel syndrome(IBS)	Cystic fibrosis	0
+Constipation Irritable bowel syndrome(IBS)	Type 2 diabetes	0
+Constipation Irritable bowel syndrome(IBS)	Allergy	0
+Constipation Irritable bowel syndrome(IBS)	Allergic asthma	0
+Constipation Irritable bowel syndrome(IBS)	Crohn¡¯s disease(CD)	0
+Constipation Irritable bowel syndrome(IBS)	Allergic sensitization	0
+Constipation Irritable bowel syndrome(IBS)	Necrotizing Enterocolitis	0.168513619994104
+Constipation Irritable bowel syndrome(IBS)	Eczema	0
+Constipation Irritable bowel syndrome(IBS)	Ileal Crohn¡¯s disease(CD)	0
+Constipation Irritable bowel syndrome(IBS)	Asthma	0
+Constipation Irritable bowel syndrome(IBS)	Type 1 diabetes	0.0448188367471246
+Constipation Irritable bowel syndrome(IBS)	New-onset untreated rheumatoid arthritis	0
+Constipation Irritable bowel syndrome(IBS)	Rheumatoid arthritis	0
+Constipation Irritable bowel syndrome(IBS)	Infectious colitis	0
+Constipation Irritable bowel syndrome(IBS)	Colorectal carcinoma	0
+Constipation Irritable bowel syndrome(IBS)	COPD	0
+Constipation Irritable bowel syndrome(IBS)	Bacterial Vaginosis	0
+Constipation Irritable bowel syndrome(IBS)	Periodontitis	0
+Constipation Irritable bowel syndrome(IBS)	Ulcerative colitis	0
+Constipation Irritable bowel syndrome(IBS)	Gastric and duodenal ulcer	0
+Constipation Irritable bowel syndrome(IBS)	Gastro-oesophageal reflux	0
+Constipation Irritable bowel syndrome(IBS)	Whipple¡¯s disease	0
+Constipation Irritable bowel syndrome(IBS)	Guttate psoriasis	0
+Constipation Irritable bowel syndrome(IBS)	Colon cancer	0
+Constipation Irritable bowel syndrome(IBS)	Atopic dermatitis	0
+Constipation Irritable bowel syndrome(IBS)	Atopic sensitisation	0
+Constipation Irritable bowel syndrome(IBS)	Irritable bowel syndrome(IBS)	0.0975720101439319
+Constipation Irritable bowel syndrome(IBS)	Inflammatory bowel disease(IBD)	0
+Constipation Irritable bowel syndrome(IBS)	Psoriasis	0
+Constipation Irritable bowel syndrome(IBS)	Clostridium difficile infection(CDI)	0
+Constipation Irritable bowel syndrome(IBS)	Liver cirrhosis	0.0829346305468961
+Constipation Irritable bowel syndrome(IBS)	Obesity	0
+Skin and mucosal infections	Atopy	0
+Skin and mucosal infections	Recurrent wheeze	0
+Skin and mucosal infections	Kidney stones	0
+Skin and mucosal infections	Systemic inflammatory response syndrome	0
+Skin and mucosal infections	Cystic fibrosis	0
+Skin and mucosal infections	Type 2 diabetes	0
+Skin and mucosal infections	Allergy	0
+Skin and mucosal infections	Allergic asthma	0
+Skin and mucosal infections	Crohn¡¯s disease(CD)	0
+Skin and mucosal infections	Allergic sensitization	0
+Skin and mucosal infections	Necrotizing Enterocolitis	0
+Skin and mucosal infections	Eczema	0
+Skin and mucosal infections	Ileal Crohn¡¯s disease(CD)	0
+Skin and mucosal infections	Asthma	0
+Skin and mucosal infections	Type 1 diabetes	0
+Skin and mucosal infections	New-onset untreated rheumatoid arthritis	0
+Skin and mucosal infections	Rheumatoid arthritis	0
+Skin and mucosal infections	Infectious colitis	0
+Skin and mucosal infections	Colorectal carcinoma	0
+Skin and mucosal infections	COPD	0
+Skin and mucosal infections	Bacterial Vaginosis	0
+Skin and mucosal infections	Periodontitis	0
+Skin and mucosal infections	Ulcerative colitis	0
+Skin and mucosal infections	Gastric and duodenal ulcer	0
+Skin and mucosal infections	Gastro-oesophageal reflux	0
+Skin and mucosal infections	Whipple¡¯s disease	0
+Skin and mucosal infections	Guttate psoriasis	0
+Skin and mucosal infections	Colon cancer	0
+Skin and mucosal infections	Atopic dermatitis	0
+Skin and mucosal infections	Atopic sensitisation	0
+Skin and mucosal infections	Irritable bowel syndrome(IBS)	0
+Skin and mucosal infections	Inflammatory bowel disease(IBD)	0
+Skin and mucosal infections	Psoriasis	0
+Skin and mucosal infections	Clostridium difficile infection(CDI)	0
+Skin and mucosal infections	Liver cirrhosis	0
+Skin and mucosal infections	Obesity	0
+Atopy	Recurrent wheeze	0
+Atopy	Kidney stones	0
+Atopy	Systemic inflammatory response syndrome	0
+Atopy	Cystic fibrosis	0
+Atopy	Type 2 diabetes	-0.309542442609281
+Atopy	Allergy	0
+Atopy	Allergic asthma	0
+Atopy	Crohn¡¯s disease(CD)	0
+Atopy	Allergic sensitization	0
+Atopy	Necrotizing Enterocolitis	0
+Atopy	Eczema	0
+Atopy	Ileal Crohn¡¯s disease(CD)	0
+Atopy	Asthma	0
+Atopy	Type 1 diabetes	-0.0496875962251783
+Atopy	New-onset untreated rheumatoid arthritis	0
+Atopy	Rheumatoid arthritis	0
+Atopy	Infectious colitis	0
+Atopy	Colorectal carcinoma	-0.389600781435121
+Atopy	COPD	0
+Atopy	Bacterial Vaginosis	0
+Atopy	Periodontitis	0
+Atopy	Ulcerative colitis	0
+Atopy	Gastric and duodenal ulcer	0
+Atopy	Gastro-oesophageal reflux	0
+Atopy	Whipple¡¯s disease	0
+Atopy	Guttate psoriasis	0
+Atopy	Colon cancer	0
+Atopy	Atopic dermatitis	0
+Atopy	Atopic sensitisation	0
+Atopy	Irritable bowel syndrome(IBS)	0
+Atopy	Inflammatory bowel disease(IBD)	0
+Atopy	Psoriasis	0
+Atopy	Clostridium difficile infection(CDI)	0
+Atopy	Liver cirrhosis	0
+Atopy	Obesity	0
+Recurrent wheeze	Kidney stones	0
+Recurrent wheeze	Systemic inflammatory response syndrome	0
+Recurrent wheeze	Cystic fibrosis	0
+Recurrent wheeze	Type 2 diabetes	0
+Recurrent wheeze	Allergy	0
+Recurrent wheeze	Allergic asthma	0
+Recurrent wheeze	Crohn¡¯s disease(CD)	0
+Recurrent wheeze	Allergic sensitization	1
+Recurrent wheeze	Necrotizing Enterocolitis	0
+Recurrent wheeze	Eczema	0.568776192128694
+Recurrent wheeze	Ileal Crohn¡¯s disease(CD)	0
+Recurrent wheeze	Asthma	0
+Recurrent wheeze	Type 1 diabetes	0
+Recurrent wheeze	New-onset untreated rheumatoid arthritis	0
+Recurrent wheeze	Rheumatoid arthritis	0
+Recurrent wheeze	Infectious colitis	0
+Recurrent wheeze	Colorectal carcinoma	0
+Recurrent wheeze	COPD	0
+Recurrent wheeze	Bacterial Vaginosis	0
+Recurrent wheeze	Periodontitis	0
+Recurrent wheeze	Ulcerative colitis	0
+Recurrent wheeze	Gastric and duodenal ulcer	0
+Recurrent wheeze	Gastro-oesophageal reflux	0
+Recurrent wheeze	Whipple¡¯s disease	0
+Recurrent wheeze	Guttate psoriasis	0
+Recurrent wheeze	Colon cancer	0
+Recurrent wheeze	Atopic dermatitis	0.305965670524291
+Recurrent wheeze	Atopic sensitisation	1
+Recurrent wheeze	Irritable bowel syndrome(IBS)	0
+Recurrent wheeze	Inflammatory bowel disease(IBD)	0
+Recurrent wheeze	Psoriasis	0
+Recurrent wheeze	Clostridium difficile infection(CDI)	0
+Recurrent wheeze	Liver cirrhosis	0
+Recurrent wheeze	Obesity	0
+Kidney stones	Systemic inflammatory response syndrome	0
+Kidney stones	Cystic fibrosis	0
+Kidney stones	Type 2 diabetes	0
+Kidney stones	Allergy	0
+Kidney stones	Allergic asthma	0
+Kidney stones	Crohn¡¯s disease(CD)	0
+Kidney stones	Allergic sensitization	0
+Kidney stones	Necrotizing Enterocolitis	0
+Kidney stones	Eczema	0
+Kidney stones	Ileal Crohn¡¯s disease(CD)	0
+Kidney stones	Asthma	0
+Kidney stones	Type 1 diabetes	0
+Kidney stones	New-onset untreated rheumatoid arthritis	0
+Kidney stones	Rheumatoid arthritis	0
+Kidney stones	Infectious colitis	0
+Kidney stones	Colorectal carcinoma	0
+Kidney stones	COPD	0
+Kidney stones	Bacterial Vaginosis	0
+Kidney stones	Periodontitis	0
+Kidney stones	Ulcerative colitis	0
+Kidney stones	Gastric and duodenal ulcer	0
+Kidney stones	Gastro-oesophageal reflux	0
+Kidney stones	Whipple¡¯s disease	0
+Kidney stones	Guttate psoriasis	0
+Kidney stones	Colon cancer	0
+Kidney stones	Atopic dermatitis	0
+Kidney stones	Atopic sensitisation	0
+Kidney stones	Irritable bowel syndrome(IBS)	0
+Kidney stones	Inflammatory bowel disease(IBD)	0
+Kidney stones	Psoriasis	0
+Kidney stones	Clostridium difficile infection(CDI)	0
+Kidney stones	Liver cirrhosis	0
+Kidney stones	Obesity	0
+Systemic inflammatory response syndrome	Cystic fibrosis	0
+Systemic inflammatory response syndrome	Type 2 diabetes	0
+Systemic inflammatory response syndrome	Allergy	0
+Systemic inflammatory response syndrome	Allergic asthma	0
+Systemic inflammatory response syndrome	Crohn¡¯s disease(CD)	-0.0802893689670132
+Systemic inflammatory response syndrome	Allergic sensitization	0
+Systemic inflammatory response syndrome	Necrotizing Enterocolitis	0.526801733007061
+Systemic inflammatory response syndrome	Eczema	0
+Systemic inflammatory response syndrome	Ileal Crohn¡¯s disease(CD)	0
+Systemic inflammatory response syndrome	Asthma	0
+Systemic inflammatory response syndrome	Type 1 diabetes	-0.0324057951665893
+Systemic inflammatory response syndrome	New-onset untreated rheumatoid arthritis	0
+Systemic inflammatory response syndrome	Rheumatoid arthritis	0
+Systemic inflammatory response syndrome	Infectious colitis	0
+Systemic inflammatory response syndrome	Colorectal carcinoma	0
+Systemic inflammatory response syndrome	COPD	0
+Systemic inflammatory response syndrome	Bacterial Vaginosis	0
+Systemic inflammatory response syndrome	Periodontitis	0
+Systemic inflammatory response syndrome	Ulcerative colitis	0
+Systemic inflammatory response syndrome	Gastric and duodenal ulcer	0
+Systemic inflammatory response syndrome	Gastro-oesophageal reflux	0
+Systemic inflammatory response syndrome	Whipple¡¯s disease	0
+Systemic inflammatory response syndrome	Guttate psoriasis	0
+Systemic inflammatory response syndrome	Colon cancer	0
+Systemic inflammatory response syndrome	Atopic dermatitis	0
+Systemic inflammatory response syndrome	Atopic sensitisation	0
+Systemic inflammatory response syndrome	Irritable bowel syndrome(IBS)	-0.0452462890752013
+Systemic inflammatory response syndrome	Inflammatory bowel disease(IBD)	0
+Systemic inflammatory response syndrome	Psoriasis	0
+Systemic inflammatory response syndrome	Clostridium difficile infection(CDI)	0
+Systemic inflammatory response syndrome	Liver cirrhosis	-0.0384586139255967
+Systemic inflammatory response syndrome	Obesity	0
+Cystic fibrosis	Type 2 diabetes	0.0505249797346354
+Cystic fibrosis	Allergy	0
+Cystic fibrosis	Allergic asthma	0
+Cystic fibrosis	Crohn¡¯s disease(CD)	0
+Cystic fibrosis	Allergic sensitization	0
+Cystic fibrosis	Necrotizing Enterocolitis	0
+Cystic fibrosis	Eczema	0
+Cystic fibrosis	Ileal Crohn¡¯s disease(CD)	0
+Cystic fibrosis	Asthma	0
+Cystic fibrosis	Type 1 diabetes	-0.00811024417581633
+Cystic fibrosis	New-onset untreated rheumatoid arthritis	0
+Cystic fibrosis	Rheumatoid arthritis	0
+Cystic fibrosis	Infectious colitis	0
+Cystic fibrosis	Colorectal carcinoma	0
+Cystic fibrosis	COPD	0.194162276674253
+Cystic fibrosis	Bacterial Vaginosis	-0.0147709275002185
+Cystic fibrosis	Periodontitis	0
+Cystic fibrosis	Ulcerative colitis	0
+Cystic fibrosis	Gastric and duodenal ulcer	0
+Cystic fibrosis	Gastro-oesophageal reflux	0
+Cystic fibrosis	Whipple¡¯s disease	0
+Cystic fibrosis	Guttate psoriasis	0.241598403975393
+Cystic fibrosis	Colon cancer	0
+Cystic fibrosis	Atopic dermatitis	0.0574803103831919
+Cystic fibrosis	Atopic sensitisation	0
+Cystic fibrosis	Irritable bowel syndrome(IBS)	0.0444644380418501
+Cystic fibrosis	Inflammatory bowel disease(IBD)	0
+Cystic fibrosis	Psoriasis	0
+Cystic fibrosis	Clostridium difficile infection(CDI)	0
+Cystic fibrosis	Liver cirrhosis	0.0150075315020218
+Cystic fibrosis	Obesity	0.0504843911719933
+Type 2 diabetes	Allergy	0
+Type 2 diabetes	Allergic asthma	0
+Type 2 diabetes	Crohn¡¯s disease(CD)	0.100011484870532
+Type 2 diabetes	Allergic sensitization	0
+Type 2 diabetes	Necrotizing Enterocolitis	0.0987498349066709
+Type 2 diabetes	Eczema	0
+Type 2 diabetes	Ileal Crohn¡¯s disease(CD)	0.0860046547949928
+Type 2 diabetes	Asthma	0.02368362984774
+Type 2 diabetes	Type 1 diabetes	0.0382317684648892
+Type 2 diabetes	New-onset untreated rheumatoid arthritis	0
+Type 2 diabetes	Rheumatoid arthritis	0.159385606663162
+Type 2 diabetes	Infectious colitis	0
+Type 2 diabetes	Colorectal carcinoma	0.127525275731421
+Type 2 diabetes	COPD	0.0979808800020993
+Type 2 diabetes	Bacterial Vaginosis	0.00481218095978603
+Type 2 diabetes	Periodontitis	0
+Type 2 diabetes	Ulcerative colitis	0.330427496286202
+Type 2 diabetes	Gastric and duodenal ulcer	0
+Type 2 diabetes	Gastro-oesophageal reflux	0
+Type 2 diabetes	Whipple¡¯s disease	0
+Type 2 diabetes	Guttate psoriasis	0
+Type 2 diabetes	Colon cancer	0
+Type 2 diabetes	Atopic dermatitis	0
+Type 2 diabetes	Atopic sensitisation	0
+Type 2 diabetes	Irritable bowel syndrome(IBS)	0.0359697333905614
+Type 2 diabetes	Inflammatory bowel disease(IBD)	-0.148420306995674
+Type 2 diabetes	Psoriasis	0.0154326131876353
+Type 2 diabetes	Clostridium difficile infection(CDI)	0.0589927337902164
+Type 2 diabetes	Liver cirrhosis	0.082485657343361
+Type 2 diabetes	Obesity	-0.176578244734164
+Allergy	Allergic asthma	-1
+Allergy	Crohn¡¯s disease(CD)	0
+Allergy	Allergic sensitization	0
+Allergy	Necrotizing Enterocolitis	0
+Allergy	Eczema	0
+Allergy	Ileal Crohn¡¯s disease(CD)	0
+Allergy	Asthma	0.264808274130171
+Allergy	Type 1 diabetes	0
+Allergy	New-onset untreated rheumatoid arthritis	0
+Allergy	Rheumatoid arthritis	0
+Allergy	Infectious colitis	0
+Allergy	Colorectal carcinoma	0
+Allergy	COPD	0
+Allergy	Bacterial Vaginosis	0
+Allergy	Periodontitis	0
+Allergy	Ulcerative colitis	0
+Allergy	Gastric and duodenal ulcer	-1
+Allergy	Gastro-oesophageal reflux	1
+Allergy	Whipple¡¯s disease	0
+Allergy	Guttate psoriasis	0
+Allergy	Colon cancer	0
+Allergy	Atopic dermatitis	0
+Allergy	Atopic sensitisation	0
+Allergy	Irritable bowel syndrome(IBS)	0
+Allergy	Inflammatory bowel disease(IBD)	0
+Allergy	Psoriasis	0
+Allergy	Clostridium difficile infection(CDI)	0
+Allergy	Liver cirrhosis	0
+Allergy	Obesity	0
+Allergic asthma	Crohn¡¯s disease(CD)	0
+Allergic asthma	Allergic sensitization	0
+Allergic asthma	Necrotizing Enterocolitis	0
+Allergic asthma	Eczema	0
+Allergic asthma	Ileal Crohn¡¯s disease(CD)	0
+Allergic asthma	Asthma	-0.264808274130171
+Allergic asthma	Type 1 diabetes	0
+Allergic asthma	New-onset untreated rheumatoid arthritis	0
+Allergic asthma	Rheumatoid arthritis	0
+Allergic asthma	Infectious colitis	0
+Allergic asthma	Colorectal carcinoma	0
+Allergic asthma	COPD	0
+Allergic asthma	Bacterial Vaginosis	0
+Allergic asthma	Periodontitis	0
+Allergic asthma	Ulcerative colitis	0
+Allergic asthma	Gastric and duodenal ulcer	1
+Allergic asthma	Gastro-oesophageal reflux	-1
+Allergic asthma	Whipple¡¯s disease	0
+Allergic asthma	Guttate psoriasis	0
+Allergic asthma	Colon cancer	0
+Allergic asthma	Atopic dermatitis	0
+Allergic asthma	Atopic sensitisation	0
+Allergic asthma	Irritable bowel syndrome(IBS)	0
+Allergic asthma	Inflammatory bowel disease(IBD)	0
+Allergic asthma	Psoriasis	0
+Allergic asthma	Clostridium difficile infection(CDI)	0
+Allergic asthma	Liver cirrhosis	0
+Allergic asthma	Obesity	0
+Crohn¡¯s disease(CD)	Allergic sensitization	0
+Crohn¡¯s disease(CD)	Necrotizing Enterocolitis	0.000559164980831886
+Crohn¡¯s disease(CD)	Eczema	0.20593143304629
+Crohn¡¯s disease(CD)	Ileal Crohn¡¯s disease(CD)	0.437302575686511
+Crohn¡¯s disease(CD)	Asthma	0
+Crohn¡¯s disease(CD)	Type 1 diabetes	0.000933093489694254
+Crohn¡¯s disease(CD)	New-onset untreated rheumatoid arthritis	0
+Crohn¡¯s disease(CD)	Rheumatoid arthritis	0
+Crohn¡¯s disease(CD)	Infectious colitis	0
+Crohn¡¯s disease(CD)	Colorectal carcinoma	0.0310061018888861
+Crohn¡¯s disease(CD)	COPD	0
+Crohn¡¯s disease(CD)	Bacterial Vaginosis	-0.0223520232260487
+Crohn¡¯s disease(CD)	Periodontitis	0
+Crohn¡¯s disease(CD)	Ulcerative colitis	0
+Crohn¡¯s disease(CD)	Gastric and duodenal ulcer	0
+Crohn¡¯s disease(CD)	Gastro-oesophageal reflux	0
+Crohn¡¯s disease(CD)	Whipple¡¯s disease	0
+Crohn¡¯s disease(CD)	Guttate psoriasis	0
+Crohn¡¯s disease(CD)	Colon cancer	0
+Crohn¡¯s disease(CD)	Atopic dermatitis	0
+Crohn¡¯s disease(CD)	Atopic sensitisation	0
+Crohn¡¯s disease(CD)	Irritable bowel syndrome(IBS)	-0.00386976074184776
+Crohn¡¯s disease(CD)	Inflammatory bowel disease(IBD)	0
+Crohn¡¯s disease(CD)	Psoriasis	-0.0195283962526063
+Crohn¡¯s disease(CD)	Clostridium difficile infection(CDI)	0.0224622631434155
+Crohn¡¯s disease(CD)	Liver cirrhosis	0.114452056380685
+Crohn¡¯s disease(CD)	Obesity	-0.0665197187101074
+Allergic sensitization	Necrotizing Enterocolitis	0
+Allergic sensitization	Eczema	0.568776192128694
+Allergic sensitization	Ileal Crohn¡¯s disease(CD)	0
+Allergic sensitization	Asthma	0
+Allergic sensitization	Type 1 diabetes	0
+Allergic sensitization	New-onset untreated rheumatoid arthritis	0
+Allergic sensitization	Rheumatoid arthritis	0
+Allergic sensitization	Infectious colitis	0
+Allergic sensitization	Colorectal carcinoma	0
+Allergic sensitization	COPD	0
+Allergic sensitization	Bacterial Vaginosis	0
+Allergic sensitization	Periodontitis	0
+Allergic sensitization	Ulcerative colitis	0
+Allergic sensitization	Gastric and duodenal ulcer	0
+Allergic sensitization	Gastro-oesophageal reflux	0
+Allergic sensitization	Whipple¡¯s disease	0
+Allergic sensitization	Guttate psoriasis	0
+Allergic sensitization	Colon cancer	0
+Allergic sensitization	Atopic dermatitis	0.305965670524291
+Allergic sensitization	Atopic sensitisation	1
+Allergic sensitization	Irritable bowel syndrome(IBS)	0
+Allergic sensitization	Inflammatory bowel disease(IBD)	0
+Allergic sensitization	Psoriasis	0
+Allergic sensitization	Clostridium difficile infection(CDI)	0
+Allergic sensitization	Liver cirrhosis	0
+Allergic sensitization	Obesity	0
+Necrotizing Enterocolitis	Eczema	0
+Necrotizing Enterocolitis	Ileal Crohn¡¯s disease(CD)	0
+Necrotizing Enterocolitis	Asthma	0.123049946666232
+Necrotizing Enterocolitis	Type 1 diabetes	0.0197970290090384
+Necrotizing Enterocolitis	New-onset untreated rheumatoid arthritis	0
+Necrotizing Enterocolitis	Rheumatoid arthritis	0
+Necrotizing Enterocolitis	Infectious colitis	0
+Necrotizing Enterocolitis	Colorectal carcinoma	0.0863513412365498
+Necrotizing Enterocolitis	COPD	0.0615813988640565
+Necrotizing Enterocolitis	Bacterial Vaginosis	0.00259705580690339
+Necrotizing Enterocolitis	Periodontitis	0
+Necrotizing Enterocolitis	Ulcerative colitis	-0.00805463786576279
+Necrotizing Enterocolitis	Gastric and duodenal ulcer	0
+Necrotizing Enterocolitis	Gastro-oesophageal reflux	0
+Necrotizing Enterocolitis	Whipple¡¯s disease	0
+Necrotizing Enterocolitis	Guttate psoriasis	0
+Necrotizing Enterocolitis	Colon cancer	0
+Necrotizing Enterocolitis	Atopic dermatitis	0
+Necrotizing Enterocolitis	Atopic sensitisation	0
+Necrotizing Enterocolitis	Irritable bowel syndrome(IBS)	0.0540852779767505
+Necrotizing Enterocolitis	Inflammatory bowel disease(IBD)	0.00838279026823896
+Necrotizing Enterocolitis	Psoriasis	-0.0368770223592068
+Necrotizing Enterocolitis	Clostridium difficile infection(CDI)	0.0951322763241893
+Necrotizing Enterocolitis	Liver cirrhosis	0.0334935859160851
+Necrotizing Enterocolitis	Obesity	-0.0876544499582114
+Eczema	Ileal Crohn¡¯s disease(CD)	0
+Eczema	Asthma	0
+Eczema	Type 1 diabetes	0
+Eczema	New-onset untreated rheumatoid arthritis	0
+Eczema	Rheumatoid arthritis	0
+Eczema	Infectious colitis	0
+Eczema	Colorectal carcinoma	0
+Eczema	COPD	0
+Eczema	Bacterial Vaginosis	0
+Eczema	Periodontitis	0
+Eczema	Ulcerative colitis	0
+Eczema	Gastric and duodenal ulcer	0
+Eczema	Gastro-oesophageal reflux	0
+Eczema	Whipple¡¯s disease	0
+Eczema	Guttate psoriasis	0
+Eczema	Colon cancer	0
+Eczema	Atopic dermatitis	0.174025989002909
+Eczema	Atopic sensitisation	0.568776192128694
+Eczema	Irritable bowel syndrome(IBS)	0
+Eczema	Inflammatory bowel disease(IBD)	0
+Eczema	Psoriasis	0
+Eczema	Clostridium difficile infection(CDI)	0
+Eczema	Liver cirrhosis	0
+Eczema	Obesity	0
+Ileal Crohn¡¯s disease(CD)	Asthma	0.0415657035015597
+Ileal Crohn¡¯s disease(CD)	Type 1 diabetes	0.0120304695317944
+Ileal Crohn¡¯s disease(CD)	New-onset untreated rheumatoid arthritis	0
+Ileal Crohn¡¯s disease(CD)	Rheumatoid arthritis	0.265437504335578
+Ileal Crohn¡¯s disease(CD)	Infectious colitis	0
+Ileal Crohn¡¯s disease(CD)	Colorectal carcinoma	-0.0551614910832086
+Ileal Crohn¡¯s disease(CD)	COPD	0.0478693353725594
+Ileal Crohn¡¯s disease(CD)	Bacterial Vaginosis	-0.0128126216459368
+Ileal Crohn¡¯s disease(CD)	Periodontitis	-0.055691239605921
+Ileal Crohn¡¯s disease(CD)	Ulcerative colitis	0.207200989939685
+Ileal Crohn¡¯s disease(CD)	Gastric and duodenal ulcer	0
+Ileal Crohn¡¯s disease(CD)	Gastro-oesophageal reflux	0
+Ileal Crohn¡¯s disease(CD)	Whipple¡¯s disease	0
+Ileal Crohn¡¯s disease(CD)	Guttate psoriasis	0
+Ileal Crohn¡¯s disease(CD)	Colon cancer	0
+Ileal Crohn¡¯s disease(CD)	Atopic dermatitis	0
+Ileal Crohn¡¯s disease(CD)	Atopic sensitisation	0
+Ileal Crohn¡¯s disease(CD)	Irritable bowel syndrome(IBS)	0.0180718436539921
+Ileal Crohn¡¯s disease(CD)	Inflammatory bowel disease(IBD)	0.179061039798658
+Ileal Crohn¡¯s disease(CD)	Psoriasis	0
+Ileal Crohn¡¯s disease(CD)	Clostridium difficile infection(CDI)	-0.0651170334108083
+Ileal Crohn¡¯s disease(CD)	Liver cirrhosis	-0.00283250455088557
+Ileal Crohn¡¯s disease(CD)	Obesity	0
+Asthma	Type 1 diabetes	0.00998877437477313
+Asthma	New-onset untreated rheumatoid arthritis	0
+Asthma	Rheumatoid arthritis	0.077030422187834
+Asthma	Infectious colitis	0
+Asthma	Colorectal carcinoma	-0.00656995863980219
+Asthma	COPD	0.241380588239107
+Asthma	Bacterial Vaginosis	-0.0110148958271893
+Asthma	Periodontitis	-0.0088694504559363
+Asthma	Ulcerative colitis	0.067626903273177
+Asthma	Gastric and duodenal ulcer	-0.264808274130171
+Asthma	Gastro-oesophageal reflux	0.264808274130171
+Asthma	Whipple¡¯s disease	0
+Asthma	Guttate psoriasis	0
+Asthma	Colon cancer	0
+Asthma	Atopic dermatitis	0
+Asthma	Atopic sensitisation	0
+Asthma	Irritable bowel syndrome(IBS)	0.0426065420240436
+Asthma	Inflammatory bowel disease(IBD)	-0.0703820775157642
+Asthma	Psoriasis	-0.0691357231759459
+Asthma	Clostridium difficile infection(CDI)	0.0551900297897886
+Asthma	Liver cirrhosis	0.0430022162005939
+Asthma	Obesity	0.065731954591931
+Type 1 diabetes	New-onset untreated rheumatoid arthritis	0
+Type 1 diabetes	Rheumatoid arthritis	-0.0268541734274512
+Type 1 diabetes	Infectious colitis	0.0896376734942492
+Type 1 diabetes	Colorectal carcinoma	0.0256986820193099
+Type 1 diabetes	COPD	0.0115036183734723
+Type 1 diabetes	Bacterial Vaginosis	-0.0111188689044609
+Type 1 diabetes	Periodontitis	-0.0376716598859968
+Type 1 diabetes	Ulcerative colitis	0.0364798450907252
+Type 1 diabetes	Gastric and duodenal ulcer	0
+Type 1 diabetes	Gastro-oesophageal reflux	0
+Type 1 diabetes	Whipple¡¯s disease	0
+Type 1 diabetes	Guttate psoriasis	0
+Type 1 diabetes	Colon cancer	0
+Type 1 diabetes	Atopic dermatitis	0
+Type 1 diabetes	Atopic sensitisation	0
+Type 1 diabetes	Irritable bowel syndrome(IBS)	-0.0156968705043087
+Type 1 diabetes	Inflammatory bowel disease(IBD)	-0.064019950155944
+Type 1 diabetes	Psoriasis	-0.00238882737324415
+Type 1 diabetes	Clostridium difficile infection(CDI)	0.0191848597350344
+Type 1 diabetes	Liver cirrhosis	0.0294293368164822
+Type 1 diabetes	Obesity	-0.0566885009534961
+New-onset untreated rheumatoid arthritis	Rheumatoid arthritis	0
+New-onset untreated rheumatoid arthritis	Infectious colitis	0
+New-onset untreated rheumatoid arthritis	Colorectal carcinoma	0
+New-onset untreated rheumatoid arthritis	COPD	0
+New-onset untreated rheumatoid arthritis	Bacterial Vaginosis	0
+New-onset untreated rheumatoid arthritis	Periodontitis	0
+New-onset untreated rheumatoid arthritis	Ulcerative colitis	0
+New-onset untreated rheumatoid arthritis	Gastric and duodenal ulcer	0
+New-onset untreated rheumatoid arthritis	Gastro-oesophageal reflux	0
+New-onset untreated rheumatoid arthritis	Whipple¡¯s disease	0
+New-onset untreated rheumatoid arthritis	Guttate psoriasis	0
+New-onset untreated rheumatoid arthritis	Colon cancer	0
+New-onset untreated rheumatoid arthritis	Atopic dermatitis	0
+New-onset untreated rheumatoid arthritis	Atopic sensitisation	0
+New-onset untreated rheumatoid arthritis	Irritable bowel syndrome(IBS)	0
+New-onset untreated rheumatoid arthritis	Inflammatory bowel disease(IBD)	0
+New-onset untreated rheumatoid arthritis	Psoriasis	0
+New-onset untreated rheumatoid arthritis	Clostridium difficile infection(CDI)	0
+New-onset untreated rheumatoid arthritis	Liver cirrhosis	0
+New-onset untreated rheumatoid arthritis	Obesity	0
+Rheumatoid arthritis	Infectious colitis	0
+Rheumatoid arthritis	Colorectal carcinoma	-0.102226417182872
+Rheumatoid arthritis	COPD	0.0887124432637331
+Rheumatoid arthritis	Bacterial Vaginosis	-0.0237446156705241
+Rheumatoid arthritis	Periodontitis	-0.103208158111577
+Rheumatoid arthritis	Ulcerative colitis	0.383989163859387
+Rheumatoid arthritis	Gastric and duodenal ulcer	0
+Rheumatoid arthritis	Gastro-oesophageal reflux	0
+Rheumatoid arthritis	Whipple¡¯s disease	0
+Rheumatoid arthritis	Guttate psoriasis	0
+Rheumatoid arthritis	Colon cancer	0
+Rheumatoid arthritis	Atopic dermatitis	0
+Rheumatoid arthritis	Atopic sensitisation	0
+Rheumatoid arthritis	Irritable bowel syndrome(IBS)	0.0556982504164029
+Rheumatoid arthritis	Inflammatory bowel disease(IBD)	0
+Rheumatoid arthritis	Psoriasis	0
+Rheumatoid arthritis	Clostridium difficile infection(CDI)	0
+Rheumatoid arthritis	Liver cirrhosis	-0.0241249622052183
+Rheumatoid arthritis	Obesity	0
+Infectious colitis	Colorectal carcinoma	0.351424805107489
+Infectious colitis	COPD	0
+Infectious colitis	Bacterial Vaginosis	0
+Infectious colitis	Periodontitis	0
+Infectious colitis	Ulcerative colitis	0
+Infectious colitis	Gastric and duodenal ulcer	0
+Infectious colitis	Gastro-oesophageal reflux	0
+Infectious colitis	Whipple¡¯s disease	0
+Infectious colitis	Guttate psoriasis	0
+Infectious colitis	Colon cancer	0
+Infectious colitis	Atopic dermatitis	0
+Infectious colitis	Atopic sensitisation	0
+Infectious colitis	Irritable bowel syndrome(IBS)	-0.0975720101439319
+Infectious colitis	Inflammatory bowel disease(IBD)	0
+Infectious colitis	Psoriasis	0
+Infectious colitis	Clostridium difficile infection(CDI)	0
+Infectious colitis	Liver cirrhosis	-0.0829346305468961
+Infectious colitis	Obesity	0
+Colorectal carcinoma	COPD	-0.00756632336322021
+Colorectal carcinoma	Bacterial Vaginosis	0.0292355488669246
+Colorectal carcinoma	Periodontitis	0.140160745636853
+Colorectal carcinoma	Ulcerative colitis	0
+Colorectal carcinoma	Gastric and duodenal ulcer	0
+Colorectal carcinoma	Gastro-oesophageal reflux	0
+Colorectal carcinoma	Whipple¡¯s disease	0
+Colorectal carcinoma	Guttate psoriasis	0
+Colorectal carcinoma	Colon cancer	0
+Colorectal carcinoma	Atopic dermatitis	0
+Colorectal carcinoma	Atopic sensitisation	0
+Colorectal carcinoma	Irritable bowel syndrome(IBS)	-0.0192368246591809
+Colorectal carcinoma	Inflammatory bowel disease(IBD)	0
+Colorectal carcinoma	Psoriasis	-0.039636806858925
+Colorectal carcinoma	Clostridium difficile infection(CDI)	0.0848669561772895
+Colorectal carcinoma	Liver cirrhosis	0.0471166801514798
+Colorectal carcinoma	Obesity	-0.0477828274768407
+COPD	Bacterial Vaginosis	-0.0333560435970887
+COPD	Periodontitis	0.0347089797814068
+COPD	Ulcerative colitis	0.0778828370574763
+COPD	Gastric and duodenal ulcer	0
+COPD	Gastro-oesophageal reflux	0
+COPD	Whipple¡¯s disease	0
+COPD	Guttate psoriasis	0
+COPD	Colon cancer	0
+COPD	Atopic dermatitis	0
+COPD	Atopic sensitisation	0
+COPD	Irritable bowel syndrome(IBS)	0.0737764865748456
+COPD	Inflammatory bowel disease(IBD)	-0.0810558462626084
+COPD	Psoriasis	0.0256265957005939
+COPD	Clostridium difficile infection(CDI)	0.0635598539822573
+COPD	Liver cirrhosis	0.0915272926155582
+COPD	Obesity	0.0757005106129605
+Bacterial Vaginosis	Periodontitis	0.0147581575931522
+Bacterial Vaginosis	Ulcerative colitis	0.0455935889816704
+Bacterial Vaginosis	Gastric and duodenal ulcer	0
+Bacterial Vaginosis	Gastro-oesophageal reflux	0
+Bacterial Vaginosis	Whipple¡¯s disease	0
+Bacterial Vaginosis	Guttate psoriasis	0
+Bacterial Vaginosis	Colon cancer	0
+Bacterial Vaginosis	Atopic dermatitis	0
+Bacterial Vaginosis	Atopic sensitisation	0
+Bacterial Vaginosis	Irritable bowel syndrome(IBS)	0
+Bacterial Vaginosis	Inflammatory bowel disease(IBD)	-0.0474511083402306
+Bacterial Vaginosis	Psoriasis	-0.0242087597940459
+Bacterial Vaginosis	Clostridium difficile infection(CDI)	0.010589796068922
+Bacterial Vaginosis	Liver cirrhosis	0.0930744710524427
+Bacterial Vaginosis	Obesity	-0.0313606091783582
+Periodontitis	Ulcerative colitis	0
+Periodontitis	Gastric and duodenal ulcer	0
+Periodontitis	Gastro-oesophageal reflux	0
+Periodontitis	Whipple¡¯s disease	0
+Periodontitis	Guttate psoriasis	0
+Periodontitis	Colon cancer	0
+Periodontitis	Atopic dermatitis	0
+Periodontitis	Atopic sensitisation	0
+Periodontitis	Irritable bowel syndrome(IBS)	0.0143729280597642
+Periodontitis	Inflammatory bowel disease(IBD)	0
+Periodontitis	Psoriasis	-0.0482591801318138
+Periodontitis	Clostridium difficile infection(CDI)	0
+Periodontitis	Liver cirrhosis	-0.00355462171054673
+Periodontitis	Obesity	0
+Ulcerative colitis	Gastric and duodenal ulcer	0
+Ulcerative colitis	Gastro-oesophageal reflux	0
+Ulcerative colitis	Whipple¡¯s disease	0
+Ulcerative colitis	Guttate psoriasis	0
+Ulcerative colitis	Colon cancer	0
+Ulcerative colitis	Atopic dermatitis	0
+Ulcerative colitis	Atopic sensitisation	0
+Ulcerative colitis	Irritable bowel syndrome(IBS)	0.0905518572027897
+Ulcerative colitis	Inflammatory bowel disease(IBD)	-0.569819954590173
+Ulcerative colitis	Psoriasis	-0.0671043397013246
+Ulcerative colitis	Clostridium difficile infection(CDI)	0.065016966630578
+Ulcerative colitis	Liver cirrhosis	0.0423597960178133
+Ulcerative colitis	Obesity	0
+Gastric and duodenal ulcer	Gastro-oesophageal reflux	-1
+Gastric and duodenal ulcer	Whipple¡¯s disease	0
+Gastric and duodenal ulcer	Guttate psoriasis	0
+Gastric and duodenal ulcer	Colon cancer	0
+Gastric and duodenal ulcer	Atopic dermatitis	0
+Gastric and duodenal ulcer	Atopic sensitisation	0
+Gastric and duodenal ulcer	Irritable bowel syndrome(IBS)	0
+Gastric and duodenal ulcer	Inflammatory bowel disease(IBD)	0
+Gastric and duodenal ulcer	Psoriasis	0
+Gastric and duodenal ulcer	Clostridium difficile infection(CDI)	0
+Gastric and duodenal ulcer	Liver cirrhosis	0
+Gastric and duodenal ulcer	Obesity	0
+Gastro-oesophageal reflux	Whipple¡¯s disease	0
+Gastro-oesophageal reflux	Guttate psoriasis	0
+Gastro-oesophageal reflux	Colon cancer	0
+Gastro-oesophageal reflux	Atopic dermatitis	0
+Gastro-oesophageal reflux	Atopic sensitisation	0
+Gastro-oesophageal reflux	Irritable bowel syndrome(IBS)	0
+Gastro-oesophageal reflux	Inflammatory bowel disease(IBD)	0
+Gastro-oesophageal reflux	Psoriasis	0
+Gastro-oesophageal reflux	Clostridium difficile infection(CDI)	0
+Gastro-oesophageal reflux	Liver cirrhosis	0
+Gastro-oesophageal reflux	Obesity	0
+Whipple¡¯s disease	Guttate psoriasis	0
+Whipple¡¯s disease	Colon cancer	0
+Whipple¡¯s disease	Atopic dermatitis	0
+Whipple¡¯s disease	Atopic sensitisation	0
+Whipple¡¯s disease	Irritable bowel syndrome(IBS)	0
+Whipple¡¯s disease	Inflammatory bowel disease(IBD)	0
+Whipple¡¯s disease	Psoriasis	0
+Whipple¡¯s disease	Clostridium difficile infection(CDI)	0
+Whipple¡¯s disease	Liver cirrhosis	0
+Whipple¡¯s disease	Obesity	0
+Guttate psoriasis	Colon cancer	0
+Guttate psoriasis	Atopic dermatitis	-0.339203330544991
+Guttate psoriasis	Atopic sensitisation	0
+Guttate psoriasis	Irritable bowel syndrome(IBS)	0
+Guttate psoriasis	Inflammatory bowel disease(IBD)	0
+Guttate psoriasis	Psoriasis	0
+Guttate psoriasis	Clostridium difficile infection(CDI)	0
+Guttate psoriasis	Liver cirrhosis	0
+Guttate psoriasis	Obesity	0.20895995313419
+Colon cancer	Atopic dermatitis	0
+Colon cancer	Atopic sensitisation	0
+Colon cancer	Irritable bowel syndrome(IBS)	-0.141096325217382
+Colon cancer	Inflammatory bowel disease(IBD)	0
+Colon cancer	Psoriasis	0
+Colon cancer	Clostridium difficile infection(CDI)	0
+Colon cancer	Liver cirrhosis	0
+Colon cancer	Obesity	0
+Atopic dermatitis	Atopic sensitisation	0.305965670524291
+Atopic dermatitis	Irritable bowel syndrome(IBS)	0
+Atopic dermatitis	Inflammatory bowel disease(IBD)	0
+Atopic dermatitis	Psoriasis	0
+Atopic dermatitis	Clostridium difficile infection(CDI)	0
+Atopic dermatitis	Liver cirrhosis	0
+Atopic dermatitis	Obesity	-0.0708799120536425
+Atopic sensitisation	Irritable bowel syndrome(IBS)	0
+Atopic sensitisation	Inflammatory bowel disease(IBD)	0
+Atopic sensitisation	Psoriasis	0
+Atopic sensitisation	Clostridium difficile infection(CDI)	0
+Atopic sensitisation	Liver cirrhosis	0
+Atopic sensitisation	Obesity	0
+Irritable bowel syndrome(IBS)	Inflammatory bowel disease(IBD)	0.0307869466450682
+Irritable bowel syndrome(IBS)	Psoriasis	0.00819902775128781
+Irritable bowel syndrome(IBS)	Clostridium difficile infection(CDI)	0.0689714386224059
+Irritable bowel syndrome(IBS)	Liver cirrhosis	0.0600882355189778
+Irritable bowel syndrome(IBS)	Obesity	0.0626773503526781
+Inflammatory bowel disease(IBD)	Psoriasis	0.0698382242851577
+Inflammatory bowel disease(IBD)	Clostridium difficile infection(CDI)	-0.215662055208521
+Inflammatory bowel disease(IBD)	Liver cirrhosis	-0.0922967588060409
+Inflammatory bowel disease(IBD)	Obesity	0
+Psoriasis	Clostridium difficile infection(CDI)	-0.00732154223613239
+Psoriasis	Liver cirrhosis	0.0364993003414122
+Psoriasis	Obesity	0.08503581818415
+Clostridium difficile infection(CDI)	Liver cirrhosis	0.143895689577552
+Clostridium difficile infection(CDI)	Obesity	-0.0346161039000501
+Liver cirrhosis	Obesity	0.0411728476922696

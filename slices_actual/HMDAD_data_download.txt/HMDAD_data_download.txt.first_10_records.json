@@ -1,0 +1,72 @@
+[
+  {
+    "Disease": "Colon cancer",
+    "Microbe": "Collinsella aerofaciens",
+    "Position": "Gastrointestinal tract",
+    "Evidence": "Increase",
+    "PMID": "7574628"
+  },
+  {
+    "Disease": "Periodontal",
+    "Microbe": "Fusobacterium",
+    "Position": "Subgingival",
+    "Evidence": "Increase",
+    "PMID": "9495612"
+  },
+  {
+    "Disease": "Periodontal",
+    "Microbe": "Porphyromonas gingivalis",
+    "Position": "Subgingival",
+    "Evidence": "Increase",
+    "PMID": "9495612"
+  },
+  {
+    "Disease": "Periodontal",
+    "Microbe": "Prevotella",
+    "Position": "Subgingival",
+    "Evidence": "Increase",
+    "PMID": "9495612"
+  },
+  {
+    "Disease": "Periodontal",
+    "Microbe": "Treponema",
+    "Position": "Subgingival",
+    "Evidence": "Increase",
+    "PMID": "9495612"
+  },
+  {
+    "Disease": "Gastric and duodenal ulcer",
+    "Microbe": "Helicobacter pylori",
+    "Position": "Gastric",
+    "Evidence": "Increase",
+    "PMID": "9863476"
+  },
+  {
+    "Disease": "Gastro-oesophageal reflux",
+    "Microbe": "Helicobacter pylori",
+    "Position": "Gastric",
+    "Evidence": "Decrease",
+    "PMID": "9863476"
+  },
+  {
+    "Disease": "Guttate psoriasis",
+    "Microbe": "Staphylococcus aureus",
+    "Position": "Skin",
+    "Evidence": "Increase",
+    "PMID": "10671976"
+  },
+  {
+    "Disease": "Atopy",
+    "Microbe": "Clostridia",
+    "Position": "Gastrointestinal tract",
+    "Evidence": "Increase",
+    "PMID": "11150002"
+  },
+  {
+    "Disease": "Diarrhea Irritable bowel syndrome(IBS)",
+    "Microbe": "Bifidobacterium",
+    "Position": "Gastrointestinal tract",
+    "Evidence": "Decrease",
+    "PMID": "15667495"
+  }
+]

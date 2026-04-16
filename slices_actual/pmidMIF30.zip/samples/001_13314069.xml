@@ -1,0 +1,582 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<entrySet xmlns="http://psi.hupo.org/mi/mif300" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://psi.hupo.org/mi/mif300 https://raw.githubusercontent.com/HUPO-PSI/miXML/master/3.0/src/MIF300.xsd" level="3" version="0" minorVersion="0">
+  <entry>
+    <source releaseDate="2026-01-13">
+      <names>
+        <shortLabel>MINT</shortLabel>
+        <fullName>MINT, Dpt of Biology, University of Rome Tor Vergata</fullName>
+        <alias type="synonym" typeAc="MI:1041">MINT</alias>
+      </names>
+      <bibref>
+        <xref>
+          <primaryRef db="pubmed" dbAc="MI:0446" id="17135203" refType="primary-reference" refTypeAc="MI:0358"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+      </bibref>
+      <xref>
+        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0471" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="mint" dbAc="MI:0471" id="MINT-80017" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1579228" refType="identity" refTypeAc="MI:0356"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="17135203" refType="primary-reference" refTypeAc="MI:0358"/>
+        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+      </xref>
+      <attributeList>
+        <attribute name="url" nameAc="MI:0614">http://mint.bio.uniroma2.it</attribute>
+        <attribute name="id-validation-regexp" nameAc="MI:0628">MINT-[0-9]+</attribute>
+        <attribute name="search-url" nameAc="MI:0615">https://mint.bio.uniroma2.it/index.php/results-interactions/?id=${ac}</attribute>
+        <attribute name="definition">The Molecular INTeraction database (MINT) is a relational database designed to store interactions between biological molecules.</attribute>
+      </attributeList>
+    </source>
+    <experimentList>
+      <experimentDescription id="1">
+        <names>
+          <fullName>[Tuberculous endemia in Lunda and Songo.  I.  Tuberculinic index.]</fullName>
+        </names>
+        <bibref>
+          <xref>
+            <primaryRef db="pubmed" dbAc="MI:0446" id="13314069" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="mint" dbAc="MI:0471" id="MINT-6826001" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="mint" dbAc="MI:0471" id="MINT-6826009" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-7011420" refType="identity" refTypeAc="MI:0356"/>
+          </xref>
+          <attributeList>
+            <attribute name="publication title" nameAc="MI:1091">[Tuberculous endemia in Lunda and Songo.  I.  Tuberculinic index.]</attribute>
+            <attribute name="journal" nameAc="MI:0885">An Inst Med Trop (Lisb) (0365-3307)</attribute>
+            <attribute name="publication year" nameAc="MI:0886">1954</attribute>
+            <attribute name="author-list" nameAc="MI:0636">PICOTO J., DAVID JH.</attribute>
+          </attributeList>
+        </bibref>
+        <xref>
+          <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826009" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="pubmed" dbAc="MI:0446" id="13314069" refType="primary-reference" refTypeAc="MI:0358"/>
+        </xref>
+        <hostOrganismList>
+          <hostOrganism ncbiTaxId="8355">
+            <names>
+              <shortLabel>xenla-oocyte</shortLabel>
+              <fullName>Xenopus laevis</fullName>
+            </names>
+            <tissue>
+              <names>
+                <shortLabel>oocyte</shortLabel>
+                <fullName>Oocyte</fullName>
+              </names>
+              <xref>
+                <primaryRef db="efo" dbAc="MI:1337" id="BTO:0000964" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="efo" dbAc="MI:1337" id="CL:0000023" refType="secondary-ac" refTypeAc="MI:0360"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-354776" refType="identity" refTypeAc="MI:0356"/>
+              </xref>
+            </tissue>
+          </hostOrganism>
+        </hostOrganismList>
+        <interactionDetectionMethod>
+          <names>
+            <shortLabel>fret</shortLabel>
+            <fullName>fluorescent resonance energy transfer</fullName>
+            <alias type="go synonym" typeAc="MI:0303">FRET</alias>
+            <alias type="go synonym" typeAc="MI:0303">RET</alias>
+            <alias type="go synonym" typeAc="MI:0303">FRET analysis</alias>
+            <alias type="synonym" typeAc="MI:1041">FRET</alias>
+            <alias type="synonym" typeAc="MI:1041">RET</alias>
+            <alias type="synonym" typeAc="MI:1041">FRET analysis</alias>
+            <alias type="synonym" typeAc="MI:1041">fret</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0055" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1129" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="11558993" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </interactionDetectionMethod>
+        <participantIdentificationMethod>
+          <names>
+            <shortLabel>predetermined</shortLabel>
+            <fullName>predetermined participant</fullName>
+            <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+          </xref>
+        </participantIdentificationMethod>
+        <attributeList>
+          <attribute name="author-list" nameAc="MI:0636">PICOTO J., DAVID JH.</attribute>
+          <attribute name="journal" nameAc="MI:0885">An Inst Med Trop (Lisb) (0365-3307)</attribute>
+          <attribute name="publication year" nameAc="MI:0886">1954</attribute>
+        </attributeList>
+      </experimentDescription>
+    </experimentList>
+    <interactorList>
+      <interactor id="2">
+        <names>
+          <shortLabel>cngb1_bovin</shortLabel>
+          <fullName>Cyclic nucleotide-gated channel beta-1</fullName>
+          <alias type="gene name" typeAc="MI:0301">CNGB1</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">CNCG4</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cyclic nucleotide-gated cation channel 4</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cyclic nucleotide-gated cation channel modulatory subunit</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">240 kDa protein of rod photoreceptor CNG-channel</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Glutamic acid-rich protein</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cyclic nucleotide-gated cation channel gamma</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="Q28181" version="SP_63" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="UNK-5900026" refType="intact-secondary"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q28082" version="SP_63" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q03861" version="SP_63" refType="secondary-ac" refTypeAc="MI:0360"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-6979031" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_851362.1"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001129112.1"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_001129113.1"/>
+          <secondaryRef db="dip" dbAc="MI:0465" id="DIP-47448N"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="Q28181" version="SP_150"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR45638" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001750" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001895" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005222" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005223" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005262" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005272" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005737" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005886" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006813" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006814" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006816" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007601" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007608" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0010628" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0017071" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030552" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030553" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0032991" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042622" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042802" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0042803" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044877" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0060090" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098655" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098804" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0120200" version="SP_154"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0140313" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR000595" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR005821" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR014710" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018488" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018490" version="SP_154"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR050866" version="SP_154"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="7O4H" version="SP_154"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8BX7" version="SP_154"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="9913">
+          <names>
+            <shortLabel>bovin</shortLabel>
+            <fullName>Bos taurus (Bovine)</fullName>
+            <alias type="synonym" typeAc="MI:1041">Bovine</alias>
+          </names>
+        </organism>
+        <sequence>MLGWVQRVLPQPPGTPQKTKQEEEGTEPEPELEPKPETAPEETELEEVSLPPEEPCVGKEVAAVTLGPQGTQETALTPPTSLQAQVSVAPEAHSSPRGWVLTWLRKGVEKVVPQPAHSSRPSQNIAAGLESPDQQAGAQILGQCGTGGSDEPSEPSRAEDPGPGPWLLRWFEQNLEKMLPQPPKISEGWRDEPTDAALGPEPPGPALEIKPMLQAQESPSLPAPGPPEPEEEPIPEPQPTIQASSLPPPQDSARLMAWILHRLEMALPQPVIRGKGGEQESDAPVTCDVQTISILPGEQEESHLILEEVDPHWEEDEHQEGSTSTSPRTSEAAPADEEKGKVVEQTPRELPRIQEEKEDEEEEKEDGEEEEEEGREKEEEEGEEKEEEEGREKEEEEGEKKEEEGREKEEEEGGEKEDEEGREKEEEEGRGKEEEEGGEKEEEEGRGKEEVEGREEEEDEEEEQDHSVLLDSYLVPQSEEDRSEESETQDQSEVGGAQAQGEVGGAQALSEESETQDQSEVGGAQDQSEVGGAQAQGEVGGAQEQDGVGGAQDQSTSHQELQEEALADSSGVPATEEHPELQVEDADADSRPLIAEENPPSPVQLPLSPAKSDTLAVPGSATGSLRKRLPSQDDEAEELKMLSPAASPVVAWSDPTSPQGTDDQDRATSTASQNSAIINDRLQELVKLFKERTEKVKEKLIDPDVTSDEESPKPSPAKKAPEPAPEVKPAEAGQVEEEHYCEMLCCKFKRRPWKKYQFPQSIDPLTNLMYILWLFFVVLAWNWNCWLIPVRWAFPYQTPDNIHLWLLMDYLCDLIYLLDITVFQMRLQFVRGGDIITDKKEMRNNYVKSQRFKMDMLCLLPLDLLYLKFGVNPLLRLPRCLKYMAFFEFNNRLESILSKAYVYRVIRTTAYLLYSLHLNSCLYYWASAYEGLGSTHWVYDGVGNSYIRCYYWAVKTLITIGGLPDPRTLFEIVFQGLNYFTGVFAFSVMIGQMRDVVGAATAGQTYYRSCMDSTVKYMNFYKIPRSVQNRVKTWYEYTWHSQGMLDESELMVQLPDKMRLDLAIDVNYSIVSKVALFQGCDRQMIFDMLKRLRSVVYLPNDYVCKKGEIGREMYIIQAGQVQVLGGPDGKSVLVTLKAGSVFGEISLLAVGGGNRRTANVVAHGFTNLFILDKKDLNEILVHYPESQKLLRKKARRMLRNNNKPKEKSVLILPPRAGTPKLFNAALAAAGKMGAKGGRGGRLALLRARLKELAALEAAARQQQLLEQAKSSEDAAVGEEGSASPEQPPRPEPPAPEAPAPEPTAPEPLAPEAPAPEAPAPSSPPPASQERPEGDKDAARPEEHPVRIHVTLGPDPSEQILLVEVPEKQEEKEKKEEETEEKEEGEEARKEKEEE</sequence>
+        <attributeList>
+          <attribute name="comment" nameAc="MI:0612">mint</attribute>
+          <attribute name="crc64">EE6DA559BE3744A7</attribute>
+        </attributeList>
+      </interactor>
+      <interactor id="3">
+        <names>
+          <shortLabel>cnga1_bovin</shortLabel>
+          <fullName>Cyclic nucleotide-gated channel alpha-1</fullName>
+          <alias type="gene name" typeAc="MI:0301">CNGA1</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">CNCG</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">CNCG1</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cyclic nucleotide-gated channel, photoreceptor</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Cyclic nucleotide-gated cation channel 1</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">Rod photoreceptor cGMP-gated cation channel subunit alpha</alias>
+          <alias type="gene name synonym" typeAc="MI:0302">cGMP-gated cation channel alpha-1</alias>
+        </names>
+        <xref>
+          <primaryRef db="uniprotkb" dbAc="MI:0486" id="Q00194" version="SP_73" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="MINT-6825023" refType="intact-secondary"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSBTAP00000002853.5" version="SP_176" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-7011437" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="refseq" dbAc="MI:0481" id="NP_776703.1"/>
+          <secondaryRef db="panther" dbAc="MI:0702" id="PTHR45638" refType="orthology-group" refTypeAc="MI:2426"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSBTAG00000002205.7" version="SP_176" refType="gene"/>
+          <secondaryRef db="ensembl" dbAc="MI:0476" id="ENSBTAT00000002853.7" version="SP_176" refType="transcript"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0001750" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005222" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005223" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005262" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005272" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0005886" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006812" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006814" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0006816" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0007601" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0017071" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030552" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0030553" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0044877" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0098655" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:0120200" version="SP_176"/>
+          <secondaryRef db="go" dbAc="MI:0448" id="GO:1902495" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR000595" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR005821" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR014710" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018488" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR018490" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR032406" version="SP_176"/>
+          <secondaryRef db="interpro" dbAc="MI:0449" id="IPR050866" version="SP_176"/>
+          <secondaryRef db="mint" dbAc="MI:0471" id="Q00194" version="SP_176"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="3SWF" version="SP_176"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="7O4H" version="SP_176"/>
+          <secondaryRef db="rcsb pdb" dbAc="MI:0460" id="8BX7" version="SP_176"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-BTA-2485179" version="SP_176"/>
+          <secondaryRef db="reactome" dbAc="MI:0467" id="R-BTA-2514859" version="SP_176"/>
+        </xref>
+        <interactorType>
+          <names>
+            <shortLabel>protein</shortLabel>
+            <fullName>protein</fullName>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0326" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-619654" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+            <secondaryRef db="so" dbAc="MI:0601" id="SO:0000358" refType="see-also" refTypeAc="MI:0361"/>
+          </xref>
+        </interactorType>
+        <organism ncbiTaxId="9913">
+          <names>
+            <shortLabel>bovin</shortLabel>
+            <fullName>Bos taurus (Bovine)</fullName>
+            <alias type="synonym" typeAc="MI:1041">Bovine</alias>
+          </names>
+        </organism>
+        <sequence>MKKVIINTWHSFVNIPNVVGPDVEKEITRMENGACSSFSGDDDDSASMFEESETENPHARDSFRSNTHGSGQPSQREQYLPGAIALFNVNNSSNKEQEPKEKKKKKKEKKSKPDDKNENKKDPEKKKKKEKDKDKKKKEEKGKDKKEEEKKEVVVIDPSGNTYYNWLFCITLPVMYNWTMIIARACFDELQSDYLEYWLAFDYLSDVVYLLDMFVRTRTGYLEQGLLVKEERKLIDKYKSTFQFKLDVLSVIPTDLLYIKFGWNYPEIRLNRLLRISRMFEFFQRTETRTNYPNIFRISNLVMYIIIIIHWNACVYFSISKAIGFGNDTWVYPDVNDPDFGRLARKYVYSLYWSTLTLTTIGETPPPVRDSEYFFVVADFLIGVLIFATIVGNIGSMISNMNAARAEFQARIDAIKQYMHFRNVSKDMEKRVIKWFDYLWTNKKTVDEREVLKYLPDKLRAEIAINVHLDTLKKVRIFADCEAGLLVELVLKLQPQVYSPGDYICKKGDIGREMYIIKEGKLAVVADDGITQFVVLSDGSYFGEISILNIKGSKAGNRRTANIKSIGYSDLFCLSKDDLMEALTEYPDAKGMLEEKGKQILMKDGLLDINIANAGSDPKDLEEKVTRMESSVDLLQTRFARILAEYESMQQKLKQRLTKVEKFLKPLIDTEFSAIEGSGTESGPTDSTQD</sequence>
+        <attributeList>
+          <attribute name="function" nameAc="MI:0613">Visual signal transduction is mediated by a G-protein coupled cascade using cGMP as second messenger. This protein can be activated by cGMP which leads to an opening of the cation channel and thereby causing a depolarization of rod photoreceptors</attribute>
+          <attribute name="comment" nameAc="MI:0612">mint</attribute>
+          <attribute name="crc64">A01CFB6567424455</attribute>
+        </attributeList>
+      </interactor>
+    </interactorList>
+    <interactionList>
+      <interaction id="4">
+        <names>
+          <shortLabel>cnga1-cngb1</shortLabel>
+        </names>
+        <xref>
+          <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826011" refType="identity" refTypeAc="MI:0356"/>
+          <secondaryRef db="intact" dbAc="MI:0469" id="EBI-7011433" refType="identity" refTypeAc="MI:0356"/>
+        </xref>
+        <experimentList>
+          <experimentRef>1</experimentRef>
+        </experimentList>
+        <participantList>
+          <participant id="5">
+            <names>
+              <alias type="author assigned name" typeAc="MI:0345">CNGB1</alias>
+            </names>
+            <xref>
+              <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826017" refType="identity" refTypeAc="MI:0356"/>
+              <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q28181" refType="source reference" refTypeAc="MI:0685"/>
+            </xref>
+            <interactorRef>2</interactorRef>
+            <participantIdentificationMethodList>
+              <participantIdentificationMethod>
+                <names>
+                  <shortLabel>predetermined</shortLabel>
+                  <fullName>predetermined participant</fullName>
+                  <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </participantIdentificationMethod>
+              <participantIdentificationMethod>
+                <names>
+                  <shortLabel>predetermined</shortLabel>
+                  <fullName>predetermined participant</fullName>
+                  <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </participantIdentificationMethod>
+            </participantIdentificationMethodList>
+            <biologicalRole>
+              <names>
+                <shortLabel>electron donor</shortLabel>
+                <fullName>electron donor</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0579" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-704954" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <experimentalPreparationList>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>over-expressed</shortLabel>
+                  <fullName>over expressed level</fullName>
+                  <alias type="synonym" typeAc="MI:1041">over-expressed</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0506" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537736" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>living cell</shortLabel>
+                  <fullName>living cell</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0349" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537765" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+            </experimentalPreparationList>
+            <featureList>
+              <feature id="6">
+                <names>
+                  <shortLabel>tagged molecule</shortLabel>
+                </names>
+                <xref>
+                  <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826020" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-7011477" refType="identity" refTypeAc="MI:0356"/>
+                </xref>
+                <featureType>
+                  <names>
+                    <shortLabel>tag</shortLabel>
+                    <fullName>tag</fullName>
+                  </names>
+                  <xref>
+                    <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0507" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-456738" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                  </xref>
+                </featureType>
+                <featureRangeList>
+                  <featureRange>
+                    <startStatus>
+                      <names>
+                        <shortLabel>undetermined</shortLabel>
+                        <fullName>undetermined sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">undetermined</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0339" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-448295" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </startStatus>
+                    <endStatus>
+                      <names>
+                        <shortLabel>undetermined</shortLabel>
+                        <fullName>undetermined sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">undetermined</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0339" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-448295" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </endStatus>
+                  </featureRange>
+                </featureRangeList>
+              </feature>
+            </featureList>
+          </participant>
+          <participant id="7">
+            <names>
+              <alias type="author assigned name" typeAc="MI:0345">CNGA1</alias>
+            </names>
+            <xref>
+              <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826012" refType="identity" refTypeAc="MI:0356"/>
+              <secondaryRef db="uniprotkb" dbAc="MI:0486" id="Q00194" refType="source reference" refTypeAc="MI:0685"/>
+            </xref>
+            <interactorRef>3</interactorRef>
+            <participantIdentificationMethodList>
+              <participantIdentificationMethod>
+                <names>
+                  <shortLabel>predetermined</shortLabel>
+                  <fullName>predetermined participant</fullName>
+                  <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </participantIdentificationMethod>
+              <participantIdentificationMethod>
+                <names>
+                  <shortLabel>predetermined</shortLabel>
+                  <fullName>predetermined participant</fullName>
+                  <alias type="synonym" typeAc="MI:1041">predetermined</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0396" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1465" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </participantIdentificationMethod>
+            </participantIdentificationMethodList>
+            <biologicalRole>
+              <names>
+                <shortLabel>electron acceptor</shortLabel>
+                <fullName>electron acceptor</fullName>
+              </names>
+              <xref>
+                <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0580" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="intact" dbAc="MI:0469" id="EBI-704943" refType="identity" refTypeAc="MI:0356"/>
+                <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+              </xref>
+            </biologicalRole>
+            <experimentalRoleList>
+              <experimentalRole>
+                <names>
+                  <shortLabel>neutral component</shortLabel>
+                  <fullName>neutral component</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0497" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-55" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalRole>
+            </experimentalRoleList>
+            <experimentalPreparationList>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>over-expressed</shortLabel>
+                  <fullName>over expressed level</fullName>
+                  <alias type="synonym" typeAc="MI:1041">over-expressed</alias>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0506" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537736" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+              <experimentalPreparation>
+                <names>
+                  <shortLabel>living cell</shortLabel>
+                  <fullName>living cell</fullName>
+                </names>
+                <xref>
+                  <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0349" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-1537765" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                </xref>
+              </experimentalPreparation>
+            </experimentalPreparationList>
+            <featureList>
+              <feature id="8">
+                <names>
+                  <shortLabel>yfp tagged</shortLabel>
+                </names>
+                <xref>
+                  <primaryRef db="mint" dbAc="MI:0471" id="MINT-6826015" refType="identity" refTypeAc="MI:0356"/>
+                  <secondaryRef db="intact" dbAc="MI:0469" id="EBI-7011474" refType="identity" refTypeAc="MI:0356"/>
+                </xref>
+                <featureType>
+                  <names>
+                    <shortLabel>yfp tag</shortLabel>
+                    <fullName>yellow fluorescent protein tag</fullName>
+                    <alias type="go synonym" typeAc="MI:0303">YFP</alias>
+                    <alias type="go synonym" typeAc="MI:0303">yellow fluorescent protein</alias>
+                    <alias type="synonym" typeAc="MI:1041">yellow fluorescent protein</alias>
+                    <alias type="synonym" typeAc="MI:1041">YFP</alias>
+                    <alias type="synonym" typeAc="MI:1041">yfp tag</alias>
+                  </names>
+                  <xref>
+                    <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0368" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="intact" dbAc="MI:0469" id="EBI-608966" refType="identity" refTypeAc="MI:0356"/>
+                    <secondaryRef db="pubmed" dbAc="MI:0446" id="10929120" refType="primary-reference" refTypeAc="MI:0358"/>
+                  </xref>
+                </featureType>
+                <featureRangeList>
+                  <featureRange>
+                    <startStatus>
+                      <names>
+                        <shortLabel>undetermined</shortLabel>
+                        <fullName>undetermined sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">undetermined</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0339" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-448295" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </startStatus>
+                    <endStatus>
+                      <names>
+                        <shortLabel>undetermined</shortLabel>
+                        <fullName>undetermined sequence position</fullName>
+                        <alias type="synonym" typeAc="MI:1041">undetermined</alias>
+                      </names>
+                      <xref>
+                        <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:0339" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="intact" dbAc="MI:0469" id="EBI-448295" refType="identity" refTypeAc="MI:0356"/>
+                        <secondaryRef db="pubmed" dbAc="MI:0446" id="14755292" refType="primary-reference" refTypeAc="MI:0358"/>
+                      </xref>
+                    </endStatus>
+                  </featureRange>
+                </featureRangeList>
+              </feature>
+            </featureList>
+          </participant>
+        </participantList>
+        <interactionType>
+          <names>
+            <shortLabel>proximity</shortLabel>
+            <fullName>proximity</fullName>
+            <alias type="synonym" typeAc="MI:1041">close-contact colocalization</alias>
+            <alias type="synonym" typeAc="MI:1041">neighbourhood interaction</alias>
+          </names>
+          <xref>
+            <primaryRef db="psi-mi" dbAc="MI:0488" id="MI:2364" refType="identity" refTypeAc="MI:0356"/>
+            <secondaryRef db="intact" dbAc="MI:0469" id="EBI-26564119" refType="identity" refTypeAc="MI:0356"/>
+          </xref>
+        </interactionType>
+        <attributeList>
+          <attribute name="figure legend" nameAc="MI:0599">F4 F5 F6</attribute>
+          <attribute name="comment" nameAc="MI:0612">mint</attribute>
+        </attributeList>
+      </interaction>
+    </interactionList>
+  </entry>
+</entrySet>

@@ -1,0 +1,17 @@
+# Controlled predicates for CanonicalEdge.predicate
+predicates:
+  interacts_with:
+    description: "Generic molecular interaction (BioGRID-style)"
+    symmetric: true
+  protein_protein_association:
+    description: "STRING aggregated association with confidence"
+    symmetric: true
+  member_of_pathway:
+    description: "Gene is a member of a pathway (GMT / curated sets)"
+    symmetric: false
+  associated_with_disease:
+    description: "Microbe–disease association (HMDAD / Disbiome-style)"
+    symmetric: false
+  literature_reference:
+    description: "Edge from an entity to a publication (PMID)"
+    symmetric: false

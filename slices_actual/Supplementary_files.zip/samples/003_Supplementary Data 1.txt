@@ -1,0 +1,484 @@
+Newpajke_disname_disease_ch	Newpajek_micname_change	Evidence	PUBID
+Allergic asthma	Helicobacter pylori	Increase	22971068
+Allergic sensitization	Clostridium difficile	Increase	17047098
+Allergy	Helicobacter pylori	Decrease	17452546
+Asthma	Bacteroidetes	Decrease	20052417
+Asthma	Comamonadaceae	Increase	21194740
+Asthma	Haemophilus	Increase	20052417
+Asthma	Helicobacter pylori	Decrease	17452546
+Asthma	Oxalobacteraceae	Increase	21194740
+Asthma	Prevotella	Decrease	20052417
+Asthma	Proteobacteria	Increase	20052417
+Asthma	Sphingomonadaceae	Increase	21194740
+Asthma	Staphylococcus	Increase	20052417
+Atopic dermatitis	Clostridium difficile	Increase	17047098
+Atopic dermatitis	Dietzia maris	Decrease	18033838
+Atopic dermatitis	Staphylococcus aureus	Decrease	22310478
+Atopic dermatitis	Staphylococcus epidermidis	Decrease	22310478
+Atopic dermatitis	Stenotrophomonas maltophilia	Increase	18033838
+Atopic sensitisation	Clostridium difficile	Increase	17047098
+Atopy	Clostridia	Increase	11150002
+Bacterial Vaginosis	Actinobacteria	Increase	20819230
+Bacterial Vaginosis	Aerococcus	Increase	20819230
+Bacterial Vaginosis	Atopobium	Increase	16267321
+Bacterial Vaginosis	Atopobium	Increase	20819230
+Bacterial Vaginosis	Atopobium vaginae	Increase	16267321
+Bacterial Vaginosis	Atopobium vaginae	Increase	20819230
+Bacterial Vaginosis	Betaproteobacteria	Increase	18487399
+Bacterial Vaginosis	Candidate division TM7	Increase	18487399
+Bacterial Vaginosis	Clostridiales	Increase	16267321
+Bacterial Vaginosis	Clostridium	Increase	18487399
+Bacterial Vaginosis	Eggerthella	Increase	16267321
+Bacterial Vaginosis	Eggerthella	Increase	20819230
+Bacterial Vaginosis	Eggerthella	Increase	22719852
+Bacterial Vaginosis	Firmicutes	Decrease	20819230
+Bacterial Vaginosis	Fusobacteria	Increase	18487399
+Bacterial Vaginosis	Fusobacteria	Increase	20819230
+Bacterial Vaginosis	Gardnerella	Increase	20819230
+Bacterial Vaginosis	Gardnerella vaginalis	Increase	16267321
+Bacterial Vaginosis	Gardnerella vaginalis	Increase	20819230
+Bacterial Vaginosis	Lactobacillus	Decrease	18487399
+Bacterial Vaginosis	Lactobacillus  crispatus	Decrease	16267321
+Bacterial Vaginosis	Lactobacillus iners	Decrease	20819230
+Bacterial Vaginosis	Leptotrichia	Increase	16267321
+Bacterial Vaginosis	Leptotrichia	Increase	20819230
+Bacterial Vaginosis	Leptotrichia amnionii	Increase	22719852
+Bacterial Vaginosis	Megasphaera	Increase	16267321
+Bacterial Vaginosis	Megasphaera	Increase	18487399
+Bacterial Vaginosis	Megasphaera	Increase	20819230
+Bacterial Vaginosis	Mobiluncus	Increase	20819230
+Bacterial Vaginosis	Olsenella	Increase	18487399
+Bacterial Vaginosis	Papillibacter	Increase	20819230
+Bacterial Vaginosis	Porphyromonas uenonis	Increase	18487399
+Bacterial Vaginosis	Prevotella	Increase	20819230
+Bacterial Vaginosis	Shuttleworthia	Increase	18487399
+Bacterial Vaginosis	Streptobacillus	Increase	18487399
+Clostridium difficile infection(CDI)	Alistipes	Decrease	23323867
+Clostridium difficile infection(CDI)	Bacteroidaceae	Decrease	23323867
+Clostridium difficile infection(CDI)	Bacteroidetes	Decrease	23323867
+Clostridium difficile infection(CDI)	Firmicutes	Decrease	23323867
+Clostridium difficile infection(CDI)	Lachnospiraceae	Decrease	23323867
+Clostridium difficile infection(CDI)	Parabacteroides	Decrease	23323867
+Clostridium difficile infection(CDI)	Porphyromonadaceae	Decrease	23323867
+Clostridium difficile infection(CDI)	Proteobacteria	Increase	23323867
+Clostridium difficile infection(CDI)	Rikenellaceae	Decrease	23323867
+Clostridium difficile infection(CDI)	Ruminococcaceae	Decrease	23323867
+Clostridium difficile infection(CDI)	Verrucomicrobiaceae	Decrease	23323867
+Colon cancer	Collinsella aerofaciens	Increase	7574628
+Colorectal carcinoma	Bacteroides	Increase	21297998
+Colorectal carcinoma	Bacteroidetes	Decrease	22009990
+Colorectal carcinoma	Clostridia	Decrease	22009990
+Colorectal carcinoma	Firmicutes	Decrease	22009990
+Colorectal carcinoma	Fusobacterium	Increase	22009990
+Colorectal carcinoma	Fusobacterium nucleatum	Increase	22009989
+Colorectal carcinoma	Prevotella	Increase	21297998
+Constipation Irritable bowel syndrome(IBS)	Veillonella	Increase	15667495
+COPD	Bacteroidetes	Decrease	20052417
+COPD	Burkholderia	Increase	22427533
+COPD	Haemophilus	Increase	20052417
+COPD	Haemophilus	Increase	21364979
+COPD	Lactobacillus	Increase	22427533
+COPD	Prevotella	Decrease	20052417
+COPD	Proteobacteria	Increase	20052417
+COPD	Pseudomonas	Increase	21364979
+Crohn¡¯s disease(CD)	Bacteroidales	Decrease	24629344
+Crohn¡¯s disease(CD)	Bacteroides ovatus	Increase	18401439
+Crohn¡¯s disease(CD)	Bacteroides uniformis	Decrease	18401439
+Crohn¡¯s disease(CD)	Bacteroides vulgatus	Increase	18401439
+Crohn¡¯s disease(CD)	Clostridiales	Decrease	24629344
+Crohn¡¯s disease(CD)	Clostridium leptum	Decrease	16432374
+Crohn¡¯s disease(CD)	Clostridium leptum	Decrease	19235886
+Crohn¡¯s disease(CD)	Enterobacteriaceae	Increase	19235886
+Crohn¡¯s disease(CD)	Enterococcus faecium	Increase	20722058
+Crohn¡¯s disease(CD)	Erysipelotrichales	Decrease	24629344
+Crohn¡¯s disease(CD)	Escherichia coli	Increase	20722058
+Crohn¡¯s disease(CD)	Faecalibacterium prausnitzii	Decrease	19235886
+Crohn¡¯s disease(CD)	Firmicutes	Decrease	19235886
+Crohn¡¯s disease(CD)	Fusobacteriaceae	Increase	24629344
+Crohn¡¯s disease(CD)	Veillonellaceae	Increase	24629344
+Cystic fibrosis	Burkholderia	Increase	22427533
+Cystic fibrosis	Coxiellaceae	Increase	18077362
+Cystic fibrosis	Lactobacillus	Increase	22427533
+Cystic fibrosis	Lysobacter	Increase	18077362
+Cystic fibrosis	Rickettsiales	Increase	18077362
+Cystic fibrosis	Staphylococcus aureus	Increase	18077362
+Cystic fibrosis	Stenotrophomonas maltophilia	Increase	18077362
+Cystic fibrosis	Streptococcus mitis	Decrease	18077362
+Cystic fibrosis	Xanthomonas	Increase	21796216
+Diarrhea Irritable bowel syndrome(IBS)	Bifidobacterium	Decrease	15667495
+Diarrhea Irritable bowel syndrome(IBS)	Desulfovibrio	Decrease	15667495
+Eczema	Clostridium difficile	Increase	17047098
+Eczema	Escherichia coli	Increase	17047098
+Gastric and duodenal ulcer	Helicobacter pylori	Increase	9863476
+Gastro-oesophageal reflux	Helicobacter pylori	Decrease	9863476
+Guttate psoriasis	Staphylococcus aureus	Increase	10671976
+Ileal Crohn¡¯s disease(CD)	Bacteroides fragilis	Decrease	16188921
+Ileal Crohn¡¯s disease(CD)	Bacteroides ovatus	Increase	18401439
+Ileal Crohn¡¯s disease(CD)	Bacteroides uniformis	Decrease	18401439
+Ileal Crohn¡¯s disease(CD)	Bacteroides vulgatus	Increase	18401439
+Ileal Crohn¡¯s disease(CD)	Clostridium coccoides	Decrease	16188921
+Ileal Crohn¡¯s disease(CD)	Clostridium leptum	Decrease	16188921
+Ileal Crohn¡¯s disease(CD)	Lachnospiraceae	Increase	22068912
+Ileal Crohn¡¯s disease(CD)	Prevotella	Decrease	16188921
+Infectious colitis	Bacteroides	Increase	16432374
+Inflammatory bowel disease(IBD)	Actinobacteria	Decrease	17699621
+Inflammatory bowel disease(IBD)	Lachnospiraceae	Increase	17699621
+Inflammatory bowel disease(IBD)	Proteobacteria	Decrease	17699621
+Irritable bowel syndrome(IBS)	Acidobacteriaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Aeromonadaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Alteromonadaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Anaerovorax	Decrease	21741921
+Irritable bowel syndrome(IBS)	Bacillaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Bacteroidaceae	Decrease	21741921
+Irritable bowel syndrome(IBS)	Bacteroides	Decrease	21741921
+Irritable bowel syndrome(IBS)	Bacteroides vulgatus	Decrease	21741921
+Irritable bowel syndrome(IBS)	Bacteroidetes	Decrease	21741921
+Irritable bowel syndrome(IBS)	Bifidobacterium catenulatum	Decrease	15667495
+Irritable bowel syndrome(IBS)	Bifidobacterium catenulatum	Decrease	19533811
+Irritable bowel syndrome(IBS)	Cellulomonadaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Clostridiaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Clostridium coccoides	Decrease	15667495
+Irritable bowel syndrome(IBS)	Clostridium cocleatum	Decrease	17631127
+Irritable bowel syndrome(IBS)	Collinsella aerofaciens	Decrease	17631127
+Irritable bowel syndrome(IBS)	Coprococcus	Increase	17631127
+Irritable bowel syndrome(IBS)	Coxiellaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Desulfobacteraceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Desulfovibrionaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Dorea	Increase	21741921
+Irritable bowel syndrome(IBS)	Enterobacteriaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Eubacteriaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Eubacterium	Decrease	21741921
+Irritable bowel syndrome(IBS)	Gammaproteobacteria	Increase	21741921
+Irritable bowel syndrome(IBS)	Haemophilus	Increase	21741921
+Irritable bowel syndrome(IBS)	Haemophilus parainfluenzae	Increase	21741921
+Irritable bowel syndrome(IBS)	Lachnospiraceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Nitrospiraceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Paenibacillaceae	Decrease	21741921
+Irritable bowel syndrome(IBS)	Pasteurellaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Peptostreptococcaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Polyangiaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Porphyromonadaceae	Decrease	21741921
+Irritable bowel syndrome(IBS)	Prevotellaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Promicromonosporaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Proteobacteria	Increase	21741921
+Irritable bowel syndrome(IBS)	Ruminococcus	Increase	21741921
+Irritable bowel syndrome(IBS)	Ruminococcus productus	Increase	15667495
+Irritable bowel syndrome(IBS)	Streptococcaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Syntrophobacteraceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Thiotrichaceae	Increase	21741921
+Irritable bowel syndrome(IBS)	Veillonella	Increase	21741921
+Kidney stones	Oxalobacter formigenes	Decrease	21460356
+Liver cirrhosis	Alistipes	Decrease	25079328
+Liver cirrhosis	Alistipes finegoldii	Decrease	25079328
+Liver cirrhosis	Alistipes putredinis	Decrease	25079328
+Liver cirrhosis	Bacilli	Increase	21574172
+Liver cirrhosis	Bacteroidaceae	Decrease	21574172
+Liver cirrhosis	Bacteroides	Decrease	25079328
+Liver cirrhosis	Bacteroides eggerthii	Decrease	25079328
+Liver cirrhosis	Bacteroides finegoldii	Decrease	25079328
+Liver cirrhosis	Bacteroides sp. D20	Decrease	25079328
+Liver cirrhosis	Bacteroides uniformis	Decrease	25079328
+Liver cirrhosis	Bacteroidetes	Decrease	21574172
+Liver cirrhosis	Bacteroidetes	Decrease	25079328
+Liver cirrhosis	Bilophila	Decrease	25079328
+Liver cirrhosis	Bilophila wadsworthia	Decrease	25079328
+Liver cirrhosis	Clostridium	Increase	25079328
+Liver cirrhosis	Coprococcus	Decrease	25079328
+Liver cirrhosis	Dorea	Decrease	25079328
+Liver cirrhosis	Enterobacteriaceae	Increase	21574172
+Liver cirrhosis	Enterococcus faecalis	Increase	21574172
+Liver cirrhosis	Eubacterium	Decrease	25079328
+Liver cirrhosis	Eubacterium eligens	Decrease	25079328
+Liver cirrhosis	Eubacterium hallii	Decrease	25079328
+Liver cirrhosis	Eubacterium rectale	Decrease	25079328
+Liver cirrhosis	Faecalibacterium	Decrease	25079328
+Liver cirrhosis	Faecalibacterium prausnitzii	Decrease	25079328
+Liver cirrhosis	Fusobacteria	Increase	21574172
+Liver cirrhosis	Fusobacteria	Increase	25079328
+Liver cirrhosis	Fusobacteriaceae	Increase	21574172
+Liver cirrhosis	Fusobacterium	Increase	25079328
+Liver cirrhosis	Haemophilus	Increase	25079328
+Liver cirrhosis	Haemophilus parainfluenzae	Increase	25079328
+Liver cirrhosis	Holdemania	Decrease	25079328
+Liver cirrhosis	Lachnospira	Decrease	21574172
+Liver cirrhosis	Lachnospiraceae	Decrease	21574172
+Liver cirrhosis	Lactobacillus	Increase	25079328
+Liver cirrhosis	Lactobacillus salivarius	Increase	25079328
+Liver cirrhosis	Megasphaera	Increase	25079328
+Liver cirrhosis	Odoribacter	Decrease	25079328
+Liver cirrhosis	Odoribacter splanchnicus	Decrease	25079328
+Liver cirrhosis	Parabacteroides	Decrease	25079328
+Liver cirrhosis	Parabacteroides distasonis	Decrease	25079328
+Liver cirrhosis	Parabacteroides merdae	Decrease	25079328
+Liver cirrhosis	Pasteurellaceae	Increase	21574172
+Liver cirrhosis	Phascolarctobacterium	Decrease	25079328
+Liver cirrhosis	Prevotella	Increase	25079328
+Liver cirrhosis	Proteobacteria	Increase	21574172
+Liver cirrhosis	Proteobacteria	Increase	25079328
+Liver cirrhosis	Roseburia	Decrease	25079328
+Liver cirrhosis	Roseburia hominis	Decrease	25079328
+Liver cirrhosis	Roseburia intestinalis	Decrease	25079328
+Liver cirrhosis	Ruminococcus	Decrease	25079328
+Liver cirrhosis	Ruminococcus gnavus	Increase	25079328
+Liver cirrhosis	Streptococcaceae	Increase	21574172
+Liver cirrhosis	Streptococcus	Increase	25079328
+Liver cirrhosis	Streptococcus anginosus	Increase	25079328
+Liver cirrhosis	Streptococcus parasanguinis	Increase	25079328
+Liver cirrhosis	Streptococcus salivarius	Increase	25079328
+Liver cirrhosis	Streptococcus vestibularis	Increase	25079328
+Liver cirrhosis	Subdoligranulum	Decrease	25079328
+Liver cirrhosis	Tannerella	Decrease	25079328
+Liver cirrhosis	Veillonella	Increase	25079328
+Liver cirrhosis	Veillonella atypica	Increase	25079328
+Liver cirrhosis	Veillonella dispar	Increase	25079328
+Liver cirrhosis	Veillonella parvula	Increase	25079328
+Liver cirrhosis	Veillonellaceae	Increase	21574172
+Necrotizing Enterocolitis	Actinobacteria	Decrease	21674011
+Necrotizing Enterocolitis	Bacteroidetes	Decrease	21674011
+Necrotizing Enterocolitis	Citrobacter	Increase	19783002
+Necrotizing Enterocolitis	Enterobacter aerogenes	Increase	19369970
+Necrotizing Enterocolitis	Enterobacter hormaechei	Decrease	19369970
+Necrotizing Enterocolitis	Enterobacteriaceae	Decrease	19783002
+Necrotizing Enterocolitis	Enterococcus	Increase	19369970
+Necrotizing Enterocolitis	Enterococcus	Increase	19783002
+Necrotizing Enterocolitis	Firmicutes	Decrease	19369970
+Necrotizing Enterocolitis	Firmicutes	Decrease	21674011
+Necrotizing Enterocolitis	Gammaproteobacteria	Increase	19369970
+Necrotizing Enterocolitis	Klebsiella	Decrease	19783002
+Necrotizing Enterocolitis	Klebsiella pneumoniae	Decrease	19369970
+Necrotizing Enterocolitis	Proteobacteria	Increase	19369970
+Necrotizing Enterocolitis	Proteobacteria	Increase	21674011
+Necrotizing Enterocolitis	Shigella dysenteriae	Decrease	19369970
+Necrotizing Enterocolitis	Staphylococcus	Increase	19369970
+Necrotizing Enterocolitis	Veillonella	Increase	19369970
+New-onset untreated rheumatoid arthritis	Prevotella copri	Increase	24192039
+Obesity	Alcaligenaceae	Increase	19164560
+Obesity	Bacteroidetes	Decrease	16033867
+Obesity	Bacteroidetes	Decrease	17183309
+Obesity	Bacteroidetes	Decrease	19498350
+Obesity	Coriobacteriaceae	Increase	19164560
+Obesity	Erysipelotrichaceae	Increase	19164560
+Obesity	Firmicutes	Increase	16033867
+Obesity	Firmicutes	Increase	17183309
+Obesity	Firmicutes	Increase	18779823
+Obesity	Firmicutes	Increase	19498350
+Obesity	Methanobrevibacter smithii	Increase	19164560
+Obesity	Prevotellaceae	Increase	19164560
+Obesity	Staphylococcus aureus	Increase	18326589
+Periodontitis	Actinomyces	Decrease	22675498
+Periodontitis	Fusobacterium	Increase	9495612
+Periodontitis	Haemophilus	Increase	22675498
+Periodontitis	Porphyromonas	Increase	24692635
+Periodontitis	Porphyromonas gingivalis	Increase	9495612
+Periodontitis	Prevotella	Increase	9495612
+Periodontitis	Prevotella	Increase	24692635
+Periodontitis	Selenomonas	Increase	22675498
+Periodontitis	Streptococcus	Decrease	22675498
+Periodontitis	Tannerella	Increase	24692635
+Periodontitis	Treponema	Increase	9495612
+Periodontitis	Treponema	Increase	24692635
+Psoriasis	Actinobacteria	Decrease	18648509
+Psoriasis	Firmicutes	Increase	18648509
+Psoriasis	Propionibacterium	Decrease	18648509
+Psoriasis	Propionibacterium	Decrease	22065152
+Psoriasis	Propionibacterium acnes	Decrease	18648509
+Psoriasis	Proteobacteria	Increase	22065152
+Psoriasis	Staphylococcus	Decrease	22065152
+Psoriasis	Streptococcus	Increase	18648509
+Recurrent wheeze	Clostridium difficile	Increase	17047098
+Rheumatoid arthritis	Bifidobacterium	Decrease	18528968
+Rheumatoid arthritis	Clostridium coccoides	Decrease	18528968
+Rheumatoid arthritis	Prevotella	Decrease	18528968
+Skin and mucosal infections	Acinetobacter	Increase	23796786
+Skin and mucosal infections	Corynebacterium	Decrease	23796786
+Systemic inflammatory response syndrome	Enterobacteriaceae	Decrease	19783002
+Systemic inflammatory response syndrome	Enterococcus	Increase	19783002
+Systemic inflammatory response syndrome	Klebsiella	Decrease	19783002
+Type 1 diabetes	Acetonema	Decrease	22043294
+Type 1 diabetes	Actinobacillus	Increase	22043294
+Type 1 diabetes	Actinobacteria	Increase	22043294
+Type 1 diabetes	Aggregatibacter	Increase	22043294
+Type 1 diabetes	Akkermansia	Decrease	22043294
+Type 1 diabetes	Alistipes	Increase	22043294
+Type 1 diabetes	Anaerofilum	Decrease	22043294
+Type 1 diabetes	Anaerostipes	Decrease	22043294
+Type 1 diabetes	Anaerotruncus	Decrease	22043294
+Type 1 diabetes	Bacillus	Decrease	22043294
+Type 1 diabetes	Bacterium 08.96.4	Decrease	22043294
+Type 1 diabetes	Bacterium ASF500	Decrease	22043294
+Type 1 diabetes	Bacterium B4C2-5	Decrease	22043294
+Type 1 diabetes	Bacterium Ba2	Increase	22043294
+Type 1 diabetes	Bacterium C15	Increase	22043294
+Type 1 diabetes	Bacterium G100VIII	Increase	22043294
+Type 1 diabetes	Bacterium ic1214	Increase	22043294
+Type 1 diabetes	Bacterium ic1258	Increase	22043294
+Type 1 diabetes	Bacterium ic1292	Increase	22043294
+Type 1 diabetes	Bacterium ic1296	Decrease	22043294
+Type 1 diabetes	Bacterium ic1311	Increase	22043294
+Type 1 diabetes	Bacterium ic1379	Decrease	22043294
+Type 1 diabetes	Bacterium ic1391	Increase	22043294
+Type 1 diabetes	Bacterium MB7-1	Increase	22043294
+Type 1 diabetes	Bacterium mpn-isolate group 19	Increase	22043294
+Type 1 diabetes	Bacterium mpn-isolate group 22	Decrease	22043294
+Type 1 diabetes	Bacterium mpn-isolate group 24	Decrease	22043294
+Type 1 diabetes	Bacterium mpn-isolate group 27	Increase	22043294
+Type 1 diabetes	Bacterium mpn-isolate group 5	Increase	22043294
+Type 1 diabetes	Bacterium 'New Zealand B'	Increase	22043294
+Type 1 diabetes	Bacterium str. 31285	Decrease	22043294
+Type 1 diabetes	Bacterium YE62	Decrease	22043294
+Type 1 diabetes	Bacterium YE64	Increase	22043294
+Type 1 diabetes	Bacteroidaceae	Increase	20613793
+Type 1 diabetes	Bacteroidaceae bacterium Smarlab 3301643	Increase	22043294
+Type 1 diabetes	Bacteroides	Increase	20613793
+Type 1 diabetes	Bacteroides	Increase	22043294
+Type 1 diabetes	Bacteroides fragilis	Decrease	20613793
+Type 1 diabetes	Bacteroides ovatus	Increase	20613793
+Type 1 diabetes	Bacteroides sp. CJ78	Increase	20613793
+Type 1 diabetes	Bacteroides thetaiotaomicron	Increase	20613793
+Type 1 diabetes	Bacteroides uniformis	Increase	20613793
+Type 1 diabetes	Bacteroides vulgatus	Decrease	20613793
+Type 1 diabetes	Bacteroidetes	Increase	20613793
+Type 1 diabetes	Bacteroidetes	Increase	22043294
+Type 1 diabetes	Bifidobacterium	Increase	22043294
+Type 1 diabetes	Bovine rumen bacterium JPR13	Increase	22043294
+Type 1 diabetes	Brenneria	Increase	22043294
+Type 1 diabetes	Burkholderiales bacterium Smarlab 3302047	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium ART55/1	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium L1-810	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium L1-952	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium L2-50	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium M104/1	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium M21/2	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium M50/1	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium P607	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium PH05YB02	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium Ph07AY02	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium PH07AY3	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium PH07AY5	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium PH07BY04	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium SL6/1/1	Increase	22043294
+Type 1 diabetes	Butyrate-producing bacterium SM4/1	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium SR1/1	Increase	22043294
+Type 1 diabetes	Butyrate-producing bacterium SR1/5	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium SS2/1	Decrease	22043294
+Type 1 diabetes	Butyrate-producing bacterium SSC/2	Increase	22043294
+Type 1 diabetes	Butyrate-producing bacterium T2-132	Increase	22043294
+Type 1 diabetes	Citrobacter	Increase	22043294
+Type 1 diabetes	Clostridia	Decrease	20613793
+Type 1 diabetes	Clostridia bacterium TSW07CA7	Decrease	22043294
+Type 1 diabetes	Clostridiaceae bacterium bSSV31	Increase	22043294
+Type 1 diabetes	Clostridiaceae bacterium LEMV63	Increase	22043294
+Type 1 diabetes	Clostridiaceae bacterium SH032	Decrease	22043294
+Type 1 diabetes	Clostridiaceae bacterium SK061	Decrease	22043294
+Type 1 diabetes	Clostridiales bacterium 80/3	Decrease	22043294
+Type 1 diabetes	Clostridiales bacterium A2-162	Decrease	22043294
+Type 1 diabetes	Clostridiales bacterium AHT16	Increase	22043294
+Type 1 diabetes	Clostridiales bacterium L2-14	Increase	22043294
+Type 1 diabetes	Clostridium innocuum	Increase	22043294
+Type 1 diabetes	Clostridium ramosum	Increase	22043294
+Type 1 diabetes	Clostridium spiroforme	Increase	22043294
+Type 1 diabetes	Collinsella	Increase	22043294
+Type 1 diabetes	Coprobacillus	Increase	22043294
+Type 1 diabetes	Cronobacter	Increase	22043294
+Type 1 diabetes	Dehalobacterium	Increase	22043294
+Type 1 diabetes	Desulfotomaculum	Increase	22043294
+Type 1 diabetes	Dialister	Decrease	22043294
+Type 1 diabetes	Dysgonomonas	Decrease	22043294
+Type 1 diabetes	Edwardsiella	Increase	22043294
+Type 1 diabetes	Enterobacter	Increase	22043294
+Type 1 diabetes	Erwinia	Increase	22043294
+Type 1 diabetes	Erysipelothrix	Decrease	22043294
+Type 1 diabetes	Escherichia	Increase	22043294
+Type 1 diabetes	Eubacteriaceae	Decrease	20613793
+Type 1 diabetes	Eubacterium	Increase	22043294
+Type 1 diabetes	Eubacterium eligens	Decrease	20613793
+Type 1 diabetes	Eubacterium rectale	Decrease	20613793
+Type 1 diabetes	Eubacterium tortuosum	Increase	22043294
+Type 1 diabetes	Faecalibacterium	Decrease	20613793
+Type 1 diabetes	Faecalibacterium	Decrease	22043294
+Type 1 diabetes	Firmicutes	Decrease	20613793
+Type 1 diabetes	Firmicutes	Decrease	22043294
+Type 1 diabetes	Firmicutes bacterium EG14	Increase	22043294
+Type 1 diabetes	Firmicutes str. C29	Decrease	22043294
+Type 1 diabetes	Fusobacteria	Decrease	22043294
+Type 1 diabetes	Fusobacterium	Decrease	22043294
+Type 1 diabetes	Gram-negative bacterium cL10-2b-4	Decrease	22043294
+Type 1 diabetes	Haemophilus	Increase	22043294
+Type 1 diabetes	Hafnia	Increase	22043294
+Type 1 diabetes	Human intestinal firmicute CB47	Decrease	20613793
+Type 1 diabetes	Human intestinal firmicute CB47	Decrease	22043294
+Type 1 diabetes	Human intestinal firmicute CO13	Decrease	22043294
+Type 1 diabetes	Human intestinal firmicute CO19	Decrease	20613793
+Type 1 diabetes	Human intestinal firmicute CO19	Decrease	22043294
+Type 1 diabetes	Human intestinal firmicute CO2	Decrease	22043294
+Type 1 diabetes	Human intestinal firmicute CO35	Increase	22043294
+Type 1 diabetes	Human intestinal firmicute CO4	Decrease	22043294
+Type 1 diabetes	Human intestinal firmicute CS26	Decrease	22043294
+Type 1 diabetes	Klebsiella	Increase	22043294
+Type 1 diabetes	Lachnobacterium	Decrease	22043294
+Type 1 diabetes	Lachnospiraceae	Decrease	20613793
+Type 1 diabetes	Lachnospiraceae bacterium A2	Increase	22043294
+Type 1 diabetes	Lactobacillus	Decrease	22043294
+Type 1 diabetes	Lactococcus	Decrease	22043294
+Type 1 diabetes	Mannheimia	Increase	22043294
+Type 1 diabetes	Mastodon intestinal bacterium AN-22-6	Increase	22043294
+Type 1 diabetes	Mogibacterium	Decrease	22043294
+Type 1 diabetes	Odoribacter	Decrease	22043294
+Type 1 diabetes	Oligella	Increase	22043294
+Type 1 diabetes	Oscillibacter	Decrease	22043294
+Type 1 diabetes	Oscillospira	Decrease	22043294
+Type 1 diabetes	Oscillospiraceae bacterium NML 061048	Decrease	22043294
+Type 1 diabetes	Pantoea	Increase	22043294
+Type 1 diabetes	Parabacteroides	Decrease	22043294
+Type 1 diabetes	Pasteurella	Increase	22043294
+Type 1 diabetes	Pectobacterium	Increase	22043294
+Type 1 diabetes	Peptostreptococcus	Increase	22043294
+Type 1 diabetes	Phascolarctobacterium	Decrease	22043294
+Type 1 diabetes	Porphyromonadaceae	Decrease	20613793
+Type 1 diabetes	Porphyromonas	Decrease	22043294
+Type 1 diabetes	Prevotella	Decrease	22043294
+Type 1 diabetes	Proteobacteria	Increase	22043294
+Type 1 diabetes	Pusillimonas	Increase	22043294
+Type 1 diabetes	Rikenellaceae	Increase	20613793
+Type 1 diabetes	Roseburia	Decrease	22043294
+Type 1 diabetes	Rumen bacterium 8/94-32	Decrease	22043294
+Type 1 diabetes	Rumen bacterium R-7	Increase	22043294
+Type 1 diabetes	Rumen bacterium R-9	Decrease	22043294
+Type 1 diabetes	Ruminococcaceae	Decrease	20613793
+Type 1 diabetes	Salmonella	Increase	22043294
+Type 1 diabetes	Segmented filamentous bacterium	Increase	22043294
+Type 1 diabetes	Serratia	Increase	22043294
+Type 1 diabetes	Shigella	Increase	22043294
+Type 1 diabetes	Shuttleworthia	Decrease	22043294
+Type 1 diabetes	Solobacterium	Increase	22043294
+Type 1 diabetes	Streptococcus	Increase	22043294
+Type 1 diabetes	Subdoligranulum	Decrease	22043294
+Type 1 diabetes	Sutterella	Decrease	22043294
+Type 1 diabetes	Swine fecal bacterium FPC67	Decrease	22043294
+Type 1 diabetes	Swine fecal bacterium FPC70	Increase	22043294
+Type 1 diabetes	Swine fecal bacterium RF3E-Xyl1	Decrease	22043294
+Type 1 diabetes	Swine fecal bacterium SD-Pec1	Decrease	22043294
+Type 1 diabetes	Swine manure pit bacterium PPC108	Increase	22043294
+Type 1 diabetes	Tenericutes	Decrease	22043294
+Type 1 diabetes	Terrahaemophilus	Increase	22043294
+Type 1 diabetes	Unidentified bacterium ZF3	Decrease	22043294
+Type 1 diabetes	Veillonella	Increase	22043294
+Type 1 diabetes	Verrucomicrobia	Decrease	22043294
+Type 1 diabetes	Verrucomicrobia bacterium MS-F-88	Decrease	22043294
+Type 1 diabetes	Vibrio	Increase	22043294
+Type 1 diabetes	Yersinia	Increase	22043294
+Type 2 diabetes	Bacilli	Increase	20140211
+Type 2 diabetes	Bacteroidetes	Increase	20140211
+Type 2 diabetes	Betaproteobacteria	Increase	20140211
+Type 2 diabetes	Clostridia	Decrease	20140211
+Type 2 diabetes	Clostridium	Decrease	20140211
+Type 2 diabetes	Clostridium coccoides	Decrease	20140211
+Type 2 diabetes	Faecalibacterium prausnitzii	Decrease	20876719
+Type 2 diabetes	Firmicutes	Decrease	20140211
+Type 2 diabetes	Lactobacillus	Increase	20140211
+Type 2 diabetes	Proteobacteria	Increase	20140211
+Type 2 diabetes	Proteobacteria	Increase	20876719
+Ulcerative colitis	Actinobacteria	Increase	21621540
+Ulcerative colitis	Clostridium coccoides	Decrease	16432374
+Ulcerative colitis	Proteobacteria	Increase	21621540
+Whipple¡¯s disease	Tropheryma whipplei	Increase	21461659

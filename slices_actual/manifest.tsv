@@ -1,0 +1,18 @@
+dataset	status	slices	output	note
+BIOGRID-ALL-5.0.255.tab3.zip	ok	10	H:\Bio data\Databases\slices_actual\BIOGRID-ALL-5.0.255.tab3.zip\BIOGRID-ALL-5.0.255.tab3.txt.first_10_records.json	tabular records
+brenda_2026_1.txt.tar.gz	ok	10	H:\Bio data\Databases\slices_actual\brenda_2026_1.txt.tar.gz\brenda_2026_1.txt.first_10_entries.txt	BRENDA entries
+ClinVarVCVRelease_00-latest.xml.gz	ok	10	H:\Bio data\Databases\slices_actual\ClinVarVCVRelease_00-latest.xml.gz\ClinVarVCVRelease_00-latest.xml.first_10_objects.xml	xml record tag: VariationArchive
+CTD_chem_gene_ixns_structured.xml.gz	ok	10	H:\Bio data\Databases\slices_actual\CTD_chem_gene_ixns_structured.xml.gz\CTD_chem_gene_ixns_structured.xml.first_10_objects.xml	xml record tag: ixn
+disbiome_experiment.txt	ok	10	H:\Bio data\Databases\slices_actual\disbiome_experiment.txt\disbiome_experiment.txt.first_10_objects.json	json array objects
+gk_current.sql.gz	ok	10	H:\Bio data\Databases\slices_actual\gk_current.sql.gz\gk_current.sql.first_10_insert_statements.sql	SQL INSERT statements
+HMDAD_data_download.txt	ok	10	H:\Bio data\Databases\slices_actual\HMDAD_data_download.txt\HMDAD_data_download.txt.first_10_records.json	tabular records
+hmdb_metabolites.zip	ok	10	H:\Bio data\Databases\slices_actual\hmdb_metabolites.zip\hmdb_metabolites.xml.first_10_objects.xml	xml record tag: metabolite
+JGI_IMG_IUIG_download.zip	warning	0	H:\Bio data\Databases\slices_actual\JGI_IMG_IUIG_download.zip\note.txt	unreadable zip container
+mimedb_metabolites_v2.xml.gz	ok	10	H:\Bio data\Databases\slices_actual\mimedb_metabolites_v2.xml.gz\mimedb_metabolites_v2.xml.first_10_objects.xml	xml record tag: row
+NCBI_Genomes	ok	10	H:\Bio data\Databases\slices_actual\NCBI_Genomes\genomes	full genome assembly directories copied
+pmidMIF30.zip	ok	10	H:\Bio data\Databases\slices_actual\pmidMIF30.zip\samples	full archive members copied
+reactome.graphdb.dump	ok	1	H:\Bio data\Databases\slices_actual\reactome.graphdb.dump\reactome.graphdb.dump	single binary sample (full file)
+STRING_protein.links.detailed.v12.0.txt.gz	ok	10	H:\Bio data\Databases\slices_actual\STRING_protein.links.detailed.v12.0.txt.gz\STRING_protein.links.detailed.v12.0.txt.first_10_records.json	tabular records
+Supplementary files.zip	ok	10	H:\Bio data\Databases\slices_actual\Supplementary_files.zip\samples	full archive members copied
+VMH_Recon3D_301.zip	ok	2	H:\Bio data\Databases\slices_actual\VMH_Recon3D_301.zip\samples	full archive members copied
+wikipathways	ok	10	H:\Bio data\Databases\slices_actual\wikipathways\wikipathways.first_10_pathway_records.json	GMT pathway records
