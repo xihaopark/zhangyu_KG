@@ -1,45 +1,80 @@
-# Paths are relative to repository root (parent of pipeline/).
-profile: slices
+# Paths: absolute or relative to repository root.
+# format: json_array   -> slice JSON (development)
+# format: tab3         -> BioGRID TAB3 tab-separated text
+# format: gmt_dir      -> directory of WikiPathways .gmt files  (path must be a directory)
+# format: string_tsv   -> STRING space-separated text (optionally .gz)
+# format: tsv          -> generic tab-separated text with header
+profile: full
 
 sources:
   biogrid:
     role: [content]
     enabled: true
-    format: json_array
-    path: slices_actual/BIOGRID-ALL-5.0.255.tab3.zip/BIOGRID-ALL-5.0.255.tab3.txt.first_10_records.json
+    format: tab3
+    path: "/media/james/新加卷1/Bio data/Databases/BIOGRID-ALL-5.0.255.tab3.txt"
 
   wikipathways:
     role: [content]
     enabled: true
-    format: json_array
-    path: slices_actual/wikipathways/wikipathways.first_10_pathway_records.json
-    # Optional: map species label (from GMT set_name) -> NCBI tax_id
+    format: gmt_dir
+    path: "/media/james/新加卷1/Bio data/Databases/wikipathways"
     species_to_tax_id:
+      "Homo sapiens": "9606"
+      "Mus musculus": "10090"
+      "Rattus norvegicus": "10116"
+      "Danio rerio": "7955"
+      "Drosophila melanogaster": "7227"
+      "Caenorhabditis elegans": "6239"
+      "Saccharomyces cerevisiae": "4932"
+      "Arabidopsis thaliana": "3702"
+      "Bos taurus": "9913"
+      "Canis familiaris": "9615"
+      "Equus caballus": "9796"
+      "Gallus gallus": "9031"
+      "Pan troglodytes": "9598"
+      "Sus scrofa": "9823"
       "Anopheles gambiae": "7165"
-
-  string:
-    role: [content]
-    enabled: true
-    format: json_array
-    path: slices_actual/STRING_protein.links.detailed.v12.0.txt.gz/STRING_protein.links.detailed.v12.0.txt.first_10_records.json
+      "Populus trichocarpa": "3694"
+      "Solanum lycopersicum": "4081"
+      "Zea mays": "4577"
 
   hmdad:
     role: [content]
     enabled: true
-    format: json_array
-    path: slices_actual/HMDAD_data_download.txt/HMDAD_data_download.txt.first_10_records.json
+    format: tsv
+    path: "/media/james/新加卷1/Bio data/Databases/HMDAD_data_download.txt"
 
   disbiome:
     role: [content]
     enabled: true
     format: json_array
-    path: slices_actual/disbiome_experiment.txt/disbiome_experiment.txt.first_10_objects.json
+    path: "/media/james/新加卷1/Bio data/Databases/disbiome_experiment.txt"
+
+  hmdb:
+    role: [content]
+    enabled: true
+    format: hmdb_xml
+    path: "/media/james/新加卷1/Bio data/Databases/hmdb_metabolites.zip"
+
+  ctd:
+    role: [content]
+    enabled: true
+    format: ctd_xml
+    path: "/media/james/新加卷1/Bio data/Databases/CTD_chem_gene_ixns_structured.xml.gz"
+
+  string:
+    role: [content]
+    enabled: true
+    format: string_tsv
+    path: "/media/james/新加卷1/Bio data/Databases/STRING_protein.links.detailed.v12.0.txt.gz"
+    sample_fraction: 1.0   # full dataset — no random sampling
+    min_score: 500         # adding medium-confidence tier (500-699) on top of existing >=700 edges
+    # tax_ids: ["9606"]   # uncomment for human-only (~30x speedup vs all-species)
 
 sqlite:
   default_path: output/kg_staging.db
 
 neo4j:
-  # Override with env NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD
   uri: "neo4j://127.0.0.1:7687"
   user: "neo4j"
   password: "password"

@@ -3,15 +3,54 @@ predicates:
   interacts_with:
     description: "Generic molecular interaction (BioGRID-style)"
     symmetric: true
+    biolink_predicate: "biolink:interacts_with"
+    domain: ["gene", "protein"]
+    range: ["gene", "protein"]
   protein_protein_association:
     description: "STRING aggregated association with confidence"
     symmetric: true
+    biolink_predicate: "biolink:interacts_with"
+    domain: ["protein"]
+    range: ["protein"]
   member_of_pathway:
     description: "Gene is a member of a pathway (GMT / curated sets)"
     symmetric: false
+    biolink_predicate: "biolink:participates_in"
+    domain: ["gene", "protein"]
+    range: ["pathway", "process"]
   associated_with_disease:
     description: "Microbe–disease association (HMDAD / Disbiome-style)"
     symmetric: false
+    biolink_predicate: "biolink:associated_with"
+    domain: ["taxon", "microbe", "gene", "chemical", "metabolite"]
+    range: ["disease", "phenotype"]
+  metabolite_protein_association:
+    description: "HMDB metabolite-to-protein annotation; not asserted as causal regulation"
+    symmetric: false
+    biolink_predicate: "biolink:related_to"
+    domain: ["metabolite"]
+    range: ["gene", "protein"]
+  chemical_affects_gene_expression:
+    description: "CTD chemical interaction reported as affecting gene expression"
+    symmetric: false
+    biolink_predicate: "biolink:affects_expression_of"
+    domain: ["chemical", "metabolite"]
+    range: ["gene"]
+  chemical_affects_gene_methylation:
+    description: "CTD chemical interaction reported as affecting gene methylation"
+    symmetric: false
+    biolink_predicate: "biolink:affects"
+    domain: ["chemical", "metabolite"]
+    range: ["gene"]
+  chemical_gene_interaction:
+    description: "Fallback CTD chemical-gene interaction when action text is not mapped to a narrower predicate"
+    symmetric: false
+    biolink_predicate: "biolink:affects"
+    domain: ["chemical", "metabolite"]
+    range: ["gene"]
   literature_reference:
     description: "Edge from an entity to a publication (PMID)"
     symmetric: false
+    biolink_predicate: "biolink:mentions"
+    domain: ["gene", "protein", "chemical", "metabolite", "taxon", "microbe", "disease", "pathway"]
+    range: ["publication"]

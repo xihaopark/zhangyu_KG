@@ -1,0 +1,72 @@
+# Entity grounding policy for paper-derived candidate KG mentions.
+#
+# This file is a small, inspectable starting point. It defines the target
+# namespace priority and a few seed aliases used by tests and readiness checks.
+# Full grounding should later build larger alias indexes from the scaffold KG.
+
+candidate_status:
+  grounded: "Both entity arguments and relation mapped and passed validation"
+  ambiguous: "Multiple candidate IDs remain after scoring"
+  unresolved_entity: "At least one entity mention cannot be grounded"
+  unknown_relation: "Relation phrase cannot be mapped to a controlled predicate"
+  domain_range_violation: "Mapped predicate rejects the grounded source/target types"
+
+entity_types:
+  gene:
+    target_prefix_priority: ["ncbi_gene", "uniprot", "gene_symbol", "string"]
+    unresolved_prefix: "gene_symbol"
+    xref_prefixes: ["uniprot", "string", "gene_symbol"]
+  protein:
+    target_prefix_priority: ["uniprot", "ncbi_gene", "string", "gene_symbol"]
+    unresolved_prefix: "gene_symbol"
+    xref_prefixes: ["ncbi_gene", "string", "gene_symbol"]
+  chemical:
+    target_prefix_priority: ["mesh", "hmdb", "text_metabolite"]
+    unresolved_prefix: "text_metabolite"
+    xref_prefixes: ["hmdb", "mesh"]
+  metabolite:
+    target_prefix_priority: ["hmdb", "mesh", "text_metabolite"]
+    unresolved_prefix: "text_metabolite"
+    xref_prefixes: ["mesh", "hmdb"]
+  disease:
+    target_prefix_priority: ["meddra", "text_disease"]
+    unresolved_prefix: "text_disease"
+    xref_prefixes: ["meddra"]
+  microbe:
+    target_prefix_priority: ["ncbi_taxon", "text_microbe"]
+    unresolved_prefix: "text_microbe"
+    xref_prefixes: ["ncbi_taxon"]
+  taxon:
+    target_prefix_priority: ["ncbi_taxon", "text_microbe"]
+    unresolved_prefix: "text_microbe"
+    xref_prefixes: ["ncbi_taxon"]
+  pathway:
+    target_prefix_priority: ["wikipathways"]
+    unresolved_prefix: "text_pathway"
+    xref_prefixes: ["wikipathways"]
+  process:
+    target_prefix_priority: ["wikipathways"]
+    unresolved_prefix: "text_process"
+    xref_prefixes: ["wikipathways"]
+
+seed_aliases:
+  - label: "Vanadates"
+    canonical_id: "mesh:D014638"
+    entity_type: "chemical"
+    aliases: ["vanadates", "vanadate"]
+    source: "ctd_sample"
+  - label: "MTMR8"
+    canonical_id: "ncbi_gene:55613"
+    entity_type: "gene"
+    aliases: ["mtmr8"]
+    source: "ctd_sample"
+  - label: "1-Methylhistidine"
+    canonical_id: "hmdb:HMDB0000001"
+    entity_type: "metabolite"
+    aliases: ["1-methylhistidine", "1 methylhistidine", "1-mhis"]
+    source: "hmdb_sample"
+  - label: "Collinsella aerofaciens"
+    canonical_id: "text_microbe:collinsella_aerofaciens"
+    entity_type: "microbe"
+    aliases: ["collinsella aerofaciens"]
+    source: "hmdad_sample"

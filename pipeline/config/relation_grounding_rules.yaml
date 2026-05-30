@@ -1,0 +1,71 @@
+# Relation grounding policy for paper-derived candidate KG edges.
+#
+# Phrases are matched case-insensitively as substrings after light
+# normalization. The first matching rule wins.
+
+relations:
+  - canonical_predicate: "chemical_affects_gene_expression"
+    direction: "decreased"
+    source_types: ["chemical", "metabolite"]
+    target_types: ["gene"]
+    phrases:
+      - "decreased expression"
+      - "decrease expression"
+      - "downregulates"
+      - "downregulated"
+      - "represses expression"
+      - "reduced expression"
+  - canonical_predicate: "chemical_affects_gene_expression"
+    direction: "increased"
+    source_types: ["chemical", "metabolite"]
+    target_types: ["gene"]
+    phrases:
+      - "increased expression"
+      - "increase expression"
+      - "upregulates"
+      - "upregulated"
+      - "induces expression"
+      - "elevated expression"
+  - canonical_predicate: "chemical_affects_gene_methylation"
+    direction: "decreased"
+    source_types: ["chemical", "metabolite"]
+    target_types: ["gene"]
+    phrases:
+      - "decreased methylation"
+      - "decrease methylation"
+      - "reduced methylation"
+  - canonical_predicate: "chemical_affects_gene_methylation"
+    direction: "increased"
+    source_types: ["chemical", "metabolite"]
+    target_types: ["gene"]
+    phrases:
+      - "increased methylation"
+      - "increase methylation"
+      - "elevated methylation"
+  - canonical_predicate: "interacts_with"
+    direction: null
+    source_types: ["gene", "protein"]
+    target_types: ["gene", "protein"]
+    phrases:
+      - "interacts"
+      - "interacts with"
+      - "binds"
+      - "binds to"
+  - canonical_predicate: "member_of_pathway"
+    direction: null
+    source_types: ["gene", "protein"]
+    target_types: ["pathway", "process"]
+    phrases:
+      - "involved in"
+      - "member of"
+      - "participates in"
+      - "part of pathway"
+  - canonical_predicate: "associated_with_disease"
+    direction: null
+    source_types: ["microbe", "taxon", "gene", "chemical", "metabolite"]
+    target_types: ["disease", "phenotype"]
+    phrases:
+      - "associated with"
+      - "correlated with"
+      - "related to"
+      - "linked to"

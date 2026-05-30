@@ -15,8 +15,27 @@ def ncbi_gene_id(gene_id: str | int) -> str:
     return f"ncbi_gene:{int(gene_id)}"
 
 
+def gene_symbol_id(symbol: str) -> str:
+    return f"gene_symbol:{slug_text(symbol)}"
+
+
 def string_protein_id(protein: str) -> str:
     return f"string:{protein}"
+
+
+def hmdb_metabolite_id(accession: str) -> str:
+    return f"hmdb:{accession.strip().upper()}"
+
+
+def mesh_chemical_id(mesh_id: str) -> str:
+    mesh = mesh_id.strip()
+    if mesh.upper().startswith("MESH:"):
+        mesh = mesh.split(":", 1)[1]
+    return f"mesh:{mesh.upper()}"
+
+
+def text_metabolite_id(name: str) -> str:
+    return f"text_metabolite:{slug_text(name)}"
 
 
 def wikipathways_id(wp_code: str) -> str:
